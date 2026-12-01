@@ -1,8 +1,88 @@
 {
-  "updated_at": "2026-11-30T03:26:51.889776+00:00",
+  "updated_at": "2026-12-01T02:00:21.332783+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmi9ajbvv95cuxpqnhszu1vn3d6vljemtbur2uwoe5ov",
+      "title": "育兒幸福版圖再擴大 台中東區親子館與公園公托同步啟用",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPQnhSZU1vN3d6VlJEMTBuR2UwOE5oVG00V2FTb2haYWM0N0F0ZFhLTFYtbTBkVHdNZEJvMlJMVFlHZTlSRnViRm5NNW5BVE9BMTNDQng3elBoQ002Uy1HN1VzTy1OQzJkLVdjVnJMVDMyaklXQm1BZHVnLThmSVBnZERPOFhKckxqeGZ0NHdtTXQ0OHgwdXBISG05V3ZzRkhpWkFzWG94aHA1eVNFcjN3eERJZWJ5alR4LVpLcWo4QW1Cb2ExeUc0c1g1MG5KNEZ0TmE1RGtDWUdVTTF5MERGbTBWeG9XNVlvUXFFeUtUamFtWF9wTURQNmZ2VkZHX0I1SlozTXRra1FjZjA4MHoyamlvOVV1eDd1QkJJd0ZDSHNMelp1OXc5TTFXbzRXR1JNM040UEp5bHhMNGhBV2UxNWducEZLdUtoaXNDbjFiaTQzSVhNT3M1MG1GZ0NBZ01RbDdNSHVIandSMXpQejFzN1E5eC0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPQnhSZU1vN3d6VlJEMTBuR2UwOE5oVG00V2FTb2haYWM0N0F0ZFhLTFYtbTBkVHdNZEJvMlJMVFlHZTlSRnViRm5NNW5BVE9BMTNDQng3elBoQ002Uy1HN1VzTy1OQzJkLVdjVnJMVDMyaklXQm1BZHVnLThmSVBnZERPOFhKckxqeGZ0NHdtTXQ0OHgwdXBISG05V3ZzRkhpWkFzWG94aHA1eVNFcjN3eERJZWJ5alR4LVpLcWo4QW1Cb2ExeUc0c1g1MG5KNEZ0TmE1RGtDWUdVTTF5MERGbTBWeG9XNVlvUXFFeUtUamFtWF9wTURQNmZ2VkZHX0I1SlozTXRra1FjZjA4MHoyamlvOVV1eDd1QkJJd0ZDSHNMelp1OXc5TTFXbzRXR1JNM040UEp5bHhMNGhBV2UxNWducEZLdUtoaXNDbjFiaTQzSVhNT3M1MG1GZ0NBZ01RbDdNSHVIandSMXpQejFzN1E5eC0?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "育兒幸福版圖再擴大 台中東區親子館與公園公托同步啟用。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "育兒幸福版圖再擴大 台中東區親子館與公園公托同步啟用。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "室內",
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-11-30T04:59:08+00:00",
+      "collected_at": "2026-12-01T02:00:18.124385+00:00",
+      "query": "新竹 苗栗 台中 親子景點"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmiukfvx3lxte9cslzmyuxmedl1owf0ak5pduhtve40c",
+      "title": "2026台北、新北聖誕跨年親子活動總整理：耶誕城、101點燈、市集、室內表演一次看",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CSlZmYUxMeDl1OWF0ak5PdUhTVE40ci1EWkJwZzN2ZHBNRWg2dlk5TlBYT2YybFQyMXFiX1VHRG5YQzBmek9lcENCb0pZTFg1WXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CSlZmYUxMeDl1OWF0ak5PdUhTVE40ci1EWkJwZzN2ZHBNRWg2dlk5TlBYT2YybFQyMXFiX1VHRG5YQzBmek9lcENCb0pZTFg1WXc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "2026台北、新北聖誕跨年親子活動總整理：耶誕城、101點燈、市集、室內表演一次看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "2026台北、新北聖誕跨年親子活動總整理：耶誕城、101點燈、市集、室內表演一次看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
+        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
+        "tips": "可先預約或確認場次，並安排附近用餐點。"
+      },
+      "source_name": "蕃新聞",
+      "tags": [
+        "室內",
+        "好玩"
+      ],
+      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
+      "published_at": "2026-11-30T04:00:00+00:00",
+      "collected_at": "2026-12-01T02:00:18.735499+00:00",
+      "query": "台灣 雨天 親子 室內 景點"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmitkfvx3lxte1stmczuu1avuxus3hmuvd4eu1rdusto",
+      "title": "耶誕連休三天怎麼玩？劍潭站親子一日行程看馬戲音樂劇、逛天文館科教館兒童新樂園延長到晚上8點",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sTmczUU1aVUxuS3hmUVd4eU1rdUstOUh3cWx0NkxzUE1KYWpVRDktRXloUGh5cERSQ25mVm11TE94Vk5kNjZhc254SlI5UQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sTmczUU1aVUxuS3hmUVd4eU1rdUstOUh3cWx0NkxzUE1KYWpVRDktRXloUGh5cERSQ25mVm11TE94Vk5kNjZhc254SlI5UQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "耶誕連休三天怎麼玩？劍潭站親子一日行程看馬戲音樂劇、逛天文館科教館兒童新樂園延長到晚上8點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "耶誕連休三天怎麼玩？劍潭站親子一日行程看馬戲音樂劇、逛天文館科教館兒童新樂園延長到晚上8點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "享新聞",
+      "tags": [
+        "看動物",
+        "放電",
+        "好玩"
+      ],
+      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
+      "published_at": "2026-11-30T03:48:13+00:00",
+      "collected_at": "2026-12-01T02:00:19.347556+00:00",
+      "query": "台灣 週末親子 去哪裡"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmi6ajbvv95cuxpujnovmd1vkizy1haelfslv9fbjnyy",
       "title": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！",
@@ -105,6 +185,31 @@
       "published_at": "2026-11-30T02:08:00+00:00",
       "collected_at": "2026-11-30T03:26:47.816558+00:00",
       "query": "台灣 親子飯店 親子樂園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmijafbvv95cuxpzjzhelc5zhdnng1qy1pnv0paehzle",
+      "title": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjZHelc5ZHdnNG1QY1pNV0paeHZlekwtYUtYY0tGSm1JWnhDRGthWnBkTDM5V3QwMTFnTGJxcnVpdS1JbTR3ZWhsaGRyTDFGVjFkUEZRZmJGSlVBWU1NQ3FwVk5nY0RiS25nekhKbThMSUtOUlhsSjR1RjFVcnFNMWl0QmczSExVLW5INQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjZHelc5ZHdnNG1QY1pNV0paeHZlekwtYUtYY0tGSm1JWnhDRGthWnBkTDM5V3QwMTFnTGJxcnVpdS1JbTR3ZWhsaGRyTDFGVjFkUEZRZmJGSlVBWU1NQ3FwVk5nY0RiS25nekhKbThMSUtOUlhsSjR1RjFVcnFNMWl0QmczSExVLW5INQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "PChome Online 新聞",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "collected_at": "2026-12-01T02:00:20.108337+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
     },
     {
       "id": "https-www-storm-mg-lifestyle-11186247",
@@ -508,6 +613,41 @@
       "query": "台灣 動物農場 親子 景點"
     },
     {
+      "id": "https-n-yam-com-article-20261128284458",
+      "title": "桃園親子周末出遊攻略！5座特色公園免費玩 巨兔、恐龍陪孩子放電 | 蕃新聞",
+      "url": "https://n.yam.com/Article/20261128284458",
+      "canonical_url": "https://n.yam.com/Article/20261128284458",
+      "image_url": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/11/936173540_29324263113894795_8622411703095738502_n-e1795852523716.webp?fit=1667%2C1134&ssl=1",
+      "images": [
+        "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/11/936173540_29324263113894795_8622411703095738502_n-e1795852523716.webp?fit=1667%2C1134&ssl=1",
+        "https://ni.yam.com/20261128/928932487_3763362237174460_5687085726440441231_n-1200x1200-f73990dee9f91b09.webp",
+        "https://ni.yam.com/20261128/936173540_29324263113894795_8622411703095738502_n-1200x1200-6ef940b9793d35ea.webp",
+        "https://ni.yam.com/20261128/928812556_4428272114150620_5056870372338516153_n-1200x1200-4c26bdc60e0d1563.webp",
+        "https://ni.yam.com/20261130/politics-ly-by-election-1-1795969312-c153d9a263777475.webp",
+        "https://ni.yam.com/20261128/1795856261025-3071a1c92f01fd15.webp",
+        "https://ni.yam.com/20261128/f_29926425_1-6c399595215fa0e5.webp",
+        "https://ni.yam.com/20261128/1-2-2-1024x682-17bc86a29315c4a5.webp"
+      ],
+      "summary": "桃園親子周末出遊攻略！5座特色公園免費玩 巨兔、恐龍陪孩子放電 | 蕃新聞。桃園市觀光旅遊局官方臉書粉專樂遊桃園近日彙整了桃園市內5座充滿童趣的「可愛動物主題公園」，從農莊小動物、巨型兔子、台灣藍鵲、吐舌頭狗狗到史前恐龍應有盡有，不僅遊具造型吸睛好拍，更結合多元共融設施，成為親子家庭假日出遊的熱門首選。位於平鎮區的 民俗文化公園 以穀倉與農莊動物為設計核心，園區內可見牛、雞及鳥類等可愛動物元素，打造出充滿農村意象的主題遊戲場，讓孩童彷彿置身迷你農場；同在平鎮區的 廣仁公園 則設有吐著舌頭的狗狗造型溜滑梯，搭配貓咪造型樹屋涼亭與鳥巢鞦韆，園內更種植櫻花樹，待春季花開時節還能順道賞櫻。在八德區方面， 建德公園 以大型兔子造景為最大亮點，連地面也鋪設了繽紛的兔子腳印PU安全軟墊，整座公園宛如走進童話卡通世界，相當適合親子拍照打卡；蘆竹區的 兒三環保公園 則隱藏一隻趴在地上的藍鵲造型設施，結合滾輪滑梯、共融鞦韆、體健器材與寬闊草坪，兼顧兒童遊戲與長輩散步休憩需求。至於桃園區的 溫州恐龍親子公園 堪稱市區迷你版侏羅紀公園，園內以劍龍、三角龍為造型的恐龍磨石子滑梯最受歡迎，並規劃直線與彎道共5條不同滑道，讓小朋友體驗多變的滑行樂趣。",
+      "analysis": {
+        "overview": "桃園親子周末出遊攻略！5座特色公園免費玩 巨兔、恐龍陪孩子放電 | 蕃新聞。桃園市觀光旅遊局官方臉書粉專樂遊桃園近日彙整了桃園市內5座充滿童趣的「可愛動物主題公園」，從農莊小動物、巨型兔子、台灣藍鵲、吐舌頭狗狗到史前恐龍應有盡有，不僅遊具造型吸睛好拍，更結合多元共融設施，成為親子家庭假日出遊的熱門首選。位於平鎮區的 民俗文化公園 以穀倉與農莊動物為設計核心，園區內可見牛、雞及鳥類等可愛動物元素，打造出充滿農村意象的主題遊戲場，讓孩童彷彿置身迷你農場；同在平鎮區的 廣仁公園 則設有吐著舌頭的狗狗造型溜滑梯，搭配貓咪造",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 動物互動與自然觀察能提高孩子參與感。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 互動體驗可能有時段限制，也要留意清潔與洗手動線。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 出發前確認餵食、互動體驗與休園時間。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "n.yam.com",
+      "tags": [
+        "看動物",
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "collected_at": "2026-12-01T02:00:20.692271+00:00",
+      "query": "台灣 動物農場 親子 景點"
+    },
+    {
       "id": "https-woman-udn-com-woman-story-123162-9907612",
       "title": "【豐年靈芝菇類生態農場】南投埔里親子景點推薦！採菇體驗、烤菇 BBQ、DIY 手作一次玩翻天 | udn 女子漾",
       "url": "https://woman.udn.com/woman/story/123162/9907612",
@@ -696,143 +836,6 @@
       "published_at": "2026-11-27T15:35:42+00:00",
       "collected_at": "2026-11-27T21:15:56.807040+00:00",
       "query": "台灣 雨天 親子 室內 景點"
-    },
-    {
-      "id": "https-n-yam-com-article-20261127334956",
-      "title": "馬祖秋冬親子旅遊新玩法　手作生態探索玩出島嶼驚喜 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261127334956",
-      "canonical_url": "https://n.yam.com/Article/20261127334956",
-      "image_url": "https://ni.yam.com/20261127/s-53829642-9e245554d54fd09d.webp",
-      "images": [
-        "https://ni.yam.com/20261127/s-53829642-9e245554d54fd09d.webp",
-        "https://ni.yam.com/20261127/s-53829644-0-f432db6862a09014.webp",
-        "https://ni.yam.com/20261127/s-53829645-0-0a77254ef32ac799.webp",
-        "https://ni.yam.com/20261127/s-53829646-0-5475f25cf2da4eb4.webp",
-        "https://ni.yam.com/20261126/7bbc71c67b9d410fa00a9d9be0cb174e-d2774bca69f28ce6.webp",
-        "https://ni.yam.com/20261127/2d97fc0f49f04b11a9ce1d69de6b0e64-3d9cd8c85bf012ba.webp",
-        "https://ni.yam.com/20261127/01_0-scaled-70daab89d8859504.webp",
-        "https://ni.yam.com/20261127/jpg-f38ff06abe74acfc.webp"
-      ],
-      "summary": "馬祖秋冬親子旅遊新玩法　手作生態探索玩出島嶼驚喜 | 蕃新聞。【互傳媒／記者 蘇彩娥／馬祖 報導】馬祖不只有戰地風光，秋冬也有適合親子同遊的多元玩法！連江縣交通旅遊局邀請6組旅遊及美食KOL，以「跟著孩子玩馬祖」為主題，實地走訪馬祖特色景點，透過親子視角探索自然生態、傳統信仰、閩東聚落及在地美食，並結合創意手作與文化體驗，展現馬祖不同於傳統印象的旅遊魅力，邀請家庭旅客趁著秋冬時節，帶孩子展開一趟寓教於樂的海島小旅行。此次參與踩線拍攝的創作者包括「吃心絕對」、「快樂的過每一天」、「西莉亞玩樂人生」、「天生寶家族」、「涼子是也」及「老爺爺與小老婆」，透過各具特色的拍攝風格，記錄親子互動、趣味手作及聚落漫遊的旅程點滴。除了呈現馬祖旅遊亮點，也分享跨島交通、景點安排及親子步行等實用資訊，讓家庭旅客能依照孩子年齡與體力，彈性規劃適合全家的行程。旅程從「夜光藍眼淚肌理畫DIY」展開，親子一起運用創作素材描繪海浪紋理，透過夜光效果呈現馬祖藍眼淚的夢幻景象。活動更融入海洋廢棄物再利用概念，將淡菜殼轉化為藝術創作素材，讓孩子在動手製作的過程中，認識海洋資源循環利用與環境保育的重要性，將環境教育融入旅遊體驗。",
-      "analysis": {
-        "overview": "馬祖秋冬親子旅遊新玩法　手作生態探索玩出島嶼驚喜 | 蕃新聞。【互傳媒／記者 蘇彩娥／馬祖 報導】馬祖不只有戰地風光，秋冬也有適合親子同遊的多元玩法！連江縣交通旅遊局邀請6組旅遊及美食KOL，以「跟著孩子玩馬祖」為主題，實地走訪馬祖特色景點，透過親子視角探索自然生態、傳統信仰、閩東聚落及在地美食，並結合創意手作與文化體驗，展現馬祖不同於傳統印象的旅遊魅力，邀請家庭旅客趁著秋冬時節，帶孩子展開一趟寓教於樂的海島小旅行。此次參與踩線拍攝的創作者包括「吃心絕對」、「快樂的過每一天」、「西莉亞玩樂人生」、「天生寶家族」、「",
-        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
-        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
-        "tips": "可先預約或確認場次，並安排附近用餐點。"
-      },
-      "source_name": "n.yam.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-11-27T08:58:00+00:00",
-      "collected_at": "2026-11-28T03:54:17.844301+00:00",
-      "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmi6ajbvv95cuxqowxnce1ea2hxnktanvjtz0lnctbou",
-      "title": "馬祖秋冬親子旅遊新玩法 手作生態探索玩出島嶼驚喜",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOWxNcE1Ea2hXNktaNVJtZ0lNcTBoUTY3VXB5QXJSajJkbEhOWExGRmtJYzFQU3BIZ1YydVlRSlhKSkxfcnM5LVBQTWRDQUR2TXotYlFIYV9sUnJ3VFctQWdrcmtXN05KVlNIZC1EUnE5TTFYaTBUVjBUS2pnM1J4REpRZE92aWIzWHZBUllUVEZCWXRQNEUyeU9LMFN4RVdEX25yLWJ4UW8wU256aWdsbDllbVRwblV2a3VGUXpfZnVXLVhRazhFRUlwa3M5UDNKOHhpc3ZTVndYNm9SQkJqeFBtRWpyX2ZqTDJLQllOMWlzMWZBWDUxT1JWODJ2bzlyRWNZd1lEUFQ0S2h1M3hLbG9WaFZSM1lvOGpHUU03TzZWT0hMQzdyblZTcjA4cEVOaHpnMDNJX3ZVQmtxREtDUFlSNW5lWF9rNGdnaDlwMmN3dHRtYXZDQzRmWVZGR1JMZ3hPWkVPSDk?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOWxNcE1Ea2hXNktaNVJtZ0lNcTBoUTY3VXB5QXJSajJkbEhOWExGRmtJYzFQU3BIZ1YydVlRSlhKSkxfcnM5LVBQTWRDQUR2TXotYlFIYV9sUnJ3VFctQWdrcmtXN05KVlNIZC1EUnE5TTFYaTBUVjBUS2pnM1J4REpRZE92aWIzWHZBUllUVEZCWXRQNEUyeU9LMFN4RVdEX25yLWJ4UW8wU256aWdsbDllbVRwblV2a3VGUXpfZnVXLVhRazhFRUlwa3M5UDNKOHhpc3ZTVndYNm9SQkJqeFBtRWpyX2ZqTDJLQllOMWlzMWZBWDUxT1JWODJ2bzlyRWNZd1lEUFQ0S2h1M3hLbG9WaFZSM1lvOGpHUU03TzZWT0hMQzdyblZTcjA4cEVOaHpnMDNJX3ZVQmtxREtDUFlSNW5lWF9rNGdnaDlwMmN3dHRtYXZDQzRmWVZGR1JMZ3hPWkVPSDk?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "馬祖秋冬親子旅遊新玩法 手作生態探索玩出島嶼驚喜。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "馬祖秋冬親子旅遊新玩法 手作生態探索玩出島嶼驚喜。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "Yahoo新聞",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-11-27T08:41:15+00:00",
-      "collected_at": "2026-11-27T21:15:57.348829+00:00",
-      "query": "台灣 親子景點 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmijafbvv95cuxntu5xvedtdvfvaxhgevdft2n2qv92a",
-      "title": "馬祖秋冬親子旅遊新玩法手作生態探索玩出島嶼驚喜- 消費新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTU5xVEdtdVFVaXhGeVdFT2N2QV92amJXeGp6bUZjQ1JDLS1MWmhmYjBWTlUtV3YwYTRReGdZODV0eDFhcTNhNWlLRlJ3bEVHOE5JWmduMDV0WHFIRFdMUTM4ZFVrYS1PS1A4cTdhSGx6T3dUV200cm9wVjFxV254X0RJSzZ5RlJCRHplcg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTU5xVEdtdVFVaXhGeVdFT2N2QV92amJXeGp6bUZjQ1JDLS1MWmhmYjBWTlUtV3YwYTRReGdZODV0eDFhcTNhNWlLRlJ3bEVHOE5JWmduMDV0WHFIRFdMUTM4ZFVrYS1PS1A4cTdhSGx6T3dUV200cm9wVjFxV254X0RJSzZ5RlJCRHplcg?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "馬祖秋冬親子旅遊新玩法手作生態探索玩出島嶼驚喜- 消費新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "馬祖秋冬親子旅遊新玩法手作生態探索玩出島嶼驚喜- 消費新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "PChome Online 新聞",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-11-27T08:41:15+00:00",
-      "collected_at": "2026-11-29T20:30:14.840113+00:00",
-      "query": "台灣 親子景點 最新"
-    },
-    {
-      "id": "https-news-pchome-com-tw-expense-hoomedia-20261127-index-79576887578293344013-ht",
-      "title": "馬祖秋冬親子旅遊新玩法 手作生態探索玩出島嶼驚喜",
-      "url": "https://news.pchome.com.tw/expense/hoomedia/20261127/index-79576887578293344013.html",
-      "canonical_url": "https://news.pchome.com.tw/expense/hoomedia/20261127/index-79576887578293344013.html",
-      "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "馬祖秋冬親子旅遊新玩法 手作生態探索玩出島嶼驚喜。走進北竿芹壁聚落，則能感受截然不同的島嶼風情。親子穿梭於閩東風格的花崗岩石屋與蜿蜒巷弄，欣賞依山面海的聚落景致，並探訪具有戰地歷史意義的播音站，認識馬祖過去的戰地歲月。行程也走訪馬祖民俗文物館，透過館內展示的傳統生活器物，了解早期島民的生活方式與文化特色，讓孩子從實際走訪與觀察中認識馬祖歷史。",
-      "analysis": {
-        "overview": "馬祖秋冬親子旅遊新玩法 手作生態探索玩出島嶼驚喜。走進北竿芹壁聚落，則能感受截然不同的島嶼風情。親子穿梭於閩東風格的花崗岩石屋與蜿蜒巷弄，欣賞依山面海的聚落景致，並探訪具有戰地歷史意義的播音站，認識馬祖過去的戰地歲月。行程也走訪馬祖民俗文物館，透過館內展示的傳統生活器物，了解早期島民的生活方式與文化特色，讓孩子從實際走訪與觀察中認識馬祖歷史。",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "看動物",
-        "大自然",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-11-27T08:41:00+00:00",
-      "collected_at": "2026-11-27T21:16:08.063813+00:00",
-      "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmizgjbvv95cuxqzzrvdhvjvxe0audbug9sbmdfnfjkz",
-      "title": "台中市民野餐日12/6登場！北屯雙公園推親子足球、食農DIY 600頂漁夫帽限量送",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQZzRvdHVjVXE0aUdBUG9SbmdfNFJKZE1zSW83a1FlLWJXUVE2ZmlLQ1duRXdDTDFEakZwT1dNdzNQdVc5eEVKbkNnbHNQdGVvdXRfT3ZMSHNHdW5KdTU4eU5Kd0lFcmZ4em90YkRqNmFCWFljSExsX0ZUUUJ5OWFNTHVSLUZMZ1Z0UDFCZUVFV01CcGwwSGFjUTZaXzN0RDh2U2d6ZHJ2RTFjX0ZIemVzN3NzWFNwRW1hbXgwQUJvOG9iU0tJbXp2b3ZOSUdacVNHY3Q1Y1hoUVBVbDRzUHRzTlhjRnQtMnRSQ09uTkpHUVgxbDJsRXRlei1GNVBqcWRJRVM1Q3Z5dXIyYzFIaGNsRnFFdlMyY1dCYnBBbE1vcGhFaFJsd19LRmc5Rl9lNW1BWndSU3BSNUdrV3dlZlNQdkh3ZjY0UXJCeU1wTlBB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQZzRvdHVjVXE0aUdBUG9SbmdfNFJKZE1zSW83a1FlLWJXUVE2ZmlLQ1duRXdDTDFEakZwT1dNdzNQdVc5eEVKbkNnbHNQdGVvdXRfT3ZMSHNHdW5KdTU4eU5Kd0lFcmZ4em90YkRqNmFCWFljSExsX0ZUUUJ5OWFNTHVSLUZMZ1Z0UDFCZUVFV01CcGwwSGFjUTZaXzN0RDh2U2d6ZHJ2RTFjX0ZIemVzN3NzWFNwRW1hbXgwQUJvOG9iU0tJbXp2b3ZOSUdacVNHY3Q1Y1hoUVBVbDRzUHRzTlhjRnQtMnRSQ09uTkpHUVgxbDJsRXRlei1GNVBqcWRJRVM1Q3Z5dXIyYzFIaGNsRnFFdlMyY1dCYnBBbE1vcGhFaFJsd19LRmc5Rl9lNW1BWndSU3BSNUdrV3dlZlNQdkh3ZjY0UXJCeU1wTlBB?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台中市民野餐日12/6登場！北屯雙公園推親子足球、食農DIY 600頂漁夫帽限量送。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台中市民野餐日12/6登場！北屯雙公園推親子足球、食農DIY 600頂漁夫帽限量送。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-11-27T03:15:47+00:00",
-      "collected_at": "2026-11-27T04:15:25.152871+00:00",
-      "query": "新竹 苗栗 台中 親子景點"
     }
   ]
 }
