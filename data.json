@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-01T02:00:21.332783+00:00",
+  "updated_at": "2026-12-01T10:54:36.045670+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiokfvx3lxtfbim3nmzvjicvnldewwzufjue9zev9mv",
+      "title": "苗栗大湖草莓季開跑！12月草莓園陸續開放 採果、鐵道自行車打造冬季親子小旅行",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBIM3NMZVJIcVNldEwwZUFJUE9zeV9MVU1ucGVBUnpGbFM5a2Z4X3c0bHM4SGpGRVdpc1E?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBIM3NMZVJIcVNldEwwZUFJUE9zeV9MVU1ucGVBUnpGbFM5a2Z4X3c0bHM4SGpGRVdpc1E?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "苗栗大湖草莓季開跑！12月草莓園陸續開放 採果、鐵道自行車打造冬季親子小旅行。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "苗栗大湖草莓季開跑！12月草莓園陸續開放 採果、鐵道自行車打造冬季親子小旅行。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "ENN台灣電報",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-01T05:33:55+00:00",
+      "collected_at": "2026-12-01T10:54:35.280708+00:00",
+      "query": "台灣 親子景點 最新"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmi9ajbvv95cuxpqnhszu1vn3d6vljemtbur2uwoe5ov",
       "title": "育兒幸福版圖再擴大 台中東區親子館與公園公托同步啟用",
@@ -302,6 +328,33 @@
       "reason": "偏親子住宿或主題房型，適合想降低移動成本的家庭；可優先確認停車、早餐與備品。",
       "published_at": "2026-11-29T10:15:23+00:00",
       "collected_at": "2026-11-29T20:30:10.970568+00:00",
+      "query": "台灣 親子景點 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmigwfbvv95cuxnr3bmcjz6mg1zsejmcgtlmve4ejy1o",
+      "title": "【金台灣山莊】南投鹿谷住宿推薦！原木景觀四人房、絕美山景陽台、在地美食與豐盛早餐，親子旅遊住宿好選擇",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3BMcjZ6MG1zSEJmcGtlMVE4ejY1ODkteEhwYXlaVzJQbmFibmRKTWlNUWJFbklDa0FrYmZBemdwN0I5SGpaNjdyUV9fVWhodmdvS2ZaQTZOWEh4amtHaEFpb2JFUF9uQWtBRVJmakJ4VDAxeTlsYk5xelZBcnpOSjVnZ9IBYkFVX3lxTE1aTUV6ajVhSzdRTVVIOXVnLUtKRFJGWVh4UTFzel9iNU9qaTRRWkJTUFVHaXVZMEhQUlJyeDdBSlpSd0h1S2lIU2JhRzFJYzJCUzRaN2hQZEo5N0hVczNBY3dR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3BMcjZ6MG1zSEJmcGtlMVE4ejY1ODkteEhwYXlaVzJQbmFibmRKTWlNUWJFbklDa0FrYmZBemdwN0I5SGpaNjdyUV9fVWhodmdvS2ZaQTZOWEh4amtHaEFpb2JFUF9uQWtBRVJmakJ4VDAxeTlsYk5xelZBcnpOSjVnZ9IBYkFVX3lxTE1aTUV6ajVhSzdRTVVIOXVnLUtKRFJGWVh4UTFzel9iNU9qaTRRWkJTUFVHaXVZMEhQUlJyeDdBSlpSd0h1S2lIU2JhRzFJYzJCUzRaN2hQZEo5N0hVczNBY3dR?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "【金台灣山莊】南投鹿谷住宿推薦！原木景觀四人房、絕美山景陽台、在地美食與豐盛早餐，親子旅遊住宿好選擇。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "【金台灣山莊】南投鹿谷住宿推薦！原木景觀四人房、絕美山景陽台、在地美食與豐盛早餐，親子旅遊住宿好選擇。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "住宿型行程能降低移動疲勞，對小小孩家庭較友善。",
+        "cons": "價格與房型差異大，親子設施也可能需預約。",
+        "tips": "訂房前確認停車、早餐、嬰幼兒備品與退房時間。"
+      },
+      "source_name": "udn 女子漾",
+      "tags": [
+        "看動物",
+        "大自然",
+        "好玩"
+      ],
+      "reason": "偏親子住宿或主題房型，適合想降低移動成本的家庭；可優先確認停車、早餐與備品。",
+      "published_at": "2026-11-29T10:15:23+00:00",
+      "collected_at": "2026-12-01T10:54:35.918217+00:00",
       "query": "台灣 親子景點 最新"
     },
     {
@@ -783,59 +836,6 @@
       "published_at": "2026-11-28T06:30:00+00:00",
       "collected_at": "2026-11-28T20:01:07.673848+00:00",
       "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-rise-mediacorp-com-archives-164277",
-      "title": "桃園親子周末出遊攻略！5座特色公園免費玩 巨兔、恐龍陪孩子放電",
-      "url": "https://rise-mediacorp.com/archives/164277",
-      "canonical_url": "https://rise-mediacorp.com/archives/164277",
-      "image_url": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "桃園親子周末出遊攻略！5座特色公園免費玩 巨兔、恐龍陪孩子放電。桃園市觀光旅遊局官方臉書粉專樂遊桃園近日彙整了桃園市內5座充滿童趣的「可愛動物主題公園」，從農莊小動物、巨型兔子、台灣藍鵲、吐舌頭狗狗到史前恐龍應有盡有，不僅遊具造型吸睛好拍，更結合多元共融設施，成為親子家庭假日出遊的熱門首選。蘆竹區的兒三環保公園則隱藏一隻趴在地上的藍鵲造型設施。圖：截自樂遊桃園 位於平鎮區的民俗文化公園以穀倉與農莊動物為設計核心，園區內可見牛、 ...",
-      "analysis": {
-        "overview": "桃園親子周末出遊攻略！5座特色公園免費玩 巨兔、恐龍陪孩子放電。桃園市觀光旅遊局官方臉書粉專樂遊桃園近日彙整了桃園市內5座充滿童趣的「可愛動物主題公園」，從農莊小動物、巨型兔子、台灣藍鵲、吐舌頭狗狗到史前恐龍應有盡有，不僅遊具造型吸睛好拍，更結合多元共融設施，成為親子家庭假日出遊的熱門首選。蘆竹區的兒三環保公園則隱藏一隻趴在地上的藍鵲造型設施。圖：截自樂遊桃園 位於平鎮區的民俗文化公園以穀倉與農莊動物為設計核心，園區內可見牛、 ...",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 動物互動與自然觀察能提高孩子參與感。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 互動體驗可能有時段限制，也要留意清潔與洗手動線。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 出發前確認餵食、互動體驗與休園時間。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "rise-mediacorp.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-11-28T00:00:00+00:00",
-      "collected_at": "2026-11-28T20:01:17.354479+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmipkfvx3lxte5zmnbjmzetr0z0eurzntj5bw1kmvvcq",
-      "title": "【宜蘭親子景點】溪和水產觀光工廠｜免曬太陽的雨天備案！帶女兒體驗貝殼DIY、吻仔魚與櫻花蝦海味試吃超滿足",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZMnBjMzEtR0Z0eURzNTJ5bW1KMVVCQnR2UGxSa2l0eUNnbVIyY2k5WmVmcWI2bnR0aTQxcWFn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZMnBjMzEtR0Z0eURzNTJ5bW1KMVVCQnR2UGxSa2l0eUNnbVIyY2k5WmVmcWI2bnR0aTQxcWFn?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "【宜蘭親子景點】溪和水產觀光工廠｜免曬太陽的雨天備案！帶女兒體驗貝殼DIY、吻仔魚與櫻花蝦海味試吃超滿足。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "【宜蘭親子景點】溪和水產觀光工廠｜免曬太陽的雨天備案！帶女兒體驗貝殼DIY、吻仔魚與櫻花蝦海味試吃超滿足。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
-        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
-        "tips": "可先預約或確認場次，並安排附近用餐點。"
-      },
-      "source_name": "潔妮食旅生活",
-      "tags": [
-        "看動物",
-        "室內",
-        "好玩"
-      ],
-      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
-      "published_at": "2026-11-27T15:35:42+00:00",
-      "collected_at": "2026-11-27T21:15:56.807040+00:00",
-      "query": "台灣 雨天 親子 室內 景點"
     }
   ]
 }
