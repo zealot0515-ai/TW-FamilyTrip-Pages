@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:02:37.073107+00:00",
+  "updated_at": "2026-12-03T21:32:48.827120+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
@@ -92,6 +92,73 @@
       "published_at": "2026-12-02T23:28:00+00:00",
       "collected_at": "2026-12-03T15:02:32.909499+00:00",
       "query": "台南 高雄 屏東 親子景點"
+    },
+    {
+      "id": "https-tw-news-yahoo-com-e8-90-8c-e9-b9-bf-e5-af-b6-e5-af-b6-e8-bf-8e-e8-b3-93-e9",
+      "title": "萌鹿寶寶迎賓！鹿港共融遊戲場開放　孩子玩翻天",
+      "url": "https://tw.news.yahoo.com/%E8%90%8C%E9%B9%BF%E5%AF%B6%E5%AF%B6%E8%BF%8E%E8%B3%93-%E9%B9%BF%E6%B8%AF%E5%85%B1%E8%9E%8D%E9%81%8A%E6%88%B2%E5%A0%B4%E9%96%8B%E6%94%BE-%E5%AD%A9%E5%AD%90%E7%8E%A9%E7%BF%BB%E5%A4%A9-235554710.html",
+      "canonical_url": "https://tw.news.yahoo.com/%E8%90%8C%E9%B9%BF%E5%AF%B6%E5%AF%B6%E8%BF%8E%E8%B3%93-%E9%B9%BF%E6%B8%AF%E5%85%B1%E8%9E%8D%E9%81%8A%E6%88%B2%E5%A0%B4%E9%96%8B%E6%94%BE-%E5%AD%A9%E5%AD%90%E7%8E%A9%E7%BF%BB%E5%A4%A9-235554710.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/8573c55b14b020d3477812f489d90d643c39f00733347a88f7393f1cc25656db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F464c79b90cb90fe4e3973ba824e58634.jpg",
+      "images": [
+        "https://s.yimg.com/lo/mysterio/api/8573c55b14b020d3477812f489d90d643c39f00733347a88f7393f1cc25656db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F464c79b90cb90fe4e3973ba824e58634.jpg",
+        "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png",
+        "https://s.yimg.com/lo/mysterio/api/b077b785c9fd85f8751aaaf67c8eb268dcaf3590e4faecc2ddb410631a18ad8f/lightyear_networkapi/resizefill_h48%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F94160019cc7c276fc733c7e27006d6a6-1_3272.png",
+        "https://s.yimg.com/lo/mysterio/api/701fda35a8804b18489f8f4868e6bbda9d8e8c3ba5b7403129ed656feab7da1d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F464c79b90cb90fe4e3973ba824e58634.jpg",
+        "https://s.yimg.com/lo/mysterio/api/0323a50c5187e31a39d6d9acc2cc3d6a98e3d045359b469bf40f44c8bb2bd29b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2Fe3919f5af7ad22e345e387fa8747febe.jpg",
+        "https://s.yimg.com/lo/mysterio/api/77353c6b8032e944a30370a2738c30b65b7e21d4a5b103d5b91d3bef26abe74f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F080bcc79d7048766ad46e4ffc02cce58.jpg",
+        "https://s.yimg.com/lo/mysterio/api/0984d4a979ee8533680f6b7ef48b63b2b29190cc22bd0725c655da593c912965/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F35724ced5f30107f6e4890fa25c7e6f5.jpg",
+        "https://s.yimg.com/lo/mysterio/api/a260cc097f11d363c62ba4e0607cbf6ab50f6caaeae4156e47c0f2c671c1e01b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2Fb47d877728bdc7ab8469fbc113be746e.jpg"
+      ],
+      "summary": "萌鹿寶寶迎賓！鹿港共融遊戲場開放　孩子玩翻天。鹿港共融遊戲場開放 孩子玩翻天\",\"position\":3}]} Yahoo新聞 社會地方 萌鹿寶寶迎賓！鹿港共融遊戲場開放 孩子玩翻天 {\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"author\":{\"@type\":\"Person\",\"jobTitle\":\"\",\"name\":\"張 溎壕\",\"url\":\"\"},\"creator\":{\"@type\":\"Perso",
+      "analysis": {
+        "overview": "萌鹿寶寶迎賓！鹿港共融遊戲場開放　孩子玩翻天。鹿港共融遊戲場開放 孩子玩翻天\",\"position\":3}]} Yahoo新聞 社會地方 萌鹿寶寶迎賓！鹿港共融遊戲場開放 孩子玩翻天 {\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"author\":{\"@type\":\"Person\",\"jobTitle\":\"\",\"name\":\"張 溎壕\",\"url\":\"\"},\"creator\":{\"@type\":\"Perso",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "tw.news.yahoo.com",
+      "tags": [
+        "看動物"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-02T15:56:00+00:00",
+      "collected_at": "2026-12-03T21:32:47.731715+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
+    },
+    {
+      "id": "https-n-yam-com-article-20261202225253",
+      "title": "鹿港鎮生態公園兒童遊戲場啟用   再添鹿港親子放電新亮點 | 蕃新聞",
+      "url": "https://n.yam.com/Article/20261202225253",
+      "canonical_url": "https://n.yam.com/Article/20261202225253",
+      "image_url": "https://n.yam.com/images/logo.png",
+      "images": [
+        "https://n.yam.com/images/logo.png",
+        "https://ni.yam.com/20261201/mmexport1796113428873-a250bbd1e43d3898.webp",
+        "https://ni.yam.com/20261202/BasbppWF0U4S3JRBzVFA-c83f5026ead619a8.webp",
+        "https://ni.yam.com/20261202/KBzE1zI8syZQ5Q27oC73-969e9240fc8c757b.webp",
+        "https://ni.yam.com/20261202/h2wtHt2WdpwUt69Z9yl7-4b60f7255f7c46de.webp",
+        "https://ni.yam.com/20261202/UDf4nHn55KQHcXbOGoWc-4eb4ddf1d4c9988e.webp",
+        "https://ni.yam.com/20261202/V0FAdfteIDqZLs3VRkpt-602323191b53b565.webp",
+        "https://ni.yam.com/20261202/149986b1009629cfc9-72b222fd3db10fb7.webp"
+      ],
+      "summary": "鹿港鎮生態公園兒童遊戲場啟用   再添鹿港親子放電新亮點 | 蕃新聞。記者蕭麗鳳/彰化報導 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第23座共融式特色公園，目前也還有3座正在施工中，遊戲場啟用後，將向外連結鹿港老街與未來轉運站人潮，為文化古都注入嶄新的觀光活力，吸引全國遊客來彰化旅遊，感受宜居城市的魅力。縣長王惠美表示，鹿港生態公園緊鄰鹿江國中小，以及鹿港轉運站與五星級酒店，未來更有鹿港文化館，讓遊客及鄉親，都能有十分優質的遊憩空間。走進全新的遊戲場，最先映入眼簾的是入口處俏皮可愛的「萌鹿寶寶」裝置藝術，熱情迎接每一位到訪的遊客；去年參訪丹麥後引進的大型立體彈跳床「雲朵蹦丘」大型立體彈跳床，讓民眾彷彿在雲朵上盡情的跳躍。",
+      "analysis": {
+        "overview": "鹿港鎮生態公園兒童遊戲場啟用   再添鹿港親子放電新亮點 | 蕃新聞。記者蕭麗鳳/彰化報導 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。 住宿型行程能降低移動疲勞，對小小孩家庭較友善。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。 價格與房型差異大，親子設施也可能需預約。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。 訂房前確認停車、早餐、嬰幼兒備品與退房時間。"
+      },
+      "source_name": "n.yam.com",
+      "tags": [
+        "看動物",
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
+      "published_at": "2026-12-02T12:20:00+00:00",
+      "collected_at": "2026-12-03T21:32:48.655706+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
     },
     {
       "id": "https-n-yam-com-article-20261202485805",
@@ -843,58 +910,6 @@
       "published_at": "2026-11-30T03:48:13+00:00",
       "collected_at": "2026-12-01T02:00:19.347556+00:00",
       "query": "台灣 週末親子 去哪裡"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiukfvx3lxtfbjug1uujqyzup0zmuztedacvnubdfxq",
-      "title": "耶誕連休三天怎麼玩？劍潭站親子一日行程看馬戲音樂劇、逛天文館科教館兒童新樂園延長到晚上8點",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjUG1uUjQyZUp0ZmUzTEdacVNubDFxQlhVNmkycnNRWmpqRjJqRm1OMFdBZEFsSU04WE5NSGI2eDFkRVRMUVlBc0t0Q1cwb2RmVHc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjUG1uUjQyZUp0ZmUzTEdacVNubDFxQlhVNmkycnNRWmpqRjJqRm1OMFdBZEFsSU04WE5NSGI2eDFkRVRMUVlBc0t0Q1cwb2RmVHc?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "耶誕連休三天怎麼玩？劍潭站親子一日行程看馬戲音樂劇、逛天文館科教館兒童新樂園延長到晚上8點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "耶誕連休三天怎麼玩？劍潭站親子一日行程看馬戲音樂劇、逛天文館科教館兒童新樂園延長到晚上8點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "蕃新聞",
-      "tags": [
-        "看動物",
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-11-30T03:48:13+00:00",
-      "collected_at": "2026-12-02T10:51:15.823878+00:00",
-      "query": "台灣 週末親子 去哪裡"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmi6ajbvv95cuxpujnovmd1vkizy1haelfslv9fbjnyy",
-      "title": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUjNOVmd1VkIzY1haelFsLV9FbjNyY0Jsbk14dVh6UElIcTJXOVVWT2dLRUxXelJDNUhBV0JCakg1aFJUMU1vREFkX1laZEpWLWwtNkJDZzNqeTJZeTd5aVRaR2xRZ01EOXlCNDByNEdXS2h3d3I4VHF2bGExTVBFR2FKQnN2Zk11dWZnOExhX2RfbHNTNGJUNVNGSy03UEhVMWdhNjQzb1dpMWtyYy1mczRIRUFsTkp1MTdoUEkxMmZlaEtocDV5R2ZUZ01aUGhxMjM3U1YxTkpCclZWLVpUOTU2dkxFeFdpZHJqWjV2NkZGUXpGZEg5NmJxVTRLOXFLS0ppVkN1YmpiWGEzSF9PaV9HcjZRQXQ4d3Z0Ri1VeXVwUVUtaXA4dnk1MG9SZDdIMjktZmRrYlFpSDFyRDI2MTlJNDBFMV8xeW1zeWQ3dVJXcjUtUV9YMjc3TGdyVkZRN0JZdXdWUi0?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPUjNOVmd1VkIzY1haelFsLV9FbjNyY0Jsbk14dVh6UElIcTJXOVVWT2dLRUxXelJDNUhBV0JCakg1aFJUMU1vREFkX1laZEpWLWwtNkJDZzNqeTJZeTd5aVRaR2xRZ01EOXlCNDByNEdXS2h3d3I4VHF2bGExTVBFR2FKQnN2Zk11dWZnOExhX2RfbHNTNGJUNVNGSy03UEhVMWdhNjQzb1dpMWtyYy1mczRIRUFsTkp1MTdoUEkxMmZlaEtocDV5R2ZUZ01aUGhxMjM3U1YxTkpCclZWLVpUOTU2dkxFeFdpZHJqWjV2NkZGUXpGZEg5NmJxVTRLOXFLS0ppVkN1YmpiWGEzSF9PaV9HcjZRQXQ4d3Z0Ri1VeXVwUVUtaXA4dnk1MG9SZDdIMjktZmRrYlFpSDFyRDI2MTlJNDBFMV8xeW1zeWQ3dVJXcjUtUV9YMjc3TGdyVkZRN0JZdXdWUi0?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台南新營全民運動館正式竣工！戶外兒童遊戲場同步揭幕！。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-11-30T03:01:05+00:00",
-      "collected_at": "2026-11-30T03:26:45.872544+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
     }
   ]
 }
