@@ -1,8 +1,110 @@
 {
-  "updated_at": "2026-12-05T03:38:58.219301+00:00",
+  "updated_at": "2026-12-05T20:28:36.865806+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmi7gjbvv95cuxqthpqrld5lujhafzra20ztnezu3fxo",
+      "title": "楊梅2026桃園仙草嘉年華開幕 張善政市長邀親子共遊紫花海",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTHpqRld5LUJhaFZra20zTnEzU3FxOFA1VkM5bkRLNW52Y3hNd2dlUXZmQjhuajl5VjNXRjQ5czB3RzdrOGhqOG5tMFRIelFPTUkzYU1aNkw1OEJkU1h3V1V2N19oYkRNOXZHS3QtdDdwTXpUclA5ZkdUd2k1dnJKQmc1enJkWXVoLTA5TjZmdlVMNFpWN1dJdkxnWm9XOGkwXzdKY2V6Y1VpYlo0NVpXV2tGbldZdXI4RkRRNlI1ZGRGMm8taE1FNFJDVEVvY3pUY1U0WGM1dndDR3lxRUxiVVBkM3dvLVM0MnZkVzlmVm5ic1gwTmNNR29Tc1RYRGxxU1JLNzFtaGVUVDFWdVA2cmZ3VGZLVzNRWnFPal9wVVlycnJnc2c5MTg5SVVycURqcTlRWi1IdERjU3E2VzFkR3FaZnNsVmlOY0hrMmtqV1NfYzNPVHpLdlYzMEtfZmw0bXgzUzNWbUh5QlJKNmc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTHpqRld5LUJhaFZra20zTnEzU3FxOFA1VkM5bkRLNW52Y3hNd2dlUXZmQjhuajl5VjNXRjQ5czB3RzdrOGhqOG5tMFRIelFPTUkzYU1aNkw1OEJkU1h3V1V2N19oYkRNOXZHS3QtdDdwTXpUclA5ZkdUd2k1dnJKQmc1enJkWXVoLTA5TjZmdlVMNFpWN1dJdkxnWm9XOGkwXzdKY2V6Y1VpYlo0NVpXV2tGbldZdXI4RkRRNlI1ZGRGMm8taE1FNFJDVEVvY3pUY1U0WGM1dndDR3lxRUxiVVBkM3dvLVM0MnZkVzlmVm5ic1gwTmNNR29Tc1RYRGxxU1JLNzFtaGVUVDFWdVA2cmZ3VGZLVzNRWnFPal9wVVlycnJnc2c5MTg5SVVycURqcTlRWi1IdERjU3E2VzFkR3FaZnNsVmlOY0hrMmtqV1NfYzNPVHpLdlYzMEtfZmw0bXgzUzNWbUh5QlJKNmc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "楊梅2026桃園仙草嘉年華開幕 張善政市長邀親子共遊紫花海。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "楊梅2026桃園仙草嘉年華開幕 張善政市長邀親子共遊紫花海。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-05T09:40:24+00:00",
+      "collected_at": "2026-12-05T20:28:33.040451+00:00",
+      "query": "台灣 週末親子 去哪裡"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmibefvx3lxte1mbgxpbjdobglsrulmwktsstgwzuoyw",
+      "title": "桃園楊梅「紫」爆了！2.5公頃仙草花海盛開佩佩豬陪親子探險- 瘋台灣",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MbGxPbjdObGlsRUlMWktSSTgwZUoyWlQ5T0Fmckh1VW11cE42YXBNNzJDb2FhRk1zd3JtX2NRWS1lWVNvNFA4MkFXSG5KaF9RMjFBR2t4NnBhd0t0V2hnTWhSc1AzQ05VckFUMw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MbGxPbjdObGlsRUlMWktSSTgwZUoyWlQ5T0Fmckh1VW11cE42YXBNNzJDb2FhRk1zd3JtX2NRWS1lWVNvNFA4MkFXSG5KaF9RMjFBR2t4NnBhd0t0V2hnTWhSc1AzQ05VckFUMw?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "桃園楊梅「紫」爆了！2.5公頃仙草花海盛開佩佩豬陪親子探險- 瘋台灣。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "桃園楊梅「紫」爆了！2.5公頃仙草花海盛開佩佩豬陪親子探險- 瘋台灣。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "觸mii",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-05T08:22:56+00:00",
+      "collected_at": "2026-12-05T20:28:33.604272+00:00",
+      "query": "台灣 親子旅遊 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmiyefvx3lxtfa0tk05czfit19lm080ql8xnfzzx25ee",
+      "title": "台灣閱讀節今登場 12座故事屋打造親子閱讀樂園",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Tk05czFiT19LM080Ql8xNFZzX25EeWNDLU9MV0VNOVhSSm5uZVE0NkU3U0hCc2JJQm1wOGE1SU1xekxOODloWkFpLXowYVM1YTNjVlBzQkd4OHFBTTZPTtIBZkFVX3lxTE56MWNDUFRFOHNoaFZ6QWN0bVVJQzM2bVR6NXJTekQtc3pocGwta2t6SWIwOVVpSU0tOTlDcWkzRHBjTENuSE5fcnM1clFHUDdQbl80d0ZVWmVuc3gwVTl5ek4yQzNXQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Tk05czFiT19LM080Ql8xNFZzX25EeWNDLU9MV0VNOVhSSm5uZVE0NkU3U0hCc2JJQm1wOGE1SU1xekxOODloWkFpLXowYVM1YTNjVlBzQkd4OHFBTTZPTtIBZkFVX3lxTE56MWNDUFRFOHNoaFZ6QWN0bVVJQzM2bVR6NXJTekQtc3pocGwta2t6SWIwOVVpSU0tOTlDcWkzRHBjTENuSE5fcnM1clFHUDdQbl80d0ZVWmVuc3gwVTl5ek4yQzNXQQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台灣閱讀節今登場 12座故事屋打造親子閱讀樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台灣閱讀節今登場 12座故事屋打造親子閱讀樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "自由藝文網",
+      "tags": [
+        "放電",
+        "好玩"
+      ],
+      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
+      "published_at": "2026-12-05T06:15:00+00:00",
+      "collected_at": "2026-12-05T20:28:34.150066+00:00",
+      "query": "台灣 遊樂園 親子 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmi5ajbvv95cuxqz0ryzdroemjlsc0wzm1hlwrzt2xkz",
+      "title": "台北二二八紀念公園115年12月5日辦托育活動 巨型獺獺氣偶陪親子同樂",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQZ0RyZDROemJlSC0wZm1hLWRZT2xkZnBNUExXUHRic2RkTEdaZWYzZjlFUlZWbmhXT1otVVg3Ykx6dWVKZnp5S1RrVWtHOC1KeU40cUllWTVhWkprY3V2MkVPTUlnbnA2QlJWMTdGcmY0S3B3VHEyNVM3OVNTTlV4RzltNFF6bHZyN3Y0T3RkSFBBU0E0X2tRSWkzZmF6aFhFdGFONXFyZmUwMGJiSjN6YkdtRW9TWlJnUFBQMXl1Q0ZkUktHNGUxbV8yaEloMU5iZHgyY0h5d0JrTThjN2pjelBrR2RjWnNnYXhaY1JyTXdoVjFRbGZpSFNpQjJMV0JiX0tJVXVYRDY5T2ZyTGhoaDRNWnFQNGFKSG9VZ0I3WnVxdS1pSEJuS3J0LXpvRUtFVmxlTmRYc2wwX0FvdkJaQ0F4THo3UXVjRkVXNFUwRUNsWWdNZURnY0N1Q2lOV1RfRUhCWA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQZ0RyZDROemJlSC0wZm1hLWRZT2xkZnBNUExXUHRic2RkTEdaZWYzZjlFUlZWbmhXT1otVVg3Ykx6dWVKZnp5S1RrVWtHOC1KeU40cUllWTVhWkprY3V2MkVPTUlnbnA2QlJWMTdGcmY0S3B3VHEyNVM3OVNTTlV4RzltNFF6bHZyN3Y0T3RkSFBBU0E0X2tRSWkzZmF6aFhFdGFONXFyZmUwMGJiSjN6YkdtRW9TWlJnUFBQMXl1Q0ZkUktHNGUxbV8yaEloMU5iZHgyY0h5d0JrTThjN2pjelBrR2RjWnNnYXhaY1JyTXdoVjFRbGZpSFNpQjJMV0JiX0tJVXVYRDY5T2ZyTGhoaDRNWnFQNGFKSG9VZ0I3WnVxdS1pSEJuS3J0LXpvRUtFVmxlTmRYc2wwX0FvdkJaQ0F4THo3UXVjRkVXNFUwRUNsWWdNZURnY0N1Q2lOV1RfRUhCWA?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台北二二八紀念公園115年12月5日辦托育活動 巨型獺獺氣偶陪親子同樂。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台北二二八紀念公園115年12月5日辦托育活動 巨型獺獺氣偶陪親子同樂。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-05T06:05:00+00:00",
+      "collected_at": "2026-12-05T20:28:34.669854+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmiuefvx3lxte9ftdazcuwzynlmotnksu9vwukyae0xa",
       "title": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」， 適合全家大小來玩",
@@ -448,6 +550,31 @@
       "query": "台灣 兒童遊戲場 新景點"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmivkfvx3lxtfb6zlrqvxlbohfkamfietczzklim3hln",
+      "title": "2027 宜蘭國際童玩藝術節時間未定亞洲首個兒童主題CIOFF 認證民俗藝術節五結鄉冬山河親水公園展出",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6ZlRQVXlBOHFKamFIeTczZklIM3hLNFg0Nm56Q3V0bWJLakUwaDBvbHQwMkdDTEhWUkxUeGJMSjNYcGNxMHJCR3lSWXpTOWVmNEZQejFR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6ZlRQVXlBOHFKamFIeTczZklIM3hLNFg0Nm56Q3V0bWJLakUwaDBvbHQwMkdDTEhWUkxUeGJMSjNYcGNxMHJCR3lSWXpTOWVmNEZQejFR?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "2027 宜蘭國際童玩藝術節時間未定亞洲首個兒童主題CIOFF 認證民俗藝術節五結鄉冬山河親水公園展出。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "2027 宜蘭國際童玩藝術節時間未定亞洲首個兒童主題CIOFF 認證民俗藝術節五結鄉冬山河親水公園展出。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。"
+      },
+      "source_name": "moonvoke.com",
+      "tags": [
+        "大自然"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-02T06:42:10+00:00",
+      "collected_at": "2026-12-05T20:28:35.189278+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
       "id": "https-more-news-tw-783534",
       "title": "再添鹿港親子放電新亮點！ 鹿港鎮生態公園兒童遊戲場啟用",
       "url": "https://more-news.tw/783534/",
@@ -497,6 +624,32 @@
       "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
       "published_at": "2026-12-02T05:30:56+00:00",
       "collected_at": "2026-12-02T10:51:05.822320+00:00",
+      "query": "台灣 週末親子 去哪裡"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmiz0fvx3lxtfbjne8zz0zkunfeqvjmb29oslv5wlvqa",
+      "title": "親子週末去哪玩？樂活苗栗健康嘉年華 12/5竹南獅山公園登場",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjNE8zZ0ZkUnFEQVJMb29oSlV5WlVqa0VzOGVzOWoySVVrWGxuczExVERfUE1jTGtobjdVRW5wTnQ4UEZDNWpRYWNkeDNoLURxaFBab0FDWURIWEpTbnhzbUJXb2RIRjjSAWxBVV95cUxPZWVheVR2VHpKdjJ2RG1aZ3ZibHhrTlJfX2dNazJGVnBxT3NsMVJWV2w2Mk9rcnJESmFKckJpWEZ1S2xjbWJjdWhaTmlxSGFsU3plZm5Fcld1RXlNYmd3SXNoX2FBNEtKSUhodmY?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjNE8zZ0ZkUnFEQVJMb29oSlV5WlVqa0VzOGVzOWoySVVrWGxuczExVERfUE1jTGtobjdVRW5wTnQ4UEZDNWpRYWNkeDNoLURxaFBab0FDWURIWEpTbnhzbUJXb2RIRjjSAWxBVV95cUxPZWVheVR2VHpKdjJ2RG1aZ3ZibHhrTlJfX2dNazJGVnBxT3NsMVJWV2w2Mk9rcnJESmFKckJpWEZ1S2xjbWJjdWhaTmlxSGFsU3plZm5Fcld1RXlNYmd3SXNoX2FBNEtKSUhodmY?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "親子週末去哪玩？樂活苗栗健康嘉年華 12/5竹南獅山公園登場。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "親子週末去哪玩？樂活苗栗健康嘉年華 12/5竹南獅山公園登場。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "自由時報",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-02T05:30:56+00:00",
+      "collected_at": "2026-12-05T20:28:35.704811+00:00",
       "query": "台灣 週末親子 去哪裡"
     },
     {
@@ -713,196 +866,6 @@
       "published_at": "2026-12-02T00:00:00+00:00",
       "collected_at": "2026-12-04T11:03:37.199254+00:00",
       "query": "台灣 免費親子景點"
-    },
-    {
-      "id": "https-news-pchome-com-tw-expense-lifetoutiao-20261202-index-79621907454432315013",
-      "title": "韓國人氣女神金娜妍空降宜蘭！星夢森林劇場打造全台「一日園長」夢幻見面會",
-      "url": "https://news.pchome.com.tw/expense/lifetoutiao/20261202/index-79621907454432315013.html",
-      "canonical_url": "https://news.pchome.com.tw/expense/lifetoutiao/20261202/index-79621907454432315013.html",
-      "image_url": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "韓國人氣女神金娜妍空降宜蘭！星夢森林劇場打造全台「一日園長」夢幻見面會。宜蘭知名親子旅遊景點「星夢森林劇場 STARDREAM」宣布，將於2026年12月13日邀請韓國人氣女神金娜妍（김나연／KIM NA YEON）擔任一日園長，舉辦別開生面的粉絲見面會，將韓流應援文化與療癒系動物樂園結合，為台灣粉絲帶來不同於傳統見面會的沉浸式娛樂體驗。",
-      "analysis": {
-        "overview": "韓國人氣女神金娜妍空降宜蘭！星夢森林劇場打造全台「一日園長」夢幻見面會。宜蘭知名親子旅遊景點「星夢森林劇場 STARDREAM」宣布，將於2026年12月13日邀請韓國人氣女神金娜妍（김나연／KIM NA YEON）擔任一日園長，舉辦別開生面的粉絲見面會，將韓流應援文化與療癒系動物樂園結合，為台灣粉絲帶來不同於傳統見面會的沉浸式娛樂體驗。",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 動物互動與自然觀察能提高孩子參與感。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 互動體驗可能有時段限制，也要留意清潔與洗手動線。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 出發前確認餵食、互動體驗與休園時間。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-01T23:44:00+00:00",
-      "collected_at": "2026-12-02T17:27:38.387623+00:00",
-      "query": "台灣 動物農場 親子 景點"
-    },
-    {
-      "id": "https-www-marieclaire-com-tw-lifestyle-travel-97415",
-      "title": "高雄新地標！南台灣最大「高雄漫畫圖書館」4大亮點：免費看3.2萬本漫畫、12/1進駐質感咖啡廳",
-      "url": "https://www.marieclaire.com.tw/lifestyle/travel/97415",
-      "canonical_url": "https://www.marieclaire.com.tw/lifestyle/travel/97415",
-      "image_url": "https://ia.marieclaire.com.tw/assets/mc/202612/6B0FC62D394001796195885.jpeg",
-      "images": [
-        "https://ia.marieclaire.com.tw/assets/mc/202612/6B0FC62D394001796195885.jpeg",
-        "https://im.marieclaire.com.tw/s300c400h100b0webp100/assets/mc/202611/6B0D1F40812A71796022080.jpeg",
-        "https://ian.marieclaire.com.tw/assets/mc/202612/6B0FC62D394001796195885.jpeg?t=sc&w=1200%2C675&format=jpg",
-        "https://ian.marieclaire.com.tw/assets/mc/202612/6B0FC5E1F31771796195809.jpeg?t=auto&w=1200%2C675&format=jpg",
-        "https://ian.marieclaire.com.tw/assets/mc/202612/6B0FC5E6119771796195814.jpeg?t=auto&w=1200%2C675&format=jpg",
-        "https://ian.marieclaire.com.tw/assets/mc/202612/6B0FC5ECBAEB31796195820.jpeg?t=auto&w=1200%2C675&format=jpg",
-        "https://ian.marieclaire.com.tw/assets/mc/202612/6B0FC5A64F8AD1796195750.png?t=auto&w=1200%2C675&format=jpg",
-        "https://ian.marieclaire.com.tw/assets/mc/202612/6B0FC57278BD61796195698.png?t=auto&w=1200%2C675&format=jpg"
-      ],
-      "summary": "高雄新地標！南台灣最大「高雄漫畫圖書館」4大亮點：免費看3.2萬本漫畫、12/1進駐質感咖啡廳。SUBSCRIBE 站內搜尋 風格學院 會員登入 by Benny - 2026/12/02 更新 Photo／高雄市政府文化局﻿ 高雄又多了一處值得朝聖的藝文新地標！擁有33年歷史的高雄市立圖書館鹽埕分館，將原高雄國際會議中心展覽大廳變身為「高雄漫畫圖書館」，以3.2萬冊漫畫成為南台灣最大規模的漫畫圖書館。館內不僅將7座實體貨櫃改造成漫畫閱讀與策展空間，更把壽山、愛河等城市地景融入設計，更引進咖啡餐飲品牌、打造親子共讀城堡及立體攀爬網。從漫畫迷、設計愛好者到親子家庭，都能在這裡找到屬於自己的愜意時光！以下整理高雄漫畫圖書館4大亮點及交通資訊，快找時間去親身感受。「高雄漫畫圖書館」亮點 漫畫迷必須朝聖！有著33年歷史「高雄市立圖書館鹽埕分館」遷址、把原高雄國際會議中心一樓展覽大廳重新改造成「高雄漫畫圖書館」，整間藏書達6.5萬冊，漫畫更高達3.2萬冊，占全館藏書一半，是南台灣最大的漫畫圖書館！館內更把7座實體貨櫃分別打造4座主題漫畫艙、3座策展艙，讀者們能依題材找書或漫畫，還能從手稿與作者介紹認識作品與背後故事。",
-      "analysis": {
-        "overview": "高雄新地標！南台灣最大「高雄漫畫圖書館」4大亮點：免費看3.2萬本漫畫、12/1進駐質感咖啡廳。SUBSCRIBE 站內搜尋 風格學院 會員登入 by Benny - 2026/12/02 更新 Photo／高雄市政府文化局﻿ 高雄又多了一處值得朝聖的藝文新地標！擁有33年歷史的高雄市立圖書館鹽埕分館，將原高雄國際會議中心展覽大廳變身為「高雄漫畫圖書館」，以3.2萬冊漫畫成為南台灣最大規模的漫畫圖書館。館內不僅將7座實體貨櫃改造成漫畫閱讀與策展空間，更把壽山、愛河等城市地景融入設計，更引進咖啡餐飲品牌、打造親子共讀",
-        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
-        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
-        "tips": "可先預約或確認場次，並安排附近用餐點。"
-      },
-      "source_name": "marieclaire.com.tw",
-      "tags": [
-        "室內",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-01T22:48:00+00:00",
-      "collected_at": "2026-12-02T10:51:08.683347+00:00",
-      "query": "台灣 親子放電 景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiiafbvv95cuxorhj0btzwqwz3s3rtteffcgqzczjqn",
-      "title": "台中第二市場停車場變身親子樂園！12/5「小石光市集」登場石頭尋寶、DIY手作一次玩- 生活新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORHJ0bTZWQWZ3S3RtTEFfcGQzczJqN0xBUXZkWVhVdVRMZ3p1aFlNQzNTRG5Md0pWcnRMMEo4dnJUbjk4RjRiMXRaaGFEZWJmRFBjUHY3UG52QVF4MTFrVEZTeFJIb2RGcTBBTmxFbS1QalJTeHVmcVlMWm4xU2RERzd2TV9ZcmZL?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORHJ0bTZWQWZ3S3RtTEFfcGQzczJqN0xBUXZkWVhVdVRMZ3p1aFlNQzNTRG5Md0pWcnRMMEo4dnJUbjk4RjRiMXRaaGFEZWJmRFBjUHY3UG52QVF4MTFrVEZTeFJIb2RGcTBBTmxFbS1QalJTeHVmcVlMWm4xU2RERzd2TV9ZcmZL?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台中第二市場停車場變身親子樂園！12/5「小石光市集」登場石頭尋寶、DIY手作一次玩- 生活新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台中第二市場停車場變身親子樂園！12/5「小石光市集」登場石頭尋寶、DIY手作一次玩- 生活新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "PChome Online新聞",
-      "tags": [
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-01T21:01:53+00:00",
-      "collected_at": "2026-12-02T10:51:09.167221+00:00",
-      "query": "台灣 遊樂園 親子 最新"
-    },
-    {
-      "id": "https-www-ntdtv-com-tw-b5-20261202-video-412606-html",
-      "title": "鹿港親子放電新地標！ 鹿港生態公園兒童遊戲場啟用 - 新唐人亞太電視台",
-      "url": "https://www.ntdtv.com.tw/b5/20261202/video/412606.html?%E9%B9%BF%E6%B8%AF%E8%A6%AA%E5%AD%90%E6%94%BE%E9%9B%BB%E6%96%B0%E5%9C%B0%E6%A8%99%EF%BC%81%20%E9%B9%BF%E6%B8%AF%E7%94%9F%E6%85%8B%E5%85%AC%E5%9C%92%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E5%95%9F%E7%94%A8",
-      "canonical_url": "https://www.ntdtv.com.tw/b5/20261202/video/412606.html",
-      "image_url": "https://www.ntdtv.com.tw/public/uploads/assets/2026/12/02/2026-12-02-6b0fe47fd3265.jpg",
-      "images": [
-        "https://www.ntdtv.com.tw/public/uploads/assets/2026/12/02/2026-12-02-6b0fe47fd3265.jpg",
-        "https://www.ntdtv.com.tw/staticelement/img/main/view_ico.jpg",
-        "https://www.ntdtv.com.tw/staticelement/img/linebutton_84x20_zh-hant.png",
-        "https://www.ntdtv.com.tw/staticelement/img/morning_banner.jpg",
-        "https://www.ntdtv.com.tw/staticelement/img/afternoon_banner.jpg",
-        "https://www.ntdtv.com.tw/staticelement/img/night_banner.jpg",
-        "https://www.ntdtv.com.tw/media/images/20141031/2841-ss.jpg",
-        "https://www.ntdtv.com.tw/image/2014/10/31/20141031-29531855-ss.jpg"
-      ],
-      "summary": "鹿港親子放電新地標！ 鹿港生態公園兒童遊戲場啟用 - 新唐人亞太電視台。啟用儀式 （彰化縣縣政府提供） 【新唐人亞太台 2026 年 12 月 02 日訊】鹿港鎮再添親子遊憩新亮點！鹿港鎮生態公園兒童遊戲場，今（2）日正式啟用。彰化縣政府投入4,500萬元，以在地意象「梅花鹿」為主題，規劃不同年齡層適用的遊樂設施，結合生態、運動及休閒功能，打造全齡共融的公園空間，也為鹿港觀光再添新亮點。彰化縣長王惠美表示，鹿港生態公園兒童遊戲場，是全縣第23座共融式特色公園，縣府持續推動「童趣、全齡、自然」特色公園，目前另有3座正在施工中。園區鄰近鹿江國中小、鹿港轉運站及未來鹿港文化館，周邊還有旅宿設施，期盼透過遊憩空間串聯鹿港老街及周邊觀光景點，吸引更多親子家庭到訪。王惠美指出，鹿港全民運動館預計年底完工，近期動土的兒童智慧運動館也將進一步完善地方運動設施，提供居民更多元的休閒選擇。遊戲場入口設有「萌鹿寶寶」裝置藝術，園區並引進大型立體彈跳床「雲朵蹦丘」，提供孩童不同的遊戲體驗。設施依年齡及活動需求分區，學齡前及低年級兒童可使用鞦韆、爬網、旋轉盤及搖搖馬；中高年級學童則有滑索及體能挑戰區，透過攀爬、平衡及擺盪訓練體能與協調能力。",
-      "analysis": {
-        "overview": "鹿港親子放電新地標！ 鹿港生態公園兒童遊戲場啟用 - 新唐人亞太電視台。啟用儀式 （彰化縣縣政府提供） 【新唐人亞太台 2026 年 12 月 02 日訊】鹿港鎮再添親子遊憩新亮點！鹿港鎮生態公園兒童遊戲場，今（2）日正式啟用。彰化縣政府投入4,500萬元，以在地意象「梅花鹿」為主題，規劃不同年齡層適用的遊樂設施，結合生態、運動及休閒功能，打造全齡共融的公園空間，也為鹿港觀光再添新亮點。彰化縣長王惠美表示，鹿港生態公園兒童遊戲場，是全縣第23座共融式特色公園，縣府持續推動「童趣、全齡、自然」特色公園，目前另有3座正",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。"
-      },
-      "source_name": "ntdtv.com.tw",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-01T19:34:00+00:00",
-      "collected_at": "2026-12-02T10:51:09.911504+00:00",
-      "query": "台灣 親子放電 景點"
-    },
-    {
-      "id": "https-www-nownews-com-news-6897616",
-      "title": "彰化全新遊樂場啟用了！斥資4500萬打造 大彈跳床、滑索免費玩 | 美食旅遊 | 生活 | NOWnews今日新聞",
-      "url": "https://www.nownews.com/news/6897616",
-      "canonical_url": "https://www.nownews.com/news/6897616",
-      "image_url": "https://media.nownews.com/nn_media/thumbnail/2026/12/1796197341045-d96ccb9bc83640e183b00e54d32bda22-1096x727.webp?unShow=false",
-      "images": [
-        "https://www.nownews.com/NOWnews/images/app-promote.webp",
-        "https://media.nownews.com/nn_media/thumbnail/2026/12/1796197341045-d96ccb9bc83640e183b00e54d32bda22-1096x727.webp?unShow=false",
-        "https://media.nownews.com/nn_media/thumbnail/2026/12/1796197392231-8f55ed21d653482e961ddeac0947939e-500x324.webp?unShow=false&waterMark=false",
-        "https://media.nownews.com/nn_media/thumbnail/2026/12/1796197423098-1e65373fb9364c6190530d4aa97b62dd-500x356.webp?unShow=false&waterMark=false",
-        "https://media.nownews.com/nn_media/thumbnail/2026/12/1796112576962-ae0ee6feb71046d9bf865e76db7e9e08-1200x1063.webp?unShow=false",
-        "https://media.nownews.com/nn_media/thumbnail/2025/02/1740288607090-7b82ebf5879a450bbbcb6da85688253b-1024x683.webp?unShow=false",
-        "https://media.nownews.com/nn_media/thumbnail/2026/12/1796088595802-d2b57e0ca0fe482d9f318fe891c60ee1-1200x733.webp?unShow=false",
-        "https://media.nownews.com/nn_media/thumbnail/2026/11/1796004506488-7a55ea48820243c58b57733c4dbc2f49-920x542.webp?unShow=false"
-      ],
-      "summary": "彰化全新遊樂場啟用了！斥資4500萬打造 大彈跳床、滑索免費玩 | 美食旅遊 | 生活 | NOWnews今日新聞。NOWNEWS今日新聞 《NOWNEWS APP》「聽新聞」功能，每日為您朗讀超過600則新聞。不需坐在電腦前或盯著手機瞧，可一邊做家事、開車、運動，讓AI語音主播用聲音陪伴您生活的每一刻。記者 潘毅 ／綜合報導 ▲位於鹿港轉運站及鹿港第三消防大隊對面的「鹿港鎮生態公園兒童遊戲場」完成大改造，成為全新遊樂園區景點。（圖／彰化縣政府） ✕ 彰化又有全新遊樂場景點登場！位於鹿港轉運站及鹿港第三消防大隊對面的「鹿港鎮生態公園兒童遊戲場」，今（2）日正式啟用。這次改造彰化縣府投入4,500萬元，以「梅花鹿」為主題，打造結合生態教育、運動休閒及全齡共融的特色公園，園區不僅有可愛的「萌鹿寶寶」裝置藝術，還有大型立體彈跳床「雲朵蹦丘」、滑索及體能挑戰區，當地也將成為鹿港最新親子遊憩亮點。我是廣告 請繼續往下閱讀 --> 斥4500萬元打造梅花鹿主題！鹿港生態公園兒童遊戲場啟用 彰化縣政府投入4,500萬元，改造「鹿港鎮生態公園兒童遊戲場」，將原本機能較單一的公園，改造為兼具教育、運動與休閒功能的新世代公共空間。",
-      "analysis": {
-        "overview": "彰化全新遊樂場啟用了！斥資4500萬打造 大彈跳床、滑索免費玩 | 美食旅遊 | 生活 | NOWnews今日新聞。NOWNEWS今日新聞 《NOWNEWS APP》「聽新聞」功能，每日為您朗讀超過600則新聞。不需坐在電腦前或盯著手機瞧，可一邊做家事、開車、運動，讓AI語音主播用聲音陪伴您生活的每一刻。記者 潘毅 ／綜合報導 ▲位於鹿港轉運站及鹿港第三消防大隊對面的「鹿港鎮生態公園兒童遊戲場」完成大改造，成為全新遊樂園區景點。（圖／彰化縣政府） ✕ 彰化又有全新遊樂場景點登場！位於鹿港轉運站及鹿港第三消防大隊對面",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "nownews.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-01T17:47:00+00:00",
-      "collected_at": "2026-12-02T10:51:12.120426+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-travel-udn-com-travel-story-7934-9915309",
-      "title": "12月兒童免票優惠！ 2大熱門城堡景點「12歲以下免費入園」、奇美聖誕派對「週末免票」攻略 | 聯合新聞網",
-      "url": "https://travel.udn.com/travel/story/7934/9915309",
-      "canonical_url": "https://travel.udn.com/travel/story/7934/9915309",
-      "image_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574818.jpg&M=1&s=Y&x=0&y=0&sw=1080&sh=599&exp=3600",
-      "images": [
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574818.jpg&M=1&s=Y&x=0&y=0&sw=1080&sh=599&exp=3600",
-        "https://sb.scorecardresearch.com/p?c1=2&c2=7390954&comscorekw=&cv=4.0.0&cj=1",
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574818.jpg&M=1&s=Y&x=0&y=0&sw=1080&sh=599&sl=W&fw=930&exp=3600&w=930",
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/12/35512198.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=837&sl=W&fw=800&exp=3600&w=800",
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574718.jpg&M=1&s=Y&x=0&y=0&sw=1000&sh=668&sl=W&fw=800&exp=3600&w=800",
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/04/11/34845162.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=800&exp=3600&w=800",
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2026/02/01/0/34340275.jpg&s=Y&x=0&y=0&sw=799&sh=598&sl=W&fw=800&exp=3600&w=800",
-        "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574818.jpg&M=1&s=Y&x=0&y=0&sw=1080&sh=599&exp=3600&w=300"
-      ],
-      "summary": "12月兒童免票優惠！ 2大熱門城堡景點「12歲以下免費入園」、奇美聖誕派對「週末免票」攻略 | 聯合新聞網。即時 要聞 快訊 報導何欣純選上普發5萬 公視新聞：內容已更正、相關人員已受懲處 18:41 車輛燒到剩骨架！2大熱門城堡景點「12歲以下免費入園」、奇美聖誕派對「週末免票」攻略 2026-12-02 15:25 聯合新聞網／ 旅遊美食站 綜合報導 圖／奇美博物館、佐登妮絲城堡、蓋婭莊園提供 --> 贊助本文 --> 12月親子出遊免花門票錢！想替荷包精打細算的爸媽看過來，本篇整理提供「12歲以下 免費入園 」的3大熱門景點，無論是感受熱",
-      "analysis": {
-        "overview": "12月兒童免票優惠！ 2大熱門城堡景點「12歲以下免費入園」、奇美聖誕派對「週末免票」攻略 | 聯合新聞網。即時 要聞 快訊 報導何欣純選上普發5萬 公視新聞：內容已更正、相關人員已受懲處 18:41 車輛燒到剩骨架！2大熱門城堡景點「12歲以下免費入園」、奇美聖誕派對「週末免票」攻略 2026-12-02 15:25 聯合新聞網／ 旅遊美食站 綜合報導 圖／奇美博物館、佐登妮絲城堡、蓋婭莊園提供 --> 贊助本文 --> 12月親子出遊免花門票錢！想替荷包精打細算的爸媽看過來，本篇整理提供「12歲以下 免費入園 ",
-        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
-        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
-        "tips": "可先預約或確認場次，並安排附近用餐點。"
-      },
-      "source_name": "travel.udn.com",
-      "tags": [
-        "室內",
-        "好玩"
-      ],
-      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
-      "published_at": "2026-12-01T17:25:00+00:00",
-      "collected_at": "2026-12-02T10:51:13.033973+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
     }
   ]
 }
