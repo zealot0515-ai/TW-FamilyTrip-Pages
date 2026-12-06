@@ -1,8 +1,58 @@
 {
-  "updated_at": "2026-12-05T20:28:36.865806+00:00",
+  "updated_at": "2026-12-06T03:15:03.946282+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiuefvx3lxte1zn0tsylp0zgdltlbqdjbnvejcsfc1d",
+      "title": "台灣最新樂園開幕了！「占地2000坪、捷運台鐵都能到」吃飯逛街方便， 亮點交通一文看",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zN0tSYlp0ZGdLTlBqdjBNVEJCSFc1dlhCMHZQMjVGZ25XeXdVZV9mSjFCT3lUaTNMMWNsS3I4UjlENmFCdlQzbVcwQ0h2dXRt?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zN0tSYlp0ZGdLTlBqdjBNVEJCSFc1dlhCMHZQMjVGZ25XeXdVZV9mSjFCT3lUaTNMMWNsS3I4UjlENmFCdlQzbVcwQ0h2dXRt?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台灣最新樂園開幕了！「占地2000坪、捷運台鐵都能到」吃飯逛街方便， 亮點交通一文看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台灣最新樂園開幕了！「占地2000坪、捷運台鐵都能到」吃飯逛街方便， 亮點交通一文看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "風傳媒",
+      "tags": [
+        "放電"
+      ],
+      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
+      "published_at": "2026-12-06T01:00:00+00:00",
+      "collected_at": "2026-12-06T03:15:02.820287+00:00",
+      "query": "台灣 親子景點 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmixkfvx3lxtfb4mer5dffzx21iqlrkx19qekyycnu3t",
+      "title": "2.5公頃花海桃園人先衝！2026桃園仙草嘉年華變「佩佩豬樂園」，接駁車、見面會時間一次看|旅遊",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4MER5dFFzX21iQlRkX19QekYycnU3Tkp5SlZUNWVuTzlRN0NXMVdiaTAxRVRpZkdIMXVzR3otOG5Kd0c5YmRRUXhESU9JWVQ0X0FTRlNJUUhGbEZOdGc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4MER5dFFzX21iQlRkX19QekYycnU3Tkp5SlZUNWVuTzlRN0NXMVdiaTAxRVRpZkdIMXVzR3otOG5Kd0c5YmRRUXhESU9JWVQ0X0FTRlNJUUhGbEZOdGc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "2.5公頃花海桃園人先衝！2026桃園仙草嘉年華變「佩佩豬樂園」，接駁車、見面會時間一次看|旅遊。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "2.5公頃花海桃園人先衝！2026桃園仙草嘉年華變「佩佩豬樂園」，接駁車、見面會時間一次看|旅遊。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "WalkerLand 窩客島",
+      "tags": [
+        "放電"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-05T23:00:00+00:00",
+      "collected_at": "2026-12-06T03:15:03.314159+00:00",
+      "query": "台北 新北 桃園 親子景點"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmi7gjbvv95cuxqthpqrld5lujhafzra20ztnezu3fxo",
       "title": "楊梅2026桃園仙草嘉年華開幕 張善政市長邀親子共遊紫花海",
@@ -653,6 +703,32 @@
       "query": "台灣 週末親子 去哪裡"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmizefvx3lxtfbmv2i1z1vnnu03wkfuuxjccth1ctzsn",
+      "title": "親子週末去哪玩？樂活苗栗健康嘉年華 12/5竹南獅山公園登場",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMV2I1Z1VnNU03WkFuUXJCcTh1cTZSNDJaMjQxUW5CbWhQdF9Id0dfTXNTNjBaYTVvRjJrbE1pcmpneFpFeElDM2l5ZTFCZUZULTZLdUJRS21iUFprT1pybDhkUXDSAWpBVV95cUxQYy1DQWNyS3lETUJOOUUwUFpOT181YlpVTTB2eU90ZERYbktCb0JGWjhpeGdTZU52SWRLQjRoN2pCdHA2OFU1SjJtZHRoNklfZ2hMVXE0Q0VXVDQ3NzJjcm5EWW1QRVNhSUx3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMV2I1Z1VnNU03WkFuUXJCcTh1cTZSNDJaMjQxUW5CbWhQdF9Id0dfTXNTNjBaYTVvRjJrbE1pcmpneFpFeElDM2l5ZTFCZUZULTZLdUJRS21iUFprT1pybDhkUXDSAWpBVV95cUxQYy1DQWNyS3lETUJOOUUwUFpOT181YlpVTTB2eU90ZERYbktCb0JGWjhpeGdTZU52SWRLQjRoN2pCdHA2OFU1SjJtZHRoNklfZ2hMVXE0Q0VXVDQ3NzJjcm5EWW1QRVNhSUx3?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "親子週末去哪玩？樂活苗栗健康嘉年華 12/5竹南獅山公園登場。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "親子週末去哪玩？樂活苗栗健康嘉年華 12/5竹南獅山公園登場。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "自由時報",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-02T05:30:56+00:00",
+      "collected_at": "2026-12-06T03:15:03.799475+00:00",
+      "query": "台灣 週末親子 去哪裡"
+    },
+    {
       "id": "https-tw-news-yahoo-com-e9-b9-bf-e6-b8-af-e7-94-9f-e6-85-8b-e5-85-ac-e5-9c-92-e5",
       "title": "鹿港生態公園兒童遊戲場 啟用",
       "url": "https://tw.news.yahoo.com/%E9%B9%BF%E6%B8%AF%E7%94%9F%E6%85%8B%E5%85%AC%E5%9C%92%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4-%E5%95%9F%E7%94%A8-123415438.html",
@@ -780,92 +856,6 @@
       "published_at": "2026-12-02T01:21:14+00:00",
       "collected_at": "2026-12-02T10:51:07.451758+00:00",
       "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-www-msn-com-zh-tw-news-other-e5-86-8d-e6-b7-bb-e9-b9-bf-e6-b8-af-e8-a6-aa-",
-      "title": "再添鹿港親子放電新亮點！鹿港鎮生態公園兒童遊戲場啟用",
-      "url": "https://www.msn.com/zh-tw/news/other/%E5%86%8D%E6%B7%BB%E9%B9%BF%E6%B8%AF%E8%A6%AA%E5%AD%90%E6%94%BE%E9%9B%BB%E6%96%B0%E4%BA%AE%E9%BB%9E-%E9%B9%BF%E6%B8%AF%E9%8E%AE%E7%94%9F%E6%85%8B%E5%85%AC%E5%9C%92%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E5%95%9F%E7%94%A8/ar-AA2iGWAy",
-      "canonical_url": "https://www.msn.com/zh-tw/news/other/%E5%86%8D%E6%B7%BB%E9%B9%BF%E6%B8%AF%E8%A6%AA%E5%AD%90%E6%94%BE%E9%9B%BB%E6%96%B0%E4%BA%AE%E9%BB%9E-%E9%B9%BF%E6%B8%AF%E9%8E%AE%E7%94%9F%E6%85%8B%E5%85%AC%E5%9C%92%E5%85%92%E7%AB%A5%E9%81%8A%E6%88%B2%E5%A0%B4%E5%95%9F%E7%94%A8/ar-AA2iGWAy",
-      "image_url": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "再添鹿港親子放電新亮點！鹿港鎮生態公園兒童遊戲場啟用。(中央社訊息服務20261202 16:59:40) 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世 ...",
-      "analysis": {
-        "overview": "再添鹿港親子放電新亮點！鹿港鎮生態公園兒童遊戲場啟用。(中央社訊息服務20261202 16:59:40) 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世 ...",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "msn.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-02T00:59:16+00:00",
-      "collected_at": "2026-12-02T10:51:07.906031+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-n-yam-com-article-20261202863940",
-      "title": "再添鹿港親子放電新亮點！ 鹿港鎮生態公園兒童遊戲場啟用 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261202863940",
-      "canonical_url": "https://n.yam.com/Article/20261202863940",
-      "image_url": "https://ni.yam.com/20261202/11_20261202112556877_01--scaled-d60a7f01bd9f10a5.webp",
-      "images": [
-        "https://ni.yam.com/20261202/11_20261202112556877_01--scaled-d60a7f01bd9f10a5.webp",
-        "https://ni.yam.com/20261202/11_20261202112632236_03-_tmp-918cb52b59bbeb9a.webp",
-        "https://ni.yam.com/20261202/11_20261202112642924_04-_tmp-850cacd367222ef4.webp",
-        "https://ni.yam.com/20261202/11_20261202112658673_05-_tmp-7d8ae99df412f6dc.webp",
-        "https://ni.yam.com/20261202/11_20261202112725876_08-_tmp-60625d4e7bee8276.webp",
-        "https://ni.yam.com/20261202/11_20261202112848236_15-_tmp-8c2d04d641be5f6a.webp",
-        "https://ni.yam.com/20261202/6931850e-6678-41d0-bb3b-a253557513dd-76010912d573252f.webp",
-        "https://ni.yam.com/20261202/623176b1024faa6076-1bd505f049c9d014.webp"
-      ],
-      "summary": "再添鹿港親子放電新亮點！ 鹿港鎮生態公園兒童遊戲場啟用 | 蕃新聞。墨新聞 ｜記者張游舜／台北報導 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第23座共融式特色公園，目前也還有3座正在施工中，遊戲場啟用後，將向外連結鹿港老街與未來轉運站人潮，為文化古都注入嶄新的觀光活力，吸引全國遊客來彰化旅遊，感受宜居城市的魅力。美國國防部表示，中國近期測試新型太空武器。匿名知情人士稱，這套動能武器系統可攻擊其他衛星，測試引起美方警覺。中國駐美使館表示不知情，並重申主張和平利用外太空、反對太空軍備競賽。",
-      "analysis": {
-        "overview": "再添鹿港親子放電新亮點！ 鹿港鎮生態公園兒童遊戲場啟用 | 蕃新聞。墨新聞 ｜記者張游舜／台北報導 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "n.yam.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-02T00:10:00+00:00",
-      "collected_at": "2026-12-02T17:27:27.977558+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-news-pchome-com-tw-travel-sharelife-20261202-index-79616960052276216015-ht",
-      "title": "台中東區免費親子館登場！化身小小製糖職人探索糖廠！",
-      "url": "https://news.pchome.com.tw/travel/sharelife/20261202/index-79616960052276216015.html",
-      "canonical_url": "https://news.pchome.com.tw/travel/sharelife/20261202/index-79616960052276216015.html",
-      "image_url": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "台中東區免費親子館登場！化身小小製糖職人探索糖廠！。社會住宅不只是居住空間，也能成為陪伴孩子成長的地方！台中首座結合社會住宅、公設民營托嬰中心及親子館的三合一場域，於11月30日在東區正式啟用。社會住宅也能成為孩子探索世界的起點！位於台中東區台中公園一期社會住宅一樓的「東區親子館暨公設民營東區台中公園托嬰中心」，於2026年11月30日正式開幕，成為台中首座結合社會住宅、公共托育及親子館的三合一場域。透過不同生活機能的整合，讓居住、托育與親子陪伴融 ...",
-      "analysis": {
-        "overview": "台中東區免費親子館登場！化身小小製糖職人探索糖廠！。社會住宅不只是居住空間，也能成為陪伴孩子成長的地方！台中首座結合社會住宅、公設民營托嬰中心及親子館的三合一場域，於11月30日在東區正式啟用。社會住宅也能成為孩子探索世界的起點！位於台中東區台中公園一期社會住宅一樓的「東區親子館暨公設民營東區台中公園托嬰中心」，於2026年11月30日正式開幕，成為台中首座結合社會住宅、公共托育及親子館的三合一場域。透過不同生活機能的整合，讓居住、托育與親子陪伴融 ...",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "室內",
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "collected_at": "2026-12-04T11:03:37.199254+00:00",
-      "query": "台灣 免費親子景點"
     }
   ]
 }
