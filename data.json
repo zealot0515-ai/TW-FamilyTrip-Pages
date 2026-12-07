@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:30:06.227176+00:00",
+  "updated_at": "2026-12-07T03:30:08.293114+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
@@ -56,6 +56,32 @@
       "query": "台灣 親子旅遊 景點 公園"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmiukfvx3lxtfawq2xzskt3dw9zeex5ltq0ny1icddcu",
+      "title": "2026台中市民野餐日豐原登場！親子齊聚葫蘆墩公園 闖關認識家鄉與永續生活",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwQ2xzSkt3dW9ZeEx5LTQ0Ny1IcDdCUmt5TVR5VFJnQ2NjZFlkMlJITmdfT2V0UVlmWG9kNUN2Snp1WnZ4RmtVNUxIWVEwdHFZQXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwQ2xzSkt3dW9ZeEx5LTQ0Ny1IcDdCUmt5TVR5VFJnQ2NjZFlkMlJITmdfT2V0UVlmWG9kNUN2Snp1WnZ4RmtVNUxIWVEwdHFZQXc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "2026台中市民野餐日豐原登場！親子齊聚葫蘆墩公園 闖關認識家鄉與永續生活。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "2026台中市民野餐日豐原登場！親子齊聚葫蘆墩公園 闖關認識家鄉與永續生活。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "蕃新聞",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-06T10:39:52+00:00",
+      "collected_at": "2026-12-07T03:30:02.623357+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmipajbvv95cuxqx0jushj3ck9ty2lictq4weqxmjhon",
       "title": "2026台中市民野餐日南屯區黎新公園親子探險",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQX0JUSHJ3ck9tY2lIcTQ4WEQxMjhoNHhqci1DWmU3d2hmOVBsZk1BSzlFc1dxZ19kN1ZkU3hLVklPS1d4eWRXMm9rTHJmaTlzaXI2U0V0dTNfdWFnR0NsbzF2SVBubUJlLUczVTNwX0xJSEk1REEteFA0X01lT3c5TmRHOWJvU1JFQkg2UlNrMGg5TmhVWVVvNk82RzI0ODFQTElkOUwyU0pFRmt0UGlLdElLSHJzZXdNUUJnaDFtTENWb3NBcXZzUXQ3UUFTTXAzaEp2ZmZ4dEpzY21WSU1CRWxTaG16R05WSEdqVkpCNWFsMUNSbm5LWEV5eWM0b010a1RwYXRVNG8zemxoNF91RHJsUmg2R2xCLTNuZHpoYnFfdFBQ?oc=5",
@@ -79,6 +105,32 @@
       "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
       "published_at": "2026-12-06T10:07:23+00:00",
       "collected_at": "2026-12-06T20:29:51.967812+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmipanbvv95cuxnagzta29xuzfyalo5uvljbdjhuny3v",
+      "title": "台中市民野餐日后里兩公園同樂 森林療癒與親子風箏彩繪各有特色",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNaGZTa29xUzFYalo5UVlJbDJHUnY3V0NlNjJlUDB6QTJ6N3B0UVh0bkw1cFRHX2RzMTktT0tvMUtGbzdaRDgtUFN1N3dJMWY5OUhMeHFVYlVwdU5BUHVfTUJGVTIzcmxLR0NycXlodXAtcFR3VzJzN2NmQTJOYnB5NVRGck1aTU5XNERaT2hNRHUwUFlmRmJTWTNwMVRqZlNKUENvajA4WmtlUTFka085UFRXSUM1cXY5aFBKRnVUU1B1ZG1Lam9wMVQ1OURqckxWVVRERVU1UmlkTm5QS3RqNkdkLW00WDJLX1JlLXpLczRlOHpnMF9OQWE0QmFiOVZ4dS1vV1U3Qk5QZldoTDZaSG92TUM0SV9wNFpUTGZNZnZsM2FxQmZ2cWdjbmJMOGIyb09QcFkzNVEySzBjcVVMelYyUzdmTjdwQ0lEYlQ3R0tMdU1PSm9zTVlWZ3lyc19KMnFnMXFRR2l5NWpaZEhvc2wzWHh0T0E2Ynl5alVZMzdSb01JeTRFdDFBWXJXQVJETVVPV0p3Z0FMLTh4bU5uZkxqS2o?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNaGZTa29xUzFYalo5UVlJbDJHUnY3V0NlNjJlUDB6QTJ6N3B0UVh0bkw1cFRHX2RzMTktT0tvMUtGbzdaRDgtUFN1N3dJMWY5OUhMeHFVYlVwdU5BUHVfTUJGVTIzcmxLR0NycXlodXAtcFR3VzJzN2NmQTJOYnB5NVRGck1aTU5XNERaT2hNRHUwUFlmRmJTWTNwMVRqZlNKUENvajA4WmtlUTFka085UFRXSUM1cXY5aFBKRnVUU1B1ZG1Lam9wMVQ1OURqckxWVVRERVU1UmlkTm5QS3RqNkdkLW00WDJLX1JlLXpLczRlOHpnMF9OQWE0QmFiOVZ4dS1vV1U3Qk5QZldoTDZaSG92TUM0SV9wNFpUTGZNZnZsM2FxQmZ2cWdjbmJMOGIyb09QcFkzNVEySzBjcVVMelYyUzdmTjdwQ0lEYlQ3R0tMdU1PSm9zTVlWZ3lyc19KMnFnMXFRR2l5NWpaZEhvc2wzWHh0T0E2Ynl5alVZMzdSb01JeTRFdDFBWXJXQVJETVVPV0p3Z0FMLTh4bU5uZkxqS2o?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台中市民野餐日后里兩公園同樂 森林療癒與親子風箏彩繪各有特色。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台中市民野餐日后里兩公園同樂 森林療癒與親子風箏彩繪各有特色。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-06T08:12:55+00:00",
+      "collected_at": "2026-12-07T03:30:03.052029+00:00",
       "query": "台灣 親子旅遊 景點 公園"
     },
     {
@@ -281,6 +333,72 @@
       "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
       "published_at": "2026-12-05T21:50:00+00:00",
       "collected_at": "2026-12-06T20:30:06.053680+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-leho-com-tw-archives-445736",
+      "title": "不只是公園！鹿港打造梅花鹿主題遊戲場　雲朵蹦丘最吸睛 - 樂聯網",
+      "url": "https://leho.com.tw/archives/445736",
+      "canonical_url": "https://leho.com.tw/archives/445736",
+      "image_url": "https://www.watchmedia01.com/wp-content/uploads/2026/12/20261206184220_0_1707e4.jpg",
+      "images": [
+        "https://leho.com.tw/wp-content/uploads/2026/08/窖底香Banner_600x120-2.jpg",
+        "https://www.watchmedia01.com/wp-content/uploads/2026/12/20261206184220_0_1707e4.jpg",
+        "https://www.watchmedia01.com/wp-content/uploads/2026/12/20261206184014_0_ab3561.jpg",
+        "https://www.watchmedia01.com/wp-content/uploads/2026/12/20261206184017_0_8ca434.jpg",
+        "https://leho.com.tw/wp-content/uploads/2025/07/未命名-2-150x150.jpg"
+      ],
+      "summary": "不只是公園！鹿港打造梅花鹿主題遊戲場　雲朵蹦丘最吸睛 - 樂聯網。（觀傳媒彰化新聞）【記者陳雅芳／彰化報導】 孩子玩到不想回家！彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」斥資4500萬元改造，正式完工啟用，最大亮點就是全台公部門繼桃園之後第二座「雲朵蹦丘」，還有滑索、爬網及各種體能設施，讓孩子玩得開心，大人也能陪著散步、運動。假日想帶孩子出門放電，又不想跑太遠？鹿港生態公園是鹿港面積最大的公園綠地，這次以在地梅花鹿為主題，重新打造遊戲空間。一進入園區，就能看到可愛的「萌鹿寶寶」裝置藝術迎接遊客，成為親子拍照打卡的熱門亮點。園區最吸睛的就是大型立體彈跳設施「雲朵蹦丘」，潔白圓潤的外型就像一朵大白雲降落在草地上，設計靈感來自丹麥，孩子可以在上面跳躍、翻滾、追逐，享受像在雲端彈跳的樂趣，也是最能讓孩子盡情消耗體力的設施。除了蹦丘，遊戲場也依照不同年齡層規劃活動空間。幼兒及低年級孩子可以玩鞦韆、爬網、旋轉盤和搖搖馬；喜歡挑戰的孩子，則能體驗滑索，以及攀爬、平衡、擺盪等體能設施，在玩樂中訓練體力與膽量。",
+      "analysis": {
+        "overview": "不只是公園！鹿港打造梅花鹿主題遊戲場　雲朵蹦丘最吸睛 - 樂聯網。（觀傳媒彰化新聞）【記者陳雅芳／彰化報導】 孩子玩到不想回家！彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」斥資4500萬元改造，正式完工啟用，最大亮點就是全台公部門繼桃園之後第二座「雲朵蹦丘」，還有滑索、爬網及各種體能設施，讓孩子玩得開心，大人也能陪著散步、運動。假日想帶孩子出門放電，又不想跑太遠？鹿港生態公園是鹿港面積最大的公園綠地，這次以在地梅花鹿為主題，重新打造遊戲空間。一進入園區，就能看到可愛的「萌鹿寶寶」裝置藝術迎接遊客，成為親子",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。"
+      },
+      "source_name": "leho.com.tw",
+      "tags": [
+        "看動物",
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-05T19:41:00+00:00",
+      "collected_at": "2026-12-07T03:30:06.061085+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
+    },
+    {
+      "id": "https-hoomedia-com-tw-2026-12-06-185332",
+      "title": "影／鹿港生態公園兒童遊戲場啟用　全台公部門第二座「雲朵蹦丘」親子遊憩新地標 - 互傳媒新聞網 HooMedia｜即時新聞、深度報導與全球視野",
+      "url": "https://hoomedia.com.tw/2026/12/06/185332/",
+      "canonical_url": "https://hoomedia.com.tw/2026/12/06/185332",
+      "image_url": "https://hoomedia.com.tw/wp-content/uploads/2026/12/1-30.jpg?v=1796558995",
+      "images": [
+        "https://hoomedia.com.tw/wp-content/uploads/2026/12/1-30.jpg?v=1796558995",
+        "https://www.daystar-spa.com.tw/daystar-spa.jpg",
+        "https://hoomedia.com.tw/wp-content/uploads/2026/12/1-30-768x432.jpg",
+        "https://hoomedia.com.tw/wp-content/uploads/2026/12/2-31.jpg",
+        "https://hoomedia.com.tw/wp-content/uploads/2026/12/3-25.jpg",
+        "https://www.daystar-spa.com.tw/blog/beauty-spa-massage.jpg",
+        "https://hoomedia.com.tw/wp-content/uploads/2026/11/file-84.jpg"
+      ],
+      "summary": "影／鹿港生態公園兒童遊戲場啟用　全台公部門第二座「雲朵蹦丘」親子遊憩新地標 - 互傳媒新聞網 HooMedia｜即時新聞、深度報導與全球視野。彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」日前正式完工啟用，縣府投入4,500萬元經費，將鹿港面積最大的公園綠地升級改造，以在地梅花鹿生態為主題，結合兒童遊戲、體能挑戰及全齡休憩空間。其中，最受矚目的大型立體彈跳設施「雲朵蹦丘」，是繼桃園之後，全台公部門第二座，成為鹿港親子遊憩新地標。鹿港生態公園兒童遊戲場以「童趣、全齡、自然」為規劃理念，打破傳統公園遊具單一的設計，融入鹿港在地梅花鹿意象，打造兼具自然探索、運動體驗與親子休憩功能的共融式遊戲空間。園區最大亮點是大型立體彈跳床「雲朵蹦丘」，靈感源自丹麥特色遊具，潔白圓潤的外型宛如一朵降落在綠地上的大白雲，孩童可以在立體彈跳面上跳躍、翻滾及互動遊戲，讓孩子在遊戲中盡情釋放活力，也成為園區最吸睛的特色設施。除了雲朵蹦丘，入口處也設置可愛的「萌鹿寶寶」裝置藝術，呼應鹿港梅花鹿主題，成為親子拍照打卡的新亮點。遊戲場依不同年齡層及使用需求規劃多元設施，學齡前及低年級兒童有鞦韆、爬網、旋轉盤及搖搖馬等遊具，讓幼童透過遊戲培養感官能力與肢體協調。",
+      "analysis": {
+        "overview": "影／鹿港生態公園兒童遊戲場啟用　全台公部門第二座「雲朵蹦丘」親子遊憩新地標 - 互傳媒新聞網 HooMedia｜即時新聞、深度報導與全球視野。彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」日前正式完工啟用，縣府投入4,500萬元經費，將鹿港面積最大的公園綠地升級改造，以在地梅花鹿生態為主題，結合兒童遊戲、體能挑戰及全齡休憩空間。其中，最受矚目的大型立體彈跳設施「雲朵蹦丘」，是繼桃園之後，全台公部門第二座，成為鹿港親子遊憩新地標。鹿港生態公園兒童遊戲場以「童趣、全齡、自然」為規劃理念，打破傳統公園遊具單一的設",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "hoomedia.com.tw",
+      "tags": [
+        "看動物",
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-05T16:01:00+00:00",
+      "collected_at": "2026-12-07T03:30:08.159384+00:00",
       "query": "台灣 親子旅遊 景點 公園"
     },
     {
@@ -725,134 +843,6 @@
       "published_at": "2026-12-02T15:56:00+00:00",
       "collected_at": "2026-12-03T21:32:47.731715+00:00",
       "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-n-yam-com-article-20261202225253",
-      "title": "鹿港鎮生態公園兒童遊戲場啟用   再添鹿港親子放電新亮點 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261202225253",
-      "canonical_url": "https://n.yam.com/Article/20261202225253",
-      "image_url": "https://n.yam.com/images/logo.png",
-      "images": [
-        "https://n.yam.com/images/logo.png",
-        "https://ni.yam.com/20261201/mmexport1796113428873-a250bbd1e43d3898.webp",
-        "https://ni.yam.com/20261202/BasbppWF0U4S3JRBzVFA-c83f5026ead619a8.webp",
-        "https://ni.yam.com/20261202/KBzE1zI8syZQ5Q27oC73-969e9240fc8c757b.webp",
-        "https://ni.yam.com/20261202/h2wtHt2WdpwUt69Z9yl7-4b60f7255f7c46de.webp",
-        "https://ni.yam.com/20261202/UDf4nHn55KQHcXbOGoWc-4eb4ddf1d4c9988e.webp",
-        "https://ni.yam.com/20261202/V0FAdfteIDqZLs3VRkpt-602323191b53b565.webp",
-        "https://ni.yam.com/20261202/149986b1009629cfc9-72b222fd3db10fb7.webp"
-      ],
-      "summary": "鹿港鎮生態公園兒童遊戲場啟用   再添鹿港親子放電新亮點 | 蕃新聞。記者蕭麗鳳/彰化報導 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第23座共融式特色公園，目前也還有3座正在施工中，遊戲場啟用後，將向外連結鹿港老街與未來轉運站人潮，為文化古都注入嶄新的觀光活力，吸引全國遊客來彰化旅遊，感受宜居城市的魅力。縣長王惠美表示，鹿港生態公園緊鄰鹿江國中小，以及鹿港轉運站與五星級酒店，未來更有鹿港文化館，讓遊客及鄉親，都能有十分優質的遊憩空間。走進全新的遊戲場，最先映入眼簾的是入口處俏皮可愛的「萌鹿寶寶」裝置藝術，熱情迎接每一位到訪的遊客；去年參訪丹麥後引進的大型立體彈跳床「雲朵蹦丘」大型立體彈跳床，讓民眾彷彿在雲朵上盡情的跳躍。",
-      "analysis": {
-        "overview": "鹿港鎮生態公園兒童遊戲場啟用   再添鹿港親子放電新亮點 | 蕃新聞。記者蕭麗鳳/彰化報導 鹿港鎮再添親子遊憩新亮點！位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」今（2）日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。 住宿型行程能降低移動疲勞，對小小孩家庭較友善。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。 價格與房型差異大，親子設施也可能需預約。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。 訂房前確認停車、早餐、嬰幼兒備品與退房時間。"
-      },
-      "source_name": "n.yam.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
-      "published_at": "2026-12-02T12:20:00+00:00",
-      "collected_at": "2026-12-03T21:32:48.655706+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-n-yam-com-article-20261202485805",
-      "title": "埔里農場吉祥物歡慶3歲生日　親子變裝尋寶迎接新年 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261202485805",
-      "canonical_url": "https://n.yam.com/Article/20261202485805",
-      "image_url": "https://ni.yam.com/20261202/20261202163934_0_92b360-146d4882cbc9ae09.webp",
-      "images": [
-        "https://ni.yam.com/20261202/20261202163934_0_92b360-146d4882cbc9ae09.webp",
-        "https://ni.yam.com/20261202/20261202164057_0_11020e-6b1a37f83bf7c6e6.webp",
-        "https://ni.yam.com/20261202/20261202164316_0_96196d-8f770b8f5e419b83.webp",
-        "https://ni.yam.com/20261202/20261202164421_0_ad4dc7-f84b0cba3c284ba7.webp",
-        "https://ni.yam.com/20261203/791--c68f794895e27ece.webp",
-        "https://ni.yam.com/20261202/20261202165703_0_04ea4f-cc305efd0e24e835.webp",
-        "https://ni.yam.com/20261202/20261202175021_0_0490f3-b37db3a40bd1114b.webp",
-        "https://ni.yam.com/20261202/20261202171916_0_142438-71f8c91fb3a39ae1.webp"
-      ],
-      "summary": "埔里農場吉祥物歡慶3歲生日　親子變裝尋寶迎接新年 | 蕃新聞。【記者廖妙茜/綜合報導】南投埔里一處菇類生態農場，日前舉辦吉祥物HUGO三歲生日派對，吸引親子家庭一同參與。活動結合變裝走秀、生日尋寶及祈福卡創作，讓孩子在歡樂的慶生氣氛中探索自然，也透過親子互動，體驗不同於日常的戶外學習樂趣。生日派對上，小朋友換上精心準備的造型服裝，化身童話角色與創意人物，開心走秀展現自我。現場也安排自然知識問答及尋寶任務，讓孩子在遊戲過程中動動腦、觀察周遭環境，將自然生態知識融入趣味挑戰，讓學習不再侷限於課本。除了熱鬧的活動，孩子們也親手製作祈福卡，寫下對新年的願望與祝福。隨著生日快樂歌響起，大家齊聚為HUGO慶生、切蛋糕，讓這場生日派對不只是節慶活動，也成為親子共同創造回憶的時光。近年來，農場旅遊逐漸從單純的景點參觀，延伸至生態觀察、農事體驗與親子共學。位於埔里的豐年靈芝菇類生態農場，平時透過菇類生態導覽、採菇及DIY手作等方式，讓遊客近距離認識菇類的生長環境，並從實際體驗中了解在地農業與自然生態的關係。",
-      "analysis": {
-        "overview": "埔里農場吉祥物歡慶3歲生日　親子變裝尋寶迎接新年 | 蕃新聞。【記者廖妙茜/綜合報導】南投埔里一處菇類生態農場，日前舉辦吉祥物HUGO三歲生日派對，吸引親子家庭一同參與。活動結合變裝走秀、生日尋寶及祈福卡創作，讓孩子在歡樂的慶生氣氛中探索自然，也透過親子互動，體驗不同於日常的戶外學習樂趣。生日派對上，小朋友換上精心準備的造型服裝，化身童話角色與創意人物，開心走秀展現自我。現場也安排自然知識問答及尋寶任務，讓孩子在遊戲過程中動動腦、觀察周遭環境，將自然生態知識融入趣味挑戰，讓學習不再侷限於課本。除了熱鬧的活動，孩子們",
-        "pros": "動物互動與自然觀察能提高孩子參與感。",
-        "cons": "互動體驗可能有時段限制，也要留意清潔與洗手動線。",
-        "tips": "出發前確認餵食、互動體驗與休園時間。"
-      },
-      "source_name": "n.yam.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "好玩"
-      ],
-      "reason": "有動物或自然觀察元素，孩子比較容易投入；出發前可先確認餵食、展區與洗手設施。",
-      "published_at": "2026-12-02T10:19:00+00:00",
-      "collected_at": "2026-12-03T15:02:33.817469+00:00",
-      "query": "台灣 動物農場 親子 景點"
-    },
-    {
-      "id": "https-www-storm-mg-article-11187087",
-      "title": "親子遊憩新亮點  鹿港鎮生態公園兒童遊戲場啟用 | 王秀禾 | 地方新聞",
-      "url": "https://www.storm.mg/article/11187087",
-      "canonical_url": "https://www.storm.mg/article/11187087",
-      "image_url": "https://images.storm.mg/cloud/bb5f67ac344de2afb6fd5f5cf04b82f87cc97acb.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265640%2FfRTDkQawp3GR7de1TpWlttMotrSkqD04tW7kt7ov.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-      "images": [
-        "https://images.storm.mg/cloud/bb5f67ac344de2afb6fd5f5cf04b82f87cc97acb.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265640%2FfRTDkQawp3GR7de1TpWlttMotrSkqD04tW7kt7ov.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-        "https://images.storm.mg/cloud/bb5f67ac344de2afb6fd5f5cf04b82f87cc97acb.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265640%2FfRTDkQawp3GR7de1TpWlttMotrSkqD04tW7kt7ov.jpeg&g=sm&h=675&resize=fill&w=1200&format=webp",
-        "https://images.storm.mg/cloud/4aa540ad9126cd381206ca11fef7de6caa857e62.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F1567015%2F20230318-012159_U27739_M837729_aa99.jpg&g=sm&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/7dc4060caef804484dfcf52f306b486179f8f1fb.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265606%2FG9xxRUTE1gnhIS5lSgjHDTRBHikd1ykvE1Fos4PM.png&g=fp&h=400&resize=fill&w=400&x=0.4787&y=0.5&zoom=1",
-        "https://images.storm.mg/cloud/ffea60692f2bec9d2ee2e3890494715541ee3ea0.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2068846%2F1hQOGVwEPDvzwAxWcLf44b1qrReNbOZc85ndk0wf.jpg&g=sm&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/d4a3ec7fbf1c4a6d8fcbf082a4177472c747b2b2.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265609%2FLERCoCwyeRhWiCVQEWcB5H1PTiHXQiVLvp8CeLRs.png&g=fp&h=400&resize=fill&w=400&x=0.5&y=0.3351&zoom=1",
-        "https://images.storm.mg/cloud/b9d02259b755dcd608bdf416ef6b9a2dd47f204f.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265532%2FMTicRrxKNJ9JkTojlGfMIwq1pt7uR8ne6HaeKoiX.jpeg&g=sm&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/34d645ee75535691e7c7ae4c3c46a0d1b7048247.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265636%2F4UPsYdzBKFO7S62BQSnqCs6UtXRyJIsJ66FWHFUD.jpeg&g=sm&h=400&resize=fill&w=400"
-      ],
-      "summary": "親子遊憩新亮點  鹿港鎮生態公園兒童遊戲場啟用 | 王秀禾 | 地方新聞。位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」2日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第23座共融式特色公園，目前也還有3座正在施工中，遊戲場啟用後，將向外連結鹿港老街與未來轉運站人潮，為文化古都注入嶄新的觀光活力，吸引全國遊客來彰化旅遊，感受宜居城市的魅力。王惠美表示，鹿港生態公園緊鄰鹿江國中小，以及鹿港轉運站與五星級酒店，未來更有鹿港文化館，讓遊客及鄉親，都能有十分優質的遊憩空間。走進全新的遊戲場，最先映入眼簾的是入口處俏皮可愛的「萌鹿寶寶」裝置藝術，熱情迎接每一位到訪的遊客；去年參訪丹麥後引進的大型立體彈跳床讓民眾彷彿在雲朵上盡情的跳躍。",
-      "analysis": {
-        "overview": "親子遊憩新亮點  鹿港鎮生態公園兒童遊戲場啟用 | 王秀禾 | 地方新聞。位於鹿港轉運站以及鹿港第三消防大隊的對面，「鹿港鎮生態公園兒童遊戲場」2日正式啟用，彰化縣長王惠美、各級民代、各界貴賓等人與會，共同見證這座融合生態與全齡共融的遊戲場開放啟用。王縣長表示，感謝縣議會對預算支持，縣府全額投入4,500萬元，以「梅花鹿」為主題，讓原本機能單一的公園，打造成為兼具教育、運動與休閒的新世代公共空間。縣府持續推動「童趣、全齡、自然」的特色公園，鹿港生態公園遊戲場是全縣第23座共融式特色公園，目前也還有3座正在施工中，遊",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。 住宿型行程能降低移動疲勞，對小小孩家庭較友善。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。 價格與房型差異大，親子設施也可能需預約。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。 訂房前確認停車、早餐、嬰幼兒備品與退房時間。"
-      },
-      "source_name": "storm.mg",
-      "tags": [
-        "看動物",
-        "大自然",
-        "好玩"
-      ],
-      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
-      "published_at": "2026-12-02T07:24:00+00:00",
-      "collected_at": "2026-12-05T03:38:58.127528+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmivkfvx3lxtfb6zlrqvxlbohfkamfietczzklim3hln",
-      "title": "2027 宜蘭國際童玩藝術節時間未定亞洲首個兒童主題CIOFF 認證民俗藝術節五結鄉冬山河親水公園展出",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6ZlRQVXlBOHFKamFIeTczZklIM3hLNFg0Nm56Q3V0bWJLakUwaDBvbHQwMkdDTEhWUkxUeGJMSjNYcGNxMHJCR3lSWXpTOWVmNEZQejFR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6ZlRQVXlBOHFKamFIeTczZklIM3hLNFg0Nm56Q3V0bWJLakUwaDBvbHQwMkdDTEhWUkxUeGJMSjNYcGNxMHJCR3lSWXpTOWVmNEZQejFR?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "2027 宜蘭國際童玩藝術節時間未定亞洲首個兒童主題CIOFF 認證民俗藝術節五結鄉冬山河親水公園展出。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "2027 宜蘭國際童玩藝術節時間未定亞洲首個兒童主題CIOFF 認證民俗藝術節五結鄉冬山河親水公園展出。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。"
-      },
-      "source_name": "moonvoke.com",
-      "tags": [
-        "大自然"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-02T06:42:10+00:00",
-      "collected_at": "2026-12-05T20:28:35.189278+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
     }
   ]
 }
