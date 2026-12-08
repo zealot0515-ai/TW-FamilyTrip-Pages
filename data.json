@@ -1,8 +1,100 @@
 {
-  "updated_at": "2026-12-08T07:42:54.048657+00:00",
+  "updated_at": "2026-12-08T23:31:59.523359+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiuefvx3lxte5szmzgz2trcko0cjbmvlnosjrvx0fgw",
+      "title": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、 全家玩到不想走",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZmZGZ2trcko0cjBMVlNoSjRvX0FGWm93Qml1Wl8xSWNPMm9QNzVCbVNieFEwbGNCNmdJX19CaGl4Z3lFZmx4U0U0bFJvaVJW?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZmZGZ2trcko0cjBMVlNoSjRvX0FGWm93Qml1Wl8xSWNPMm9QNzVCbVNieFEwbGNCNmdJX19CaGl4Z3lFZmx4U0U0bFJvaVJW?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、 全家玩到不想走。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、 全家玩到不想走。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "風傳媒",
+      "tags": [
+        "大自然"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-08T07:47:00+00:00",
+      "collected_at": "2026-12-08T23:31:55.988574+00:00",
+      "query": "台灣 親子景點 最新"
+    },
+    {
+      "id": "https-www-storm-mg-lifestyle-11188685",
+      "title": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、全家玩到不想走 | 陳得馥 | 風生活",
+      "url": "https://www.storm.mg/lifestyle/11188685",
+      "canonical_url": "https://www.storm.mg/lifestyle/11188685",
+      "image_url": "https://images.storm.mg/cloud/050988f79d42cff7112251dd89da4721010a8189.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2263907%2FdSBvnJEU4WoEiIE4UhvNraBhSpKMKcpteMs6uG4j.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "images": [
+        "https://images.storm.mg/cloud/050988f79d42cff7112251dd89da4721010a8189.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2263907%2FdSBvnJEU4WoEiIE4UhvNraBhSpKMKcpteMs6uG4j.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+        "https://images.storm.mg/cloud/050988f79d42cff7112251dd89da4721010a8189.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2263907%2FdSBvnJEU4WoEiIE4UhvNraBhSpKMKcpteMs6uG4j.jpeg&g=sm&h=675&resize=fill&w=1200&format=webp",
+        "https://www.storm.mg/img/article-default-cover.jpg",
+        "https://images.storm.mg/cloud/71d72107494275eacfe0884c237f27fbdf7d8562.webp?url=https%3A%2F%2Fimage.cache.storm.mg%2Fstyles%2Fsmg-150x150-fp%2Fs3%2Fdefault_images%2Fdefault_author_1.png%3Fitok%3DwlNRUDRB&g=sm&h=144&resize=fill&w=144",
+        "https://images.storm.mg/cloud/073b224e0971b6b9092562d57f4d740bfb47b8ff.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F541488%2F20220624-035652_U25889_M772344_f05b.jpg&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/8e7087c11b515180514f6ed108df2f3a150289b7.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F605452%2F20230120-100830_U27092_M825358_bbd7.png&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/93827c09fe2fd708a3463039b2c52fac9ccb87ba.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F124886%2F20190912-120525_U16223_M550172_93c2.jpg&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/fe1afb4b50b5f4d282570f1107bd80f910c1c5ea.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F128772%2F20180922-032319_U12604_M455455_71aa.jpeg&g=sm&h=400&resize=fill&w=400"
+      ],
+      "summary": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、全家玩到不想走 | 陳得馥 | 風生活。台灣各地有許多特色公園，不僅擁有大片綠地、湖泊及自然生態景觀，有些更結合大型遊樂設施、特色市集與商圈，是許多民眾假日散步、親子出遊的好去處。根據 交通部觀光署2026年1至9月觀光遊憩據點 統計資料， 新北大都會公園及周邊地區以2825萬3900人次穩居第一，台北心中山線形公園及赤峰街商圈以2255萬8678人次排名第二，而台中秋紅谷景觀生態公園與周邊商圈則以1226萬8958人次拿下第三名。​ ​ 此外，雖然未排入前10名，但不少民眾熟悉的公園也有亮眼的觀光表現， 臺中公園2026年1至9月累積吸引207萬7327人次，士林官邸公園達145萬1238人次，冬山河親水公園則有50萬6513人次。以自然生態景觀聞名的社頂自然公園及關渡自然公園，則分別吸引12萬6549人次及6萬310人次。​ 新北大都會公園位於二重疏洪道，擁有遼闊的河濱綠地、自行車道及多元休閒設施，是北台灣相當具代表性的河濱休憩景點。其中，最受親子家庭矚目的便是2020年開幕的「熊猴森樂園」，占地約4公頃、全長約800公尺，為全台最大的堤坡兒童遊戲場，設有31座溜滑梯及100組遊具，而且免門票就能入園遊玩。",
+      "analysis": {
+        "overview": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、全家玩到不想走 | 陳得馥 | 風生活。台灣各地有許多特色公園，不僅擁有大片綠地、湖泊及自然生態景觀，有些更結合大型遊樂設施、特色市集與商圈，是許多民眾假日散步、親子出遊的好去處。根據 交通部觀光署2026年1至9月觀光遊憩據點 統計資料， 新北大都會公園及周邊地區以2825萬3900人次穩居第一，台北心中山線形公園及赤峰街商圈以2255萬8678人次排名第二，而台中秋紅谷景觀生態公園與周邊商圈則以1226萬8958人次拿下第三名。​ ​ 此",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "storm.mg",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-08T07:47:00+00:00",
+      "collected_at": "2026-12-08T23:31:57.490890+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-supertaste-tvbs-com-tw-travel-362601",
+      "title": "只要150元！嘉義隱藏版「苦瓜農場」採果、苦瓜泡菜DIY，加映烤蚵吃到飽 | 食尚玩家",
+      "url": "https://supertaste.tvbs.com.tw/travel/362601",
+      "canonical_url": "https://supertaste.tvbs.com.tw/travel/362601",
+      "image_url": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a254da9c9170c8bc171008e34b9d3d.jpg",
+      "images": [
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a254da9c9170c8bc171008e34b9d3d.jpg",
+        "https://sb.scorecardresearch.com/p?c1=2&c2=18400300&cv=3.6&cj=1",
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/019a533432287185a0918eb5e064b127.png?w=128&q=75",
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a254dabbad72fa8302232baa6b51f1.jpg?w=1200&q=75",
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1e76bd18d7176b98ca1c791114c7a.jpg?w=256&q=75",
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1e8941bff727d90c213a57d5409df.jpg?w=256&q=75",
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a254c5144073048c149a9d60c5ee9e.jpg?w=1440&q=75",
+        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a254c515f071d2aa6440edff0d3427.jpg?w=1440&q=75"
+      ],
+      "summary": "只要150元！嘉義隱藏版「苦瓜農場」採果、苦瓜泡菜DIY，加映烤蚵吃到飽 | 食尚玩家。嘉義隱藏版「苦瓜農場」採果、苦瓜泡菜DIY，加映烤蚵吃到飽\",\"description\":\"親子景點再＋１！嘉義布袋「宏展農場」運用沿海砂質土壤與日夜溫差，培育出甜度最高可達４度的招牌「布苦苦瓜」，果肉厚實、清脆多汁。農場還推出150元採果體驗、300元DIY苦瓜泡菜，能親手採果、製作特色美食，還有苦瓜酥、白玉冰棒等創意加工品。",
+      "analysis": {
+        "overview": "只要150元！嘉義隱藏版「苦瓜農場」採果、苦瓜泡菜DIY，加映烤蚵吃到飽 | 食尚玩家。嘉義隱藏版「苦瓜農場」採果、苦瓜泡菜DIY，加映烤蚵吃到飽\",\"description\":\"親子景點再＋１！嘉義布袋「宏展農場」運用沿海砂質土壤與日夜溫差，培育出甜度最高可達４度的招牌「布苦苦瓜」，果肉厚實、清脆多汁。農場還推出150元採果體驗、300元DIY苦瓜泡菜，能親手採果、製作特色美食，還有苦瓜酥、白玉冰棒等創意加工品。",
+        "pros": "動物互動與自然觀察能提高孩子參與感。",
+        "cons": "互動體驗可能有時段限制，也要留意清潔與洗手動線。",
+        "tips": "出發前確認餵食、互動體驗與休園時間。"
+      },
+      "source_name": "supertaste.tvbs.com.tw",
+      "tags": [
+        "看動物",
+        "好玩"
+      ],
+      "reason": "有動物或自然觀察元素，孩子比較容易投入；出發前可先確認餵食、展區與洗手設施。",
+      "published_at": "2026-12-07T17:01:00+00:00",
+      "collected_at": "2026-12-08T23:31:59.102721+00:00",
+      "query": "台灣 親子農場 景點"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmi9gjbvv95cuxpdfnfs0xoynnjzmhztxnks0vfqwnmz",
       "title": "《台中通》野餐慢活趣熱鬧登場 東區雙公園打造親子歡樂派對",
@@ -758,88 +850,6 @@
       "published_at": "2026-12-03T13:28:18+00:00",
       "collected_at": "2026-12-03T15:02:30.243102+00:00",
       "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmimwfbvv95cuxnvuj4v1h3u0dxof82xzuwuxdrawc5b",
-      "title": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUJ4V1h3U0dxOF82XzUwUXdraWc5bWUwVlBoZ1JoeWNWRWcwbDNJQnl5cGJzdmpxOThNRE10bUZOSzZCRmoybkRFbzRZdEdxTndLeHpwcUtNbnpxR3RsaWxQY0hxRmFLODgyaVE4MGJaTGJIeVY5M0cyTnlSb19qNFVwdmdrak9NRUp3T1ljNXRfLVJDaGlCZnpqZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUJ4V1h3U0dxOF82XzUwUXdraWc5bWUwVlBoZ1JoeWNWRWcwbDNJQnl5cGJzdmpxOThNRE10bUZOSzZCRmoybkRFbzRZdEdxTndLeHpwcUtNbnpxR3RsaWxQY0hxRmFLODgyaVE4MGJaTGJIeVY5M0cyTnlSb19qNFVwdmdrak9NRUp3T1ljNXRfLVJDaGlCZnpqZw?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "商傳媒",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-03T13:24:54+00:00",
-      "collected_at": "2026-12-04T11:03:03.133512+00:00",
-      "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiw0fvx3lxte1pthi4ofz2tktbnuxjatjxvddmmxnpa",
-      "title": "台南8大人氣吉祥物12/12大集合！親子闖關、特色市集週末登場| 旅遊",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTHI4OFZ2TktBNUxJaTJXVDdmMXNpaEgtZ2E4VVU3VUYyYzdxVFRRNk5KM0l0cWRjWHBaSlNaSlRYcVFYQzFUbG9kWW1aazgzNUpUdW12V3NBUHM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTHI4OFZ2TktBNUxJaTJXVDdmMXNpaEgtZ2E4VVU3VUYyYzdxVFRRNk5KM0l0cWRjWHBaSlNaSlRYcVFYQzFUbG9kWW1aazgzNUpUdW12V3NBUHM?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台南8大人氣吉祥物12/12大集合！親子闖關、特色市集週末登場| 旅遊。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台南8大人氣吉祥物12/12大集合！親子闖關、特色市集週末登場| 旅遊。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "Newtalk新聞",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-03T07:20:52+00:00",
-      "collected_at": "2026-12-04T20:49:23.880682+00:00",
-      "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-chinesedora-com-news-110244-htm",
-      "title": "[台灣] 桃園機捷A19「鶇鶇童樂會」12月5日免費放映《哆啦A夢：大雄的繪畫世界物語》 - 哆啦A夢中文網 新聞",
-      "url": "https://chinesedora.com/news/110244.htm",
-      "canonical_url": "https://chinesedora.com/news/110244.htm",
-      "image_url": "https://images.chinesedora.com/2026/12/tymetro-261205-art-movie.jpg",
-      "images": [
-        "https://images.chinesedora.com/2022/07/網站介紹新大頭貼-Connie-縮圖小-250x250-1.jpg",
-        "https://images.chinesedora.com/2026/12/tymetro-261205-art-movie.jpg",
-        "https://images.chinesedora.com/2026/11/anime-945-dorami-2.jpg",
-        "https://images.chinesedora.com/2026/12/esper-mami50th-anime-kv.jpg",
-        "https://images.chinesedora.com/2026/12/Im-doraemon-enjoy-diner-202612-2.jpg",
-        "https://images.chinesedora.com/2026/12/broadway-hk26-1.jpg",
-        "https://images.chinesedora.com/2024/07/googlenews.jpg"
-      ],
-      "summary": "[台灣] 桃園機捷A19「鶇鶇童樂會」12月5日免費放映《哆啦A夢：大雄的繪畫世界物語》 - 哆啦A夢中文網 新聞。2026-12-03 Connie 由桃園捷運公司舉辦的「2026 鶇鶇童樂會－假日親子電影院」將於 12 月 5 日登場，活動特別安排《哆啦A夢：大雄的繪畫世界物語》戶外電影放映，邀請大小朋友一同欣賞哆啦A夢電影。放映時間為當日下午 4 時 25 分至 6 時 25 分，地點位於桃園機場捷運 A19 桃園體育園區站旁的環球購物中心 1 樓戶外廣場。（桃園捷運公司） 本次活動以親子電影院為主題，除了戶外電影放映，也安排市集與多項親子活動。喜歡哆啦A夢的粉絲若正好在桃園，不妨把握機會前往，與家人朋友一起在戶外欣賞《哆啦A夢：大雄的繪畫世界物語》。我喜歡迷你哆啦~開箱需求請聯絡我唷！哆啦A夢最新消息 道具．法寶百科 (more) 哆啦A夢新聞庫",
-      "analysis": {
-        "overview": "[台灣] 桃園機捷A19「鶇鶇童樂會」12月5日免費放映《哆啦A夢：大雄的繪畫世界物語》 - 哆啦A夢中文網 新聞。2026-12-03 Connie 由桃園捷運公司舉辦的「2026 鶇鶇童樂會－假日親子電影院」將於 12 月 5 日登場，活動特別安排《哆啦A夢：大雄的繪畫世界物語》戶外電影放映，邀請大小朋友一同欣賞哆啦A夢電影。放映時間為當日下午 4 時 25 分至 6 時 25 分，地點位於桃園機場捷運 A19 桃園體育園區站旁的環球購物中心 1 樓戶外廣場。（桃園捷運公司） 本次活動以親子電影院為主題，除了戶",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "chinesedora.com",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-03T04:20:00+00:00",
-      "collected_at": "2026-12-03T15:02:32.137347+00:00",
-      "query": "台灣 免費親子景點"
     }
   ]
 }
