@@ -1,8 +1,120 @@
 {
-  "updated_at": "2026-12-07T03:30:08.293114+00:00",
+  "updated_at": "2026-12-08T01:58:56.397035+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmi9gjbvv95cuxpdfnfs0xoynnjzmhztxnks0vfqwnmz",
+      "title": "《台中通》野餐慢活趣熱鬧登場 東區雙公園打造親子歡樂派對",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPdFNfS0xoYnNJZmhzTXNkS0VfQWNmZUdEbTJiVDBUVkR2ME5falNBUzM5RjlYUmxuTVpLWlpuR0lYUG1vS1hoSFJ3N2Uxd2Z4SDNMT0tkUjFORW9jaGJUV3prdEFQU0s5VzlmN2FxbjcyQjJFdHZNeE1ydWp1aTU5RU44MGZzZjNrUzlfZEpQNUdwbll3RDNaNkhrMFNaZFRKNkpVakxXM2hlOTlXQkFZdU5TVVhVTHFuZjFCWVVIZHNNUFQwcWNFOWRHUnNKVnprXzFvQS1TQy1mX2NaT1hQZkFLckJNR1k0dEI1RGdMekszT0xuMjdqRDhSTkYxNWJmM2htbGtrSlZHWWYzMGt6ck56cnc0d3NxQ3JiQUhzTHBRbWVZdGFnbnF0cnljQlpmZll6VUhXbk53Y1ZTR2lnTERZVzBUUEYtSUc5bG5HOTVBWldDNVhGNTgtdFVNd2o1RE1uRmdsWVBfVHhXdVVnZDhsUl9BUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPdFNfS0xoYnNJZmhzTXNkS0VfQWNmZUdEbTJiVDBUVkR2ME5falNBUzM5RjlYUmxuTVpLWlpuR0lYUG1vS1hoSFJ3N2Uxd2Z4SDNMT0tkUjFORW9jaGJUV3prdEFQU0s5VzlmN2FxbjcyQjJFdHZNeE1ydWp1aTU5RU44MGZzZjNrUzlfZEpQNUdwbll3RDNaNkhrMFNaZFRKNkpVakxXM2hlOTlXQkFZdU5TVVhVTHFuZjFCWVVIZHNNUFQwcWNFOWRHUnNKVnprXzFvQS1TQy1mX2NaT1hQZkFLckJNR1k0dEI1RGdMekszT0xuMjdqRDhSTkYxNWJmM2htbGtrSlZHWWYzMGt6ck56cnc0d3NxQ3JiQUhzTHBRbWVZdGFnbnF0cnljQlpmZll6VUhXbk53Y1ZTR2lnTERZVzBUUEYtSUc5bG5HOTVBWldDNVhGNTgtdFVNd2o1RE1uRmdsWVBfVHhXdVVnZDhsUl9BUQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "《台中通》野餐慢活趣熱鬧登場 東區雙公園打造親子歡樂派對。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "《台中通》野餐慢活趣熱鬧登場 東區雙公園打造親子歡樂派對。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-07T12:29:24+00:00",
+      "collected_at": "2026-12-08T01:58:52.677948+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmitkfvx3lxte5suvdenvlnskqynjlbtuotsfvqdehxz",
+      "title": "【宜蘭親子景點】溪和水產觀光工廠｜免曬太陽的雨天備案！貝殼DIY、試吃海味與寵物友善室內景點",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUVdENVlNSkQyNjlBTUotSFVqdEhxZDI5RXIwakhrMU5WSk5FZExvNGItRzBwWURKd1g3WXNpRHpuTDhEc1NfWjVnVkhCZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUVdENVlNSkQyNjlBTUotSFVqdEhxZDI5RXIwakhrMU5WSk5FZExvNGItRzBwWURKd1g3WXNpRHpuTDhEc1NfWjVnVkhCZw?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "【宜蘭親子景點】溪和水產觀光工廠｜免曬太陽的雨天備案！貝殼DIY、試吃海味與寵物友善室內景點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "【宜蘭親子景點】溪和水產觀光工廠｜免曬太陽的雨天備案！貝殼DIY、試吃海味與寵物友善室內景點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
+        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
+        "tips": "可先預約或確認場次，並安排附近用餐點。"
+      },
+      "source_name": "輕旅行",
+      "tags": [
+        "室內",
+        "好玩"
+      ],
+      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
+      "published_at": "2026-12-07T07:29:12+00:00",
+      "collected_at": "2026-12-08T01:58:53.016190+00:00",
+      "query": "台灣 親子景點 最新"
+    },
+    {
+      "id": "https-www-msn-com-zh-tw-travel-e6-88-b6-e5-a4-96-e6-b4-bb-e5-8b-95-e9-b9-bf-e6-b",
+      "title": "鹿港放電新地標登場! 全台公部門第2座「雲朵蹦丘」啟用",
+      "url": "https://www.msn.com/zh-tw/travel/%E6%88%B6%E5%A4%96%E6%B4%BB%E5%8B%95/%E9%B9%BF%E6%B8%AF%E6%94%BE%E9%9B%BB%E6%96%B0%E5%9C%B0%E6%A8%99%E7%99%BB%E5%A0%B4-%E5%85%A8%E5%8F%B0%E5%85%AC%E9%83%A8%E9%96%80%E7%AC%AC2%E5%BA%A7-%E9%9B%B2%E6%9C%B5%E8%B9%A6%E4%B8%98-%E5%95%9F%E7%94%A8/ar-AA2j1bfg",
+      "canonical_url": "https://www.msn.com/zh-tw/travel/%E6%88%B6%E5%A4%96%E6%B4%BB%E5%8B%95/%E9%B9%BF%E6%B8%AF%E6%94%BE%E9%9B%BB%E6%96%B0%E5%9C%B0%E6%A8%99%E7%99%BB%E5%A0%B4-%E5%85%A8%E5%8F%B0%E5%85%AC%E9%83%A8%E9%96%80%E7%AC%AC2%E5%BA%A7-%E9%9B%B2%E6%9C%B5%E8%B9%A6%E4%B8%98-%E5%95%9F%E7%94%A8/ar-AA2j1bfg",
+      "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1400&q=80",
+      "images": [],
+      "summary": "鹿港放電新地標登場! 全台公部門第2座「雲朵蹦丘」啟用。(中央社訊息服務20261207 18:14:25)全台公部門第2座「雲朵蹦丘」啟用，全家老小一起來跳雲朵、看萌鹿 假日還在煩惱要帶孩子去哪裡放風，或是想找個綠意盎然的地方散步喘口氣嗎？彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」正式完工啟用！縣府投入 4,500 萬元，將鹿港面積最大的公園綠地全面升級，以在地獨特的「梅花鹿」生態為主題，打造出一座結合自然探索、運動挑戰與親子休憩的新世代 ...",
+      "analysis": {
+        "overview": "鹿港放電新地標登場! 全台公部門第2座「雲朵蹦丘」啟用。(中央社訊息服務20261207 18:14:25)全台公部門第2座「雲朵蹦丘」啟用，全家老小一起來跳雲朵、看萌鹿 假日還在煩惱要帶孩子去哪裡放風，或是想找個綠意盎然的地方散步喘口氣嗎？彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」正式完工啟用！縣府投入 4,500 萬元，將鹿港面積最大的公園綠地全面升級，以在地獨特的「梅花鹿」生態為主題，打造出一座結合自然探索、運動挑戰與親子休憩的新世代 ...",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "msn.com",
+      "tags": [
+        "看動物",
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-07T02:13:10+00:00",
+      "collected_at": "2026-12-08T01:58:53.377281+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
+    },
+    {
+      "id": "https-www-storm-mg-lifestyle-11187441",
+      "title": "不用買門票就能逛！全台6大鐵道秘境，這座老機廠竟藏30多項遊樂設施 | 魏甫丞 | 風生活",
+      "url": "https://www.storm.mg/lifestyle/11187441",
+      "canonical_url": "https://www.storm.mg/lifestyle/11187441",
+      "image_url": "https://images.storm.mg/cloud/f438b0c413313e8c06fb740050a10bfcefe70e61.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2266198%2FphYuSi9YjpoZNSIDb7HKPG5Q3rb8ZfCoCFY4ndUO.png&g=sm&h=900&resize=fill&w=1600&format=jpg",
+      "images": [
+        "https://images.storm.mg/cloud/f438b0c413313e8c06fb740050a10bfcefe70e61.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2266198%2FphYuSi9YjpoZNSIDb7HKPG5Q3rb8ZfCoCFY4ndUO.png&g=sm&h=900&resize=fill&w=1600&format=jpg",
+        "https://images.storm.mg/cloud/f438b0c413313e8c06fb740050a10bfcefe70e61.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2266198%2FphYuSi9YjpoZNSIDb7HKPG5Q3rb8ZfCoCFY4ndUO.png&g=sm&h=675&resize=fill&w=1200&format=webp",
+        "https://www.storm.mg/img/article-default-cover.jpg",
+        "https://images.storm.mg/cloud/37d1d49d1bc021c1d3986253e3786a2c6239bb4f.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2263786%2FZnLOirINvJAxrcL8J0JO1ewLjrX4QFUN4vBLt86R.jpeg&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/caaa0a9de5711fd6a121c294f65e96929702102a.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2241454%2FBGUekaxZIEqmVOWyVZHPspeNUGwOYU8i7QBiAWGk.jpg&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/6e3971dbcfc3ef9232d710a1635b01dd055ad0b8.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2263629%2F4JvxxDmDmCs43DAJLJEGLcOFX2Ei2usnzgNgVcri.jpeg&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/5dcbebc74c733176cf1e1e3cf86a07094f195092.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F563081%2F20220711-050033_U21510_M776062_4c88.jpg&g=sm&h=400&resize=fill&w=400",
+        "https://images.storm.mg/cloud/3882a9509426092045e35549d372a4aba60c3a27.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2187808%2FKhIYtX4UuNlgCWLIZpyZTCladbjPfddYw2mIghmD.png&g=fp&h=400&resize=fill&w=400&x=0.4656&y=0.5&zoom=1"
+      ],
+      "summary": "不用買門票就能逛！全台6大鐵道秘境，這座老機廠竟藏30多項遊樂設施 | 魏甫丞 | 風生活。假日想帶家人出門走走，又不想花大筆門票錢，其實全台有不少由老火車站、鐵道及機廠改造而成的免費景點。隨著鐵路高架化、車站遷移及產業轉型，這些曾經負責載客、運送貨物與維修火車的場所，有的變成能欣賞田園風光的散步廊道，有的保留歷史站房與退役列車，甚至有昔日維修火車的機廠，搖身一變成為大型免費親子遊樂園。《風傳媒》整理全台6處免費鐵道特色景點，從新北、宜蘭一路到台中、高雄及台東，帶你認識這些老鐵道背後的歷史故事。根據新北市觀光旅遊網資料，位於新北市樹林區的山佳車站於1901年設立，早期稱為「山仔腳停車場」。當時地方煤礦產業興盛，鐵路肩負煤炭運輸的重要任務，車站也成為地方產業發展的重要據點。目前保存下來的舊站房於1931年完工，融合日式與西式建築特色，後來被指定為市定古蹟，經過修復後於2017年重新開放，透過鐵道文物及相關展示，呈現早期台灣的鐵路運輸歷史。與許多已經廢站的鐵道景點不同，山佳車站至今仍有列車停靠，民眾下車後便能走訪一旁擁有近百年歷史的古蹟站房。",
+      "analysis": {
+        "overview": "不用買門票就能逛！全台6大鐵道秘境，這座老機廠竟藏30多項遊樂設施 | 魏甫丞 | 風生活。假日想帶家人出門走走，又不想花大筆門票錢，其實全台有不少由老火車站、鐵道及機廠改造而成的免費景點。隨著鐵路高架化、車站遷移及產業轉型，這些曾經負責載客、運送貨物與維修火車的場所，有的變成能欣賞田園風光的散步廊道，有的保留歷史站房與退役列車，甚至有昔日維修火車的機廠，搖身一變成為大型免費親子遊樂園。《風傳媒》整理全台6處免費鐵道特色景點，從新北、宜蘭一路到台中、高雄及台東，帶你認識這些老鐵道背後的歷史故事。根據新北市觀光旅遊網",
+        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "storm.mg",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-08T01:58:55.798445+00:00",
+      "query": "台灣 免費親子景點"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmiv0fvx3lxtfbmowfjbwxbuulhb1lyzxjxx3i4c2nyv",
       "title": "彰化最新「飛機主題樂園」免費玩！飛行鞦韆、雙層砲台超放電，加碼送公園積木",
@@ -79,6 +191,32 @@
       "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
       "published_at": "2026-12-06T10:39:52+00:00",
       "collected_at": "2026-12-07T03:30:02.623357+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmiy0fvx3lxtfbibmjlmkfzn1ppsffoeelvuffqcwdzy",
+      "title": "2026台中市民野餐日豐原登場！親子齊聚葫蘆墩公園 闖關認識家鄉與永續生活",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIbmJLMkFZN1ppSFFOeElVUFFqcWdzY0tiaXdpWE11b0FfRnZRV3MzOUFVenNnZ1pURi1jeDUzdnk1ZmprT3V1Q0VPUXFjdGxmUFk0Umhnb28wcnJhdUFHUFExMA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIbmJLMkFZN1ppSFFOeElVUFFqcWdzY0tiaXdpWE11b0FfRnZRV3MzOUFVenNnZ1pURi1jeDUzdnk1ZmprT3V1Q0VPUXFjdGxmUFk0Umhnb28wcnJhdUFHUFExMA?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "2026台中市民野餐日豐原登場！親子齊聚葫蘆墩公園 闖關認識家鄉與永續生活。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "2026台中市民野餐日豐原登場！親子齊聚葫蘆墩公園 闖關認識家鄉與永續生活。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "波新聞",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-06T10:39:52+00:00",
+      "collected_at": "2026-12-08T01:58:56.113789+00:00",
       "query": "台灣 親子旅遊 景點 公園"
     },
     {
@@ -702,147 +840,6 @@
       "published_at": "2026-12-03T04:20:00+00:00",
       "collected_at": "2026-12-03T15:02:32.137347+00:00",
       "query": "台灣 免費親子景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmihanbvv95cuxpvulvmwhktjvss3fsemjnddrwbgrac",
-      "title": "台南佳里體育公園12月5日舉辦親子活動 超人力霸王傑特與大小朋友見面",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVUlvMWhKTjVSS3FSemJndDRWbGRacTFxdnNOR1YwTlE2dEpBR3VKQktyQTdTc3BuWXdJX0NJUUdIZnN3NkxCcEh5ODA3enNfSlNHYVBkRWtwRFVtaV90eDF1bkhLWF9rNUZ3RVQwZU5hVmRWN21oaDAtRXZFV3IycjZCM2RJbnhiRnFhN0xraVBLQjlKVnQ1T2k5UWZkNFZER1cwLU5Ea0pBUG81emZGcTIwV00zNFlZYTZOdVVhZkhvZFo3Z0NwNjdjeVNBNDk4SVQwQ2U2UHBJOTJvdEpIMnJjZzF4djloWTM4cjhaeFh2dGZaWVFLLVg1QTFOa1lkTGpTWWhpYk52cVdmdlctb1ZBbFZmVktONkVtelN1ZVZETjZXMzJiZFEwU3E3aHZnVTljV3B2eEQ0OHZtR0Y0bmhvT193Q2x2U0RYMmZVUVgzR0ZRaS1UbDVJeU5qTGE0bE5vMm9kd0RTY3VjTTRjTG5qcGpJS3RMbmRrb2VfRVkwZ3ct?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVUlvMWhKTjVSS3FSemJndDRWbGRacTFxdnNOR1YwTlE2dEpBR3VKQktyQTdTc3BuWXdJX0NJUUdIZnN3NkxCcEh5ODA3enNfSlNHYVBkRWtwRFVtaV90eDF1bkhLWF9rNUZ3RVQwZU5hVmRWN21oaDAtRXZFV3IycjZCM2RJbnhiRnFhN0xraVBLQjlKVnQ1T2k5UWZkNFZER1cwLU5Ea0pBUG81emZGcTIwV00zNFlZYTZOdVVhZkhvZFo3Z0NwNjdjeVNBNDk4SVQwQ2U2UHBJOTJvdEpIMnJjZzF4djloWTM4cjhaeFh2dGZaWVFLLVg1QTFOa1lkTGpTWWhpYk52cVdmdlctb1ZBbFZmVktONkVtelN1ZVZETjZXMzJiZFEwU3E3aHZnVTljV3B2eEQ0OHZtR0Y0bmhvT193Q2x2U0RYMmZVUVgzR0ZRaS1UbDVJeU5qTGE0bE5vMm9kd0RTY3VjTTRjTG5qcGpJS3RMbmRrb2VfRVkwZ3ct?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台南佳里體育公園12月5日舉辦親子活動 超人力霸王傑特與大小朋友見面。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台南佳里體育公園12月5日舉辦親子活動 超人力霸王傑特與大小朋友見面。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-03T04:06:30+00:00",
-      "collected_at": "2026-12-04T11:03:03.628290+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-pchome-com-tw-travel-sharelife-20261203-index-79625600082356216015-ht",
-      "title": "親子週末好去處！台中第二市場\"小石光親子市集\"12/5開玩！",
-      "url": "https://news.pchome.com.tw/travel/sharelife/20261203/index-79625600082356216015.html",
-      "canonical_url": "https://news.pchome.com.tw/travel/sharelife/20261203/index-79625600082356216015.html",
-      "image_url": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "親子週末好去處！台中第二市場\"小石光親子市集\"12/5開玩！。週末除了逛百貨、遊樂園，台中親子家庭又多了一個有趣的出遊選擇！「小石光親子市集」將於12月5日在第二市場周邊登場，孩子可以化身小小探險家，在市集角落尋找彩繪石頭，再與家長共同完成拼圖任務。熟悉的台中舊城區，即將迎來一場充滿童趣的週末聚會！位於第二市場停車場旁、中區親子館樓下的FU SPACE共享空間，將於12月5日攜手尋日常文創舉辦「小石光親子市集」。活動以「小石光」諧音「小時光」為靈感，將石頭化 ...",
-      "analysis": {
-        "overview": "親子週末好去處！台中第二市場\"小石光親子市集\"12/5開玩！。週末除了逛百貨、遊樂園，台中親子家庭又多了一個有趣的出遊選擇！「小石光親子市集」將於12月5日在第二市場周邊登場，孩子可以化身小小探險家，在市集角落尋找彩繪石頭，再與家長共同完成拼圖任務。熟悉的台中舊城區，即將迎來一場充滿童趣的週末聚會！位於第二市場停車場旁、中區親子館樓下的FU SPACE共享空間，將於12月5日攜手尋日常文創舉辦「小石光親子市集」。活動以「小石光」諧音「小時光」為靈感，將石頭化 ...",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "室內",
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "collected_at": "2026-12-04T11:03:14.517742+00:00",
-      "query": "台灣 週末親子 去哪裡"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmijafbvv95cuxoekrjt0g0mty4nxnzb2ltb25km2vnr",
-      "title": "親子週末好去處！台中第二市場\"小石光親子市集\"12/5開玩！ - 旅遊新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekRJT0g0MTY4NXNZb2ltb25KM2VNRGk0ek03Yk1rNWpSUGVvTjI2QjVQOFk3Ml94NFR1SWJGbE9GQzIyUHd5MzZvbE5waHJoUXl5NG1saVRsVU5HdV9rYS1IVUR3ZXZ0M0FIWUNjMTRvQmlYNXNyRjZXYnRrbXF6bW4yRDdEZGpXeGFubw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekRJT0g0MTY4NXNZb2ltb25KM2VNRGk0ek03Yk1rNWpSUGVvTjI2QjVQOFk3Ml94NFR1SWJGbE9GQzIyUHd5MzZvbE5waHJoUXl5NG1saVRsVU5HdV9rYS1IVUR3ZXZ0M0FIWUNjMTRvQmlYNXNyRjZXYnRrbXF6bW4yRDdEZGpXeGFubw?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "親子週末好去處！台中第二市場\"小石光親子市集\"12/5開玩！ - 旅遊新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "親子週末好去處！台中第二市場\"小石光親子市集\"12/5開玩！ - 旅遊新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "PChome Online新聞",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "collected_at": "2026-12-04T11:03:15.138116+00:00",
-      "query": "台灣 親子飯店 親子樂園"
-    },
-    {
-      "id": "https-n-yam-com-article-20261203972489",
-      "title": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261203972489",
-      "canonical_url": "https://n.yam.com/Article/20261203972489",
-      "image_url": "https://ni.yam.com/20261203/da31b55224d9b0f-1bb0abfcca59d5bc.webp",
-      "images": [
-        "https://ni.yam.com/20261203/da31b55224d9b0f-1bb0abfcca59d5bc.webp",
-        "https://ni.yam.com/20261203/9c4a8d69e041495-5abc263b295d439b.webp",
-        "https://ni.yam.com/20261203/725ea9ca2d137d9-c8b14510e260da94.webp",
-        "https://ni.yam.com/20261203/2912b4dfe4eb91b-f8572204b949b745.webp",
-        "https://ni.yam.com/20261203/f0116b4c33f1da1-19dfea5db4e4014d.webp",
-        "https://ni.yam.com/20261201/shin-kong-life-e-policy-security-20261201-e97b6b41c67a5ef8.webp",
-        "https://ni.yam.com/20261203/2577b455-d10e-4004-93ec-71d606e53ef4-1500x844-6c368864efad76e3.webp",
-        "https://ni.yam.com/20261203/file-31-f0b2c37b5edf6632.webp"
-      ],
-      "summary": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景 | 蕃新聞。【民生好報記者廖宥婷/台南報導】 台南市白河區有一處以萬里長城為概念打造的特色觀光園區，透過仿古長城步道、關卡、烽火台及古街場景，營造充滿懷舊氛圍的拍照空間，吸引喜愛戶外走訪與特色景點的民眾前往探索，成為安排台南輕旅行的另類選擇。園區規劃約3公里步道，沿途設置仿古城牆、關卡與烽火台等設施，讓遊客漫步其中，彷彿走進古代城牆場景。不同區域也安排各式造景，從仿古建築到特色街景，都能找到適合拍照留念的角度，讓旅遊過程不只是走步道，也能體驗不同的場景氛圍。除了戶外步道與古街造景，園區還提供古裝體驗，遊客可換上傳統服飾，在仿古關卡及城牆背景前拍照，增添穿越時空的趣味。無論是情侶出遊、朋友相約，或親子家庭安排假日活動，都能透過不同場景留下旅遊回憶。對於喜歡拍照、探索特色景點的旅客而言，台南白河萬里長城結合戶外散步、仿古建築與服裝體驗，提供不同於一般自然景觀的旅遊選擇。民眾規劃白河一日遊時，也可將周邊景點納入行程，安排一趟結合拍照、散步與地方探索的台南輕旅行。",
-      "analysis": {
-        "overview": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景 | 蕃新聞。【民生好報記者廖宥婷/台南報導】 台南市白河區有一處以萬里長城為概念打造的特色觀光園區，透過仿古長城步道、關卡、烽火台及古街場景，營造充滿懷舊氛圍的拍照空間，吸引喜愛戶外走訪與特色景點的民眾前往探索，成為安排台南輕旅行的另類選擇。園區規劃約3公里步道，沿途設置仿古城牆、關卡與烽火台等設施，讓遊客漫步其中，彷彿走進古代城牆場景。不同區域也安排各式造景，從仿古建築到特色街景，都能找到適合拍照留念的角度，讓旅遊過程不只是走步道，也能體驗不同的場景氛圍",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "n.yam.com",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-02T23:28:00+00:00",
-      "collected_at": "2026-12-03T15:02:32.909499+00:00",
-      "query": "台南 高雄 屏東 親子景點"
-    },
-    {
-      "id": "https-tw-news-yahoo-com-e8-90-8c-e9-b9-bf-e5-af-b6-e5-af-b6-e8-bf-8e-e8-b3-93-e9",
-      "title": "萌鹿寶寶迎賓！鹿港共融遊戲場開放　孩子玩翻天",
-      "url": "https://tw.news.yahoo.com/%E8%90%8C%E9%B9%BF%E5%AF%B6%E5%AF%B6%E8%BF%8E%E8%B3%93-%E9%B9%BF%E6%B8%AF%E5%85%B1%E8%9E%8D%E9%81%8A%E6%88%B2%E5%A0%B4%E9%96%8B%E6%94%BE-%E5%AD%A9%E5%AD%90%E7%8E%A9%E7%BF%BB%E5%A4%A9-235554710.html",
-      "canonical_url": "https://tw.news.yahoo.com/%E8%90%8C%E9%B9%BF%E5%AF%B6%E5%AF%B6%E8%BF%8E%E8%B3%93-%E9%B9%BF%E6%B8%AF%E5%85%B1%E8%9E%8D%E9%81%8A%E6%88%B2%E5%A0%B4%E9%96%8B%E6%94%BE-%E5%AD%A9%E5%AD%90%E7%8E%A9%E7%BF%BB%E5%A4%A9-235554710.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/8573c55b14b020d3477812f489d90d643c39f00733347a88f7393f1cc25656db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F464c79b90cb90fe4e3973ba824e58634.jpg",
-      "images": [
-        "https://s.yimg.com/lo/mysterio/api/8573c55b14b020d3477812f489d90d643c39f00733347a88f7393f1cc25656db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F464c79b90cb90fe4e3973ba824e58634.jpg",
-        "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png",
-        "https://s.yimg.com/lo/mysterio/api/b077b785c9fd85f8751aaaf67c8eb268dcaf3590e4faecc2ddb410631a18ad8f/lightyear_networkapi/resizefill_h48%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F94160019cc7c276fc733c7e27006d6a6-1_3272.png",
-        "https://s.yimg.com/lo/mysterio/api/701fda35a8804b18489f8f4868e6bbda9d8e8c3ba5b7403129ed656feab7da1d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F464c79b90cb90fe4e3973ba824e58634.jpg",
-        "https://s.yimg.com/lo/mysterio/api/0323a50c5187e31a39d6d9acc2cc3d6a98e3d045359b469bf40f44c8bb2bd29b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2Fe3919f5af7ad22e345e387fa8747febe.jpg",
-        "https://s.yimg.com/lo/mysterio/api/77353c6b8032e944a30370a2738c30b65b7e21d4a5b103d5b91d3bef26abe74f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F080bcc79d7048766ad46e4ffc02cce58.jpg",
-        "https://s.yimg.com/lo/mysterio/api/0984d4a979ee8533680f6b7ef48b63b2b29190cc22bd0725c655da593c912965/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2F35724ced5f30107f6e4890fa25c7e6f5.jpg",
-        "https://s.yimg.com/lo/mysterio/api/a260cc097f11d363c62ba4e0607cbf6ab50f6caaeae4156e47c0f2c671c1e01b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpronews_tw_364%2Fb47d877728bdc7ab8469fbc113be746e.jpg"
-      ],
-      "summary": "萌鹿寶寶迎賓！鹿港共融遊戲場開放　孩子玩翻天。鹿港共融遊戲場開放 孩子玩翻天\",\"position\":3}]} Yahoo新聞 社會地方 萌鹿寶寶迎賓！鹿港共融遊戲場開放 孩子玩翻天 {\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"author\":{\"@type\":\"Person\",\"jobTitle\":\"\",\"name\":\"張 溎壕\",\"url\":\"\"},\"creator\":{\"@type\":\"Perso",
-      "analysis": {
-        "overview": "萌鹿寶寶迎賓！鹿港共融遊戲場開放　孩子玩翻天。鹿港共融遊戲場開放 孩子玩翻天\",\"position\":3}]} Yahoo新聞 社會地方 萌鹿寶寶迎賓！鹿港共融遊戲場開放 孩子玩翻天 {\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"author\":{\"@type\":\"Person\",\"jobTitle\":\"\",\"name\":\"張 溎壕\",\"url\":\"\"},\"creator\":{\"@type\":\"Perso",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "tw.news.yahoo.com",
-      "tags": [
-        "看動物"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-02T15:56:00+00:00",
-      "collected_at": "2026-12-03T21:32:47.731715+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
     }
   ]
 }
