@@ -1,8 +1,135 @@
 {
-  "updated_at": "2026-12-08T23:31:59.523359+00:00",
+  "updated_at": "2026-12-09T06:45:11.681745+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiwwjbvv95cuxnvmxuwkt1q3lgy1lkmdhnawpuuundn",
+      "title": "嘉義親子景點推薦，三隻小豬農場親子半日遊",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNVmxuWkt1Q3lGY1lKMDhnaWpuUUNDNlhUZjBybFJ5d1pWbDNjbXQtczFlSEpHOEFienNqNHBHTm1XeHhqckEwd2QyYlZBQTJJR1VIYzdkSThUQnRDNHl0MEZsekgza2J1VDBMTzNHQzhpRzVZaS1yTFc5QU1QNlNsOWk4a3NCMjdvaTlSZ1gtOFB1TXh6VzZQQTJMNmRzVUEtdF9VdXBvbmJDajNWcFlMaVNUNEpSeDJ1YnNZTnV5Vk1FTThiM0lwUERVYk5nT3U2MzZ6RHJtM2RfRUEwWHB4WWxDNk5ZNXNCYTA2Z3VlS0lpc0Nmd3AtWFBHTFZna0ZBa3RVVDE3WXZlTDZKcVVzMjJPQy00alo2ekJjZFdadHRkdjdFbHprdWFYbXNsWktsSy1mQ3JvUmF1aEFjUndhYkJmTQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNVmxuWkt1Q3lGY1lKMDhnaWpuUUNDNlhUZjBybFJ5d1pWbDNjbXQtczFlSEpHOEFienNqNHBHTm1XeHhqckEwd2QyYlZBQTJJR1VIYzdkSThUQnRDNHl0MEZsekgza2J1VDBMTzNHQzhpRzVZaS1yTFc5QU1QNlNsOWk4a3NCMjdvaTlSZ1gtOFB1TXh6VzZQQTJMNmRzVUEtdF9VdXBvbmJDajNWcFlMaVNUNEpSeDJ1YnNZTnV5Vk1FTThiM0lwUERVYk5nT3U2MzZ6RHJtM2RfRUEwWHB4WWxDNk5ZNXNCYTA2Z3VlS0lpc0Nmd3AtWFBHTFZna0ZBa3RVVDE3WXZlTDZKcVVzMjJPQy00alo2ekJjZFdadHRkdjdFbHprdWFYbXNsWktsSy1mQ3JvUmF1aEFjUndhYkJmTQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "嘉義親子景點推薦，三隻小豬農場親子半日遊。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "嘉義親子景點推薦，三隻小豬農場親子半日遊。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "動物互動與自然觀察能提高孩子參與感。",
+        "cons": "互動體驗可能有時段限制，也要留意清潔與洗手動線。",
+        "tips": "出發前確認餵食、互動體驗與休園時間。"
+      },
+      "source_name": "Yahoo新聞",
+      "tags": [
+        "看動物",
+        "好玩"
+      ],
+      "reason": "有動物或自然觀察元素，孩子比較容易投入；出發前可先確認餵食、展區與洗手設施。",
+      "published_at": "2026-12-09T05:07:42+00:00",
+      "collected_at": "2026-12-09T06:45:10.278693+00:00",
+      "query": "台灣 親子景點 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmitefvx3lxte1ddulwnjeya1ixd18xwvkwvulsq2zgd",
+      "title": "官田「菱波水雉遊戲場」盛大開幕！台南市籌資2,000萬打造全齡友善公園黃偉哲：持續精進優質遊憩環境",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DdUlWNjEya1Ixd18xWVkwVUlSQ2ZGdzB5dWFaZHhZNnhkMUw4TDJvMjF6OE1senFfMThCWEI3Z3doSDBReE14dTdNdEU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DdUlWNjEya1Ixd18xWVkwVUlSQ2ZGdzB5dWFaZHhZNnhkMUw4TDJvMjF6OE1senFfMThCWEI3Z3doSDBReE14dTdNdEU?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "官田「菱波水雉遊戲場」盛大開幕！台南市籌資2,000萬打造全齡友善公園黃偉哲：持續精進優質遊憩環境。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "官田「菱波水雉遊戲場」盛大開幕！台南市籌資2,000萬打造全齡友善公園黃偉哲：持續精進優質遊憩環境。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "樂上新聞網",
+      "tags": [
+        "大自然"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-09T04:53:04+00:00",
+      "collected_at": "2026-12-09T06:45:10.592515+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmizajbvv95cuxnrjjzc3rtcdboaxbjb19vrlzvwtjfy",
+      "title": "台南親子遊憩新亮點！官田菱波水雉遊戲場開幕 2,000萬元打造全齡特色公園",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNRjJZc3RTcDBOaXBjb19VRlZvWTJfYm9obmF5eWVqbXh1azByWXU5ckg3YTlvQ3dNRkxGSFRRb2tpa3lOWkVjdVZwS1NPQnFDbFVSN2RoYU5oMERMaTFZWThHT3p5OVU4eGZYN0Uxd3J0TWFLQTdrY0tvOGFtSFNwNXdQUk9xLW1OX0FXMkN1b1k5SXpTYUdzWXBJQVk4SjhqM0J5eGFPUmFBT3dxWWxuQzJPVTlQam5aVkpBUkFoaklmRFdVdWdtdWt0UE1sSExyTUtHTmxaRXk5VThTdGVHRzl1aE5PQ0F2YzkzUHAxSmM3ZUU0cFRjbXRWNHhnUlZjd0NweDVMb0tLR1VqRTNoR0RET3U5eGhPM1N3UlNiclNxeXB4Z0hqVS1wa2RHNDNpX3J5aG1tUVg2emF1Q1BPNXZsakRodkR3SS1iMA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNRjJZc3RTcDBOaXBjb19VRlZvWTJfYm9obmF5eWVqbXh1azByWXU5ckg3YTlvQ3dNRkxGSFRRb2tpa3lOWkVjdVZwS1NPQnFDbFVSN2RoYU5oMERMaTFZWThHT3p5OVU4eGZYN0Uxd3J0TWFLQTdrY0tvOGFtSFNwNXdQUk9xLW1OX0FXMkN1b1k5SXpTYUdzWXBJQVk4SjhqM0J5eGFPUmFBT3dxWWxuQzJPVTlQam5aVkpBUkFoaklmRFdVdWdtdWt0UE1sSExyTUtHTmxaRXk5VThTdGVHRzl1aE5PQ0F2YzkzUHAxSmM3ZUU0cFRjbXRWNHhnUlZjd0NweDVMb0tLR1VqRTNoR0RET3U5eGhPM1N3UlNiclNxeXB4Z0hqVS1wa2RHNDNpX3J5aG1tUVg2emF1Q1BPNXZsakRodkR3SS1iMA?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台南親子遊憩新亮點！官田菱波水雉遊戲場開幕 2,000萬元打造全齡特色公園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台南親子遊憩新亮點！官田菱波水雉遊戲場開幕 2,000萬元打造全齡特色公園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "www.yesmedia.com.tw",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-09T04:01:51+00:00",
+      "collected_at": "2026-12-09T06:45:10.887493+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmisgjbvv95cuxnuhaywgfoaeffy2jmzhruq1dku1jtv",
+      "title": "官田菱波水雉遊戲場開幕 台南市府投入2,000萬元",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUHAyWGFoaEFFY2JmZHRuQ1dkU1JtVHJ4VGw2dTh1T3NMckNMQmVKUXQ5NHZLU3NCa29rcWVLQjdELVlzbGRYeERLTndTVFMxU1VNVnUxQkV0dXhqYkRaQmxld2FHcjdPX1JfR1JBdHc4UVRXX2IwNExsdEd1SG9ILXhuQUcwTjU1SV9QZ04xREZhRE1BZHB2SmptdVFHR3htOWd1bWxHZE5BUDNudzNuYVFNR0dEQVZzeVo1aEh0MDJVcGttRUZrLXZaZ0FSYnBSbzR3M1R6YXhDczNmbzdSYURpcjVSdEt0UmkwVHFyS01zTUllLU0yN1BldDRnRjBmUHZfZ1ltQ0o4Y1B4M0w4dWJnbmZYWHh0OTdKTW1GUTVWanhQNkJQeGdIWUgtZHF3dWc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUHAyWGFoaEFFY2JmZHRuQ1dkU1JtVHJ4VGw2dTh1T3NMckNMQmVKUXQ5NHZLU3NCa29rcWVLQjdELVlzbGRYeERLTndTVFMxU1VNVnUxQkV0dXhqYkRaQmxld2FHcjdPX1JfR1JBdHc4UVRXX2IwNExsdEd1SG9ILXhuQUcwTjU1SV9QZ04xREZhRE1BZHB2SmptdVFHR3htOWd1bWxHZE5BUDNudzNuYVFNR0dEQVZzeVo1aEh0MDJVcGttRUZrLXZaZ0FSYnBSbzR3M1R6YXhDczNmbzdSYURpcjVSdEt0UmkwVHFyS01zTUllLU0yN1BldDRnRjBmUHZfZ1ltQ0o4Y1B4M0w4dWJnbmZYWHh0OTdKTW1GUTVWanhQNkJQeGdIWUgtZHF3dWc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "官田菱波水雉遊戲場開幕 台南市府投入2,000萬元。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "官田菱波水雉遊戲場開幕 台南市府投入2,000萬元。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-09T02:06:15+00:00",
+      "collected_at": "2026-12-09T06:45:11.198030+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmihanbvv95cuxos1hkmhfyc0ftodzaswsyxzc1skxzr",
+      "title": "台南官田12月9日新闢菱波水雉遊戲場開幕 黃偉哲出席見證建設成果",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOS1hKMHFyc0FtODZaSWsyXzc1SkxZRU5iQk81ZkptN2VlOWc0Ml9WOElULTU3bTNHUnRBUEJWbi16bHdnZHRtcVRPX3J3aFNkX0QzUWk0cGdkVnZodlBXaDMwYkxEejhZWXF1OERWX1FISWxfMTdXWG94QmFGYTlUN2pLTktHcmJEZ0ZjazZUMnFjbjd0WUhtOEtTVnlTcWw3YlJBWkFqeEQzVVZzSEtuS1l2VDY1STF6MFhCT0NjZC1xRVNZb19naEpuZUluU0dzYW9LQlpKNmpxUk0teWoxMVNKbVlGUzZENl90U1U5bFc5ZTR2Y2RvNVUtVGFiZWgwRHFtdTlzb2dGTGVDOXkxUkR6M3RCZzlSNldPZ2NkMm1INTRrSWg4aV94bFpGdXp3dFlfUUJZSHYtdE1zRVhZRFlwYzlmQXhXZ1llZTFDdXRiT2NJSTZ2Y2lpcFRWUGo2c01pSGctb2JneHdPSXN2N0lKMUhzS200aEdlamtxQzJILU9s?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOS1hKMHFyc0FtODZaSWsyXzc1SkxZRU5iQk81ZkptN2VlOWc0Ml9WOElULTU3bTNHUnRBUEJWbi16bHdnZHRtcVRPX3J3aFNkX0QzUWk0cGdkVnZodlBXaDMwYkxEejhZWXF1OERWX1FISWxfMTdXWG94QmFGYTlUN2pLTktHcmJEZ0ZjazZUMnFjbjd0WUhtOEtTVnlTcWw3YlJBWkFqeEQzVVZzSEtuS1l2VDY1STF6MFhCT0NjZC1xRVNZb19naEpuZUluU0dzYW9LQlpKNmpxUk0teWoxMVNKbVlGUzZENl90U1U5bFc5ZTR2Y2RvNVUtVGFiZWgwRHFtdTlzb2dGTGVDOXkxUkR6M3RCZzlSNldPZ2NkMm1INTRrSWg4aV94bFpGdXp3dFlfUUJZSHYtdE1zRVhZRFlwYzlmQXhXZ1llZTFDdXRiT2NJSTZ2Y2lpcFRWUGo2c01pSGctb2JneHdPSXN2N0lKMUhzS200aEdlamtxQzJILU9s?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台南官田12月9日新闢菱波水雉遊戲場開幕 黃偉哲出席見證建設成果。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台南官田12月9日新闢菱波水雉遊戲場開幕 黃偉哲出席見證建設成果。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-09T02:03:29+00:00",
+      "collected_at": "2026-12-09T06:45:11.535376+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmiuefvx3lxte5szmzgz2trcko0cjbmvlnosjrvx0fgw",
       "title": "陽明、中央公園都輸了！台灣最強公園吸2825萬人，遊客讚：腹地大設施豐富、 全家玩到不想走",
@@ -706,150 +833,6 @@
       "published_at": "2026-12-05T06:15:00+00:00",
       "collected_at": "2026-12-05T20:28:34.150066+00:00",
       "query": "台灣 遊樂園 親子 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmi5ajbvv95cuxqz0ryzdroemjlsc0wzm1hlwrzt2xkz",
-      "title": "台北二二八紀念公園115年12月5日辦托育活動 巨型獺獺氣偶陪親子同樂",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQZ0RyZDROemJlSC0wZm1hLWRZT2xkZnBNUExXUHRic2RkTEdaZWYzZjlFUlZWbmhXT1otVVg3Ykx6dWVKZnp5S1RrVWtHOC1KeU40cUllWTVhWkprY3V2MkVPTUlnbnA2QlJWMTdGcmY0S3B3VHEyNVM3OVNTTlV4RzltNFF6bHZyN3Y0T3RkSFBBU0E0X2tRSWkzZmF6aFhFdGFONXFyZmUwMGJiSjN6YkdtRW9TWlJnUFBQMXl1Q0ZkUktHNGUxbV8yaEloMU5iZHgyY0h5d0JrTThjN2pjelBrR2RjWnNnYXhaY1JyTXdoVjFRbGZpSFNpQjJMV0JiX0tJVXVYRDY5T2ZyTGhoaDRNWnFQNGFKSG9VZ0I3WnVxdS1pSEJuS3J0LXpvRUtFVmxlTmRYc2wwX0FvdkJaQ0F4THo3UXVjRkVXNFUwRUNsWWdNZURnY0N1Q2lOV1RfRUhCWA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQZ0RyZDROemJlSC0wZm1hLWRZT2xkZnBNUExXUHRic2RkTEdaZWYzZjlFUlZWbmhXT1otVVg3Ykx6dWVKZnp5S1RrVWtHOC1KeU40cUllWTVhWkprY3V2MkVPTUlnbnA2QlJWMTdGcmY0S3B3VHEyNVM3OVNTTlV4RzltNFF6bHZyN3Y0T3RkSFBBU0E0X2tRSWkzZmF6aFhFdGFONXFyZmUwMGJiSjN6YkdtRW9TWlJnUFBQMXl1Q0ZkUktHNGUxbV8yaEloMU5iZHgyY0h5d0JrTThjN2pjelBrR2RjWnNnYXhaY1JyTXdoVjFRbGZpSFNpQjJMV0JiX0tJVXVYRDY5T2ZyTGhoaDRNWnFQNGFKSG9VZ0I3WnVxdS1pSEJuS3J0LXpvRUtFVmxlTmRYc2wwX0FvdkJaQ0F4THo3UXVjRkVXNFUwRUNsWWdNZURnY0N1Q2lOV1RfRUhCWA?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台北二二八紀念公園115年12月5日辦托育活動 巨型獺獺氣偶陪親子同樂。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台北二二八紀念公園115年12月5日辦托育活動 巨型獺獺氣偶陪親子同樂。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-05T06:05:00+00:00",
-      "collected_at": "2026-12-05T20:28:34.669854+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiuefvx3lxte9ftdazcuwzynlmotnksu9vwukyae0xa",
-      "title": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」， 適合全家大小來玩",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTDAzcUwzYnlMOTNKSU9vWUkyaE0xaDZpY0drWnJlU0t1SW9waE5wN2VfeFU5NjlKSXpBWGsyWjFkV0Y1UjU1eGpUNXJkekRP?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTDAzcUwzYnlMOTNKSU9vWUkyaE0xaDZpY0drWnJlU0t1SW9waE5wN2VfeFU5NjlKSXpBWGsyWjFkV0Y1UjU1eGpUNXJkekRP?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」， 適合全家大小來玩。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」， 適合全家大小來玩。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "風傳媒",
-      "tags": [
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-04T08:30:00+00:00",
-      "collected_at": "2026-12-04T11:03:00.733522+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-applealmond-com-posts-334684",
-      "title": "2026 本週末活動懶人包｜12/5、12/6 全台活動：AAA 高雄、耶誕市集、動漫遊戲展一次看 - 蘋果仁 - 果仁 iPhone/iOS/好物推薦科技媒體",
-      "url": "https://applealmond.com/posts/334684",
-      "canonical_url": "https://applealmond.com/posts/334684",
-      "image_url": "https://applealmond.com/wp-content/uploads/2026/12/1796275917-ab2e78a61d2bdabd674815e7207e5df0.jpg",
-      "images": [
-        "https://sb.scorecardresearch.com/p?c1=2&c2=25796225&cv=3.6.0&cj=1",
-        "https://applealmond.com/wp-content/uploads/2025/07/1751299613-dc18100e12d5c9f7323c20ba06b48caf.png",
-        "https://applealmond.com/wp-content/uploads/2026/04/1777314915-b41c20e100387953f2691313d1f36df0.png",
-        "https://beta.applealmond.com/wp-content/uploads/2024/04/1712068696-b01c2ce25e34f80d499f0488d034b00b.png",
-        "https://applealmond.com/wp-content/uploads/2026/12/1796275917-ab2e78a61d2bdabd674815e7207e5df0.jpg",
-        "https://applealmond.com/wp-content/uploads/2026/12/1796194994-5860621d713d94b911687beca5f9fa95.jpg",
-        "https://applealmond.com/wp-content/uploads/2026/12/1796275379-90ebfd212389f56101464964400a0369-1200x1200.jpg",
-        "https://applealmond.com/wp-content/uploads/2026/12/1796275378-f82fa3f5e30f1508634702a7e8cde6fb.jpg"
-      ],
-      "summary": "2026 本週末活動懶人包｜12/5、12/6 全台活動：AAA 高雄、耶誕市集、動漫遊戲展一次看 - 蘋果仁 - 果仁 iPhone/iOS/好物推薦科技媒體。=typeof localStorage){var header,mnIsDark=!1;(header=document.getElementById(\"theme-header\"))&&((header=header.classList).contains(\"main-nav-default-dark\")&&(mnIsDark=!0),header.contains(\"top-nav-default-dark\")&&(tnIsDark=!0),\"dark\"==tieSkin?這週六、週日（12 月 5 日、6 日）全台有不少大型活動登場！高雄除了舉辦 AAA 亞洲明星盛典，還有駁二動漫祭 FFK19；台北則有 G-EIGHT 獨立遊戲展、極光創漫祭，以及劉若英、五月天阿信等演唱會。親子家庭也有很多選擇，包括桃園佩佩豬聯名仙草花海、台南超人力霸王傑特見面會、士林官邸菊展及碧潭小王子野餐派對。想感受耶誕節氣氛，新北德國耶誕市集、新竹東興圳光藝節及高雄聖誕生活節也都值得安排。",
-      "analysis": {
-        "overview": "2026 本週末活動懶人包｜12/5、12/6 全台活動：AAA 高雄、耶誕市集、動漫遊戲展一次看 - 蘋果仁 - 果仁 iPhone/iOS/好物推薦科技媒體。=typeof localStorage){var header,mnIsDark=!1;(header=document.getElementById(\"theme-header\"))&&((header=header.classList).contains(\"main-nav-default-dark\")&&(mnIsDark=!0),header.c",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "applealmond.com",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-03T16:59:00+00:00",
-      "collected_at": "2026-12-04T11:03:01.468088+00:00",
-      "query": "台灣 週末親子 去哪裡"
-    },
-    {
-      "id": "https-www-storm-mg-lifestyle-11185772",
-      "title": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」，適合全家大小來玩 | 張啟敏 | 風生活",
-      "url": "https://www.storm.mg/lifestyle/11185772",
-      "canonical_url": "https://www.storm.mg/lifestyle/11185772",
-      "image_url": "https://images.storm.mg/cloud/aecda8325eb8bc7f6e870d2edd9ac3a8352ab8af.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2262533%2FDVA3D8ts6v0MEiH0yX9sm7j1TWfE3JPrpQduU2p0.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-      "images": [
-        "https://images.storm.mg/cloud/aecda8325eb8bc7f6e870d2edd9ac3a8352ab8af.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2262533%2FDVA3D8ts6v0MEiH0yX9sm7j1TWfE3JPrpQduU2p0.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-        "https://images.storm.mg/cloud/aecda8325eb8bc7f6e870d2edd9ac3a8352ab8af.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2262533%2FDVA3D8ts6v0MEiH0yX9sm7j1TWfE3JPrpQduU2p0.jpg&g=sm&h=675&resize=fill&w=1200&format=webp",
-        "https://images.storm.mg/cloud/8765e7887d95d6420cf65519353e37c8a93656af.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2119690%2FmOcC53CEWV7eXHCXuoafiqR5hPCOeDLcGMGqDo5S.jpg&g=ce&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/2892e6085e043c73c1437507309739d59f3b826c.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2262580%2F000vpnZeBQ9T6ItJMXdlbrxGq8Uha1YIfqvdLYQI.jpg&g=sm&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/7602029ffc12f8321d9f7204626febb96a50ce47.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2261524%2FwhQnebRlm77l5KnEMW7bbuHcwVkcGrHLAviEZnJJ.png&g=fp&h=400&resize=fill&w=400&x=0.5398&y=0.5",
-        "https://images.storm.mg/cloud/ec90f0916ae2e1e162212e1bffe11a3c0001f3eb.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2261445%2FBvW2ePrtEPB8exlFXSFxubKcQCRstBGCZ0qBKXY3.jpeg&g=sm&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/83208d6cfbad9f7b4a5fd676378bf22f3033ce11.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2262576%2Fvb4OG9Q6L8TODU4nfqyDWACqA1qkVLf5buUlXIMT.jpeg&g=sm&h=400&resize=fill&w=400",
-        "https://images.storm.mg/cloud/94f91a5c89fa9380b8c227dbacf3389e0c2ad246.webp?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2262575%2FqJTUbbJiexnL6YQ5jggKKDjJlMKvTiGCa0FfcSSm.jpeg&g=sm&h=400&resize=fill&w=400"
-      ],
-      "summary": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」，適合全家大小來玩 | 張啟敏 | 風生活。位於林口運動園區周邊的「林口運動園區滯洪公園」已於2026年10月27日動土，預計2027年7月底完工。這項工程投入約1億2600萬元，整建範圍約3.8公頃，未來將結合落羽松水景、親水步道、星月草坪及地景溜滑梯，打造兼具防洪、生態與親子遊憩功能的城市綠地，讓原本以滯洪為主的空間，轉型為居民日常散步、運動及帶孩子放電的新去處。新北市政府推動「林口運動園區滯洪公園營造工程」，於2026年10月27日舉行動土典禮 ，工程經費約1億2600萬元，由新北市政府負擔，整建範圍約3.8公頃，其中滯洪池面積約1.3公頃，預計2027年7月底完工。隨著林口人口持續增加，加上林口國民運動中心啟用，周邊居民對戶外休憩空間的需求也逐漸提升。這次工程選定林口文中三滯洪池進行整體改造，希望將既有防洪設施與公園景觀整合，讓公共空間不再只有單一功能。回顧這處基地，文中三滯洪池過去曾作為停車場使用，之後歷經擴大及活化工程，如今再進一步進行景觀營造，未來將成為結合水岸景觀、綠地與遊憩設施的開放空間。",
-      "analysis": {
-        "overview": "台灣又有免費新景點！砸1.26億打造「絕美落羽松水景、地景溜滑梯」，適合全家大小來玩 | 張啟敏 | 風生活。位於林口運動園區周邊的「林口運動園區滯洪公園」已於2026年10月27日動土，預計2027年7月底完工。這項工程投入約1億2600萬元，整建範圍約3.8公頃，未來將結合落羽松水景、親水步道、星月草坪及地景溜滑梯，打造兼具防洪、生態與親子遊憩功能的城市綠地，讓原本以滯洪為主的空間，轉型為居民日常散步、運動及帶孩子放電的新去處。新北市政府推動「林口運動園區滯洪公園營造工程」，於2026年10月27日舉行動土典禮",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "storm.mg",
-      "tags": [
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-03T16:00:00+00:00",
-      "collected_at": "2026-12-04T11:03:02.440712+00:00",
-      "query": "台灣 親子景點 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiukfvx3lxte1na080ujfrzg10nkfjtw1yutf3z2njs",
-      "title": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1na080UjFRZG10NkFjTW1YUTF3Z2NJSEVyWlZpVlkzUVZlUDc1VFc2YURnZkJ0TFZ1Q3dFSzhfRnNmNlFUWnZQMTNoRkNndDdpNFE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1na080UjFRZG10NkFjTW1YUTF3Z2NJSEVyWlZpVlkzUVZlUDc1VFc2YURnZkJ0TFZ1Q3dFSzhfRnNmNlFUWnZQMTNoRkNndDdpNFE?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "台南親子旅遊新玩法 白河長城步道串聯烽火台、古街與復古場景。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "蕃新聞",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-03T13:28:18+00:00",
-      "collected_at": "2026-12-03T15:02:30.243102+00:00",
-      "query": "台灣 親子旅遊 最新"
     }
   ]
 }
