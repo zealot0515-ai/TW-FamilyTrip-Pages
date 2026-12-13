@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-13T04:24:21.638353+00:00",
+  "updated_at": "2026-12-13T09:39:56.497000+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmi6gjbvv95cuxoyzllvup6afdyswizctzjdg10tm82r",
+      "title": "花蓮美崙山森林季週末登場 打造城市森林樂園4大亮點",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOYzllVUp6aFdySWIzcTZJdG10Tm82RkpfSmpnLWZYZG8tRTJNNlpyNUc1cmk2QW4tdVlYaTZtaGJXNlNzLXUtbFdxTVIyc1QzQi1KQ0FEbEZ0d3U2dy1Rc21CdjRRaWRYMEU3Q0tvV0hqcXFfZzNYODZBR0ZRd25zaFMwZWZ4NWh1akY5U3p3ZENabmJ6TmYtUTl1bHY4SnM0LTNUdHVxcmVENzEtWlRXaE5CY1lZcnFfNktjRkpybURGTEhIb3BKbXZMVGJyOU5xNk9yMERmYkFyd1BmRXhCVVNVdW1USUtjdTVhT1FxU2pCRFhuNHJIWHpSejU1QWxFZTh4OUxwdEJCdmZkc2JySndlOVNqWUhUdzR5TFRxdmNManNMLWhtQXVQSGMxOEhrblphTGxHcFJFZUNMSmdOREw5VVI3RGQwTGNyeUZKalBvQlZ4VFRIWEM0cE1nSjZNdEw1YV9VOEJMdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOYzllVUp6aFdySWIzcTZJdG10Tm82RkpfSmpnLWZYZG8tRTJNNlpyNUc1cmk2QW4tdVlYaTZtaGJXNlNzLXUtbFdxTVIyc1QzQi1KQ0FEbEZ0d3U2dy1Rc21CdjRRaWRYMEU3Q0tvV0hqcXFfZzNYODZBR0ZRd25zaFMwZWZ4NWh1akY5U3p3ZENabmJ6TmYtUTl1bHY4SnM0LTNUdHVxcmVENzEtWlRXaE5CY1lZcnFfNktjRkpybURGTEhIb3BKbXZMVGJyOU5xNk9yMERmYkFyd1BmRXhCVVNVdW1USUtjdTVhT1FxU2pCRFhuNHJIWHpSejU1QWxFZTh4OUxwdEJCdmZkc2JySndlOVNqWUhUdzR5TFRxdmNManNMLWhtQXVQSGMxOEhrblphTGxHcFJFZUNMSmdOREw5VVI3RGQwTGNyeUZKalBvQlZ4VFRIWEM0cE1nSjZNdEw1YV9VOEJMdw?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "花蓮美崙山森林季週末登場 打造城市森林樂園4大亮點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "花蓮美崙山森林季週末登場 打造城市森林樂園4大亮點。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "Yahoo新聞",
+      "tags": [
+        "大自然",
+        "放電"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-13T09:01:03+00:00",
+      "collected_at": "2026-12-13T09:39:56.346719+00:00",
+      "query": "台灣 親子景點 最新"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmiqkfvx3lxte4yzxhpeg1xmfctb2rjalnjdmrfqjlux",
       "title": "從夏日親水到四季共遊 知卡宣八年蛻變花蓮縣政府打造水陸共融全齡樂園 - 墨新聞-MORE News",
@@ -763,41 +789,6 @@
       "published_at": "2026-12-09T02:03:29+00:00",
       "collected_at": "2026-12-09T06:45:11.535376+00:00",
       "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-supertaste-tvbs-com-tw-travel-362858",
-      "title": "彰化全新免費景點！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩 | 食尚玩家",
-      "url": "https://supertaste.tvbs.com.tw/travel/362858",
-      "canonical_url": "https://supertaste.tvbs.com.tw/travel/362858",
-      "image_url": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a6300c971c6abce525bc0555124.jpg",
-      "images": [
-        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a6300c971c6abce525bc0555124.jpg",
-        "https://sb.scorecardresearch.com/p?c1=2&c2=18400300&cv=3.6&cj=1",
-        "https://supertaste-images.tvbs.com.tw/api/v1/legacy/2022supertaste/uploads/player/1780979407_4040b887c58483d33ebbf7e462c004f3.jpg?w=128&q=75",
-        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a6300f273e297c45bcec111496c.jpg?w=1200&q=75",
-        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1e8be97e770b0b0b84f01abc01861.jpg?w=256&q=75",
-        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a1e7b6f204710eb217b50ca03aa875.jpg?w=256&q=75",
-        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a3b32e77112a2a727e3e7610fea.jpg?w=1440&q=75",
-        "https://supertaste-images.tvbs.com.tw/api/v1/images/01a25a378a78738aa669ea1d9d2569ea.jpg?w=1440&q=75"
-      ],
-      "summary": "彰化全新免費景點！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩 | 食尚玩家。鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩\",\"description\":\"中部的家長們注意，彰化又新增一個免費親子景點！「鹿港生態公園兒童遊戲場」從即日起正式啟用，不僅打造全台第２座大型立體彈跳床「雲朵蹦丘」，一次能容納多位孩童彈跳、翻滾或追逐，也結合自然探索、運動挑戰等元素設計多個遊樂設施，從鞦韆、搖搖馬到挑戰肌耐力的滑索都有，假日快帶孩子們來放電。更新食尚APP，收集全台最美聖誕樹！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩\",\"item\":\"h",
-      "analysis": {
-        "overview": "彰化全新免費景點！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩 | 食尚玩家。鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩\",\"description\":\"中部的家長們注意，彰化又新增一個免費親子景點！「鹿港生態公園兒童遊戲場」從即日起正式啟用，不僅打造全台第２座大型立體彈跳床「雲朵蹦丘」，一次能容納多位孩童彈跳、翻滾或追逐，也結合自然探索、運動挑戰等元素設計多個遊樂設施，從鞦韆、搖搖馬到挑戰肌耐力的滑索都有，假日快帶孩子們來放電。更新食尚APP，收集全台最美聖誕樹！鹿港生態公園兒童遊戲場開箱，全台",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "supertaste.tvbs.com.tw",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-08T18:54:00+00:00",
-      "collected_at": "2026-12-10T02:59:41.983386+00:00",
-      "query": "台灣 親子景點 最新"
     }
   ]
 }
