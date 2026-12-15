@@ -1,8 +1,87 @@
 {
-  "updated_at": "2026-12-14T09:59:47.504899+00:00",
+  "updated_at": "2026-12-15T10:03:51.240051+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmic0fvx3lxte5jahrkv1dwys1vvmzqawlsshv5n1a5u",
+      "title": "台北親子室內景點推薦2026～2027｜雨天冬天8個博物館，門票休館日與週一備案一次整理",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JaHRkV1dwYS1VVmZQaWlSSHV5N1A5UXpUeUk5ZkVtbzNPVzdwalFMZGlBS3ItWGVDc0lDcHhoMjlZMFZ3dVI5cGtrY2dLdTNNQ2EwYUZ0N3Bvc3p4VHJtUFJlSk5ORkl0SGZGSFRkTHVJaVk?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JaHRkV1dwYS1VVmZQaWlSSHV5N1A5UXpUeUk5ZkVtbzNPVzdwalFMZGlBS3ItWGVDc0lDcHhoMjlZMFZ3dVI5cGtrY2dLdTNNQ2EwYUZ0N3Bvc3p4VHJtUFJlSk5ORkl0SGZGSFRkTHVJaVk?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台北親子室內景點推薦2026～2027｜雨天冬天8個博物館，門票休館日與週一備案一次整理。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台北親子室內景點推薦2026～2027｜雨天冬天8個博物館，門票休館日與週一備案一次整理。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
+        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
+        "tips": "可先預約或確認場次，並安排附近用餐點。"
+      },
+      "source_name": "moonvoke.com",
+      "tags": [
+        "室內",
+        "好玩"
+      ],
+      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
+      "published_at": "2026-12-15T06:59:27+00:00",
+      "collected_at": "2026-12-15T10:03:49.722365+00:00",
+      "query": "台灣 雨天 親子 室內 景點"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmijwnbvv95cuxqqkfawkxydmhjcvzonxndtdu3egjhu",
+      "title": "雪貂、龍貓、玉米蛇陪玩！新竹東區煙波大飯店湖濱館推親子生態互動展集滿8個關卡領結業證書",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQQkFaWkxydmhjcVZoNXNDTDU3eGJHUFN0TGl5NEVLNmFKX1hNUVR2cWN1N19xaGZnaE1BUy1oS2tMdzdpYnVOYjE1SlFzTmpkQ3hpdUlCVVVrTnJjVUdGVFFPV1NIQ1hreUpNZ0tielo4ZS1Gd1J6Y2s5UE0tUWVhb0dNS0hFbzhzS0hOaEsyZUVWdUgzNGU4bzAzUjkzazI2cEV0X2xCNkgzekctN2hMNjRGenZqRlIzTS04NVpIUVRwMXFZS2lPUU43dnJ5VnYzdEtwOXRva1lLRGVYZDYwSGlYOHdxNWx5N2x6WlNrZDVzYjYwZ3FMR2hEejBZZUUtNWxQRVIwSG9Cb2I2S1FZZmt0anlQOTJxOGtEZGMzT1dRYjhsM2Y4aUxyY3ZfWVZIUnlRakowYjNmeHFzbG8zWlM4Y21QSmNoOFIyY0hIR3ZhalZmMTFETXFwWERTeFpub0ZyVUw2MVJUb3NMdno3ZktEZjJIekhreEJUVzlGc1VoeVJjUnpheGJPa0RZNUE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQQkFaWkxydmhjcVZoNXNDTDU3eGJHUFN0TGl5NEVLNmFKX1hNUVR2cWN1N19xaGZnaE1BUy1oS2tMdzdpYnVOYjE1SlFzTmpkQ3hpdUlCVVVrTnJjVUdGVFFPV1NIQ1hreUpNZ0tielo4ZS1Gd1J6Y2s5UE0tUWVhb0dNS0hFbzhzS0hOaEsyZUVWdUgzNGU4bzAzUjkzazI2cEV0X2xCNkgzekctN2hMNjRGenZqRlIzTS04NVpIUVRwMXFZS2lPUU43dnJ5VnYzdEtwOXRva1lLRGVYZDYwSGlYOHdxNWx5N2x6WlNrZDVzYjYwZ3FMR2hEejBZZUUtNWxQRVIwSG9Cb2I2S1FZZmt0anlQOTJxOGtEZGMzT1dRYjhsM2Y4aUxyY3ZfWVZIUnlRakowYjNmeHFzbG8zWlM4Y21QSmNoOFIyY0hIR3ZhalZmMTFETXFwWERTeFpub0ZyVUw2MVJUb3NMdno3ZktEZjJIekhreEJUVzlGc1VoeVJjUnpheGJPa0RZNUE?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "雪貂、龍貓、玉米蛇陪玩！新竹東區煙波大飯店湖濱館推親子生態互動展集滿8個關卡領結業證書。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "雪貂、龍貓、玉米蛇陪玩！新竹東區煙波大飯店湖濱館推親子生態互動展集滿8個關卡領結業證書。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "住宿型行程能降低移動疲勞，對小小孩家庭較友善。",
+        "cons": "價格與房型差異大，親子設施也可能需預約。",
+        "tips": "訂房前確認停車、早餐、嬰幼兒備品與退房時間。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "室內",
+        "大自然",
+        "好玩"
+      ],
+      "reason": "適合作為雨天或炎熱天氣備案，室內動線相對好掌握，也比較方便安排休息與廁所時間。",
+      "published_at": "2026-12-15T02:46:00+00:00",
+      "collected_at": "2026-12-15T10:03:50.079659+00:00",
+      "query": "台灣 特色飯店 親子 房型"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmic0fvx3lxtfbuvmw0yvlwswlctmx5yzlptwhfzfluv",
+      "title": "台北展覽推薦2026～2027｜冬天週末看展懶人包，10檔藝術動漫親子VR展一次整理",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUVmw0YVlwSWlCTmx5YzlPTWhfZFluVUUybWRJZl9aMnAyTlFxX2lCSUNvRmhmbll2a05KR0tKVTZZS3FfelpoOXBTTFR2Vjdhcm1MWmxBcGdXenhpNG5NN2R1LWRMd053MGlRbmVPeHNDdVk?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUVmw0YVlwSWlCTmx5YzlPTWhfZFluVUUybWRJZl9aMnAyTlFxX2lCSUNvRmhmbll2a05KR0tKVTZZS3FfelpoOXBTTFR2Vjdhcm1MWmxBcGdXenhpNG5NN2R1LWRMd053MGlRbmVPeHNDdVk?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台北展覽推薦2026～2027｜冬天週末看展懶人包，10檔藝術動漫親子VR展一次整理。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台北展覽推薦2026～2027｜冬天週末看展懶人包，10檔藝術動漫親子VR展一次整理。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "室內活動比較不受天氣影響，適合當雨天或高溫備案。",
+        "cons": "熱門時段可能人多，互動設施也可能需要排隊。",
+        "tips": "可先預約或確認場次，並安排附近用餐點。"
+      },
+      "source_name": "moonvoke.com",
+      "tags": [
+        "室內",
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-14T11:57:33+00:00",
+      "collected_at": "2026-12-15T10:03:51.142925+00:00",
+      "query": "台灣 週末親子 去哪裡"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmi2gjbvv95cuxomxnscetxb3huvzdcme8xt1j6zdh5x",
       "title": "新北鶯歌鳳鳴公園115年12月12日啟用 打造親子與毛孩友善新空間",
@@ -728,85 +807,6 @@
       "published_at": "2026-12-10T00:00:00+00:00",
       "collected_at": "2026-12-14T03:46:00.981346+00:00",
       "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmivkfvx3lxte5fb1dqtzfvulewml9wcwhnwe9ym3rzn",
-      "title": "2027家庭旅遊必看！《CEOWORLD》最安全旅遊國家榜單出爐，台灣85.44高分擠進前十、亞洲僅次星日",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fb1dqTzFvUlEwMl9WcWhNWE9yM3RZNERFN08tWV9EVzlycU4zY29KY1dxZU42bXktaHEtNFBtZlZ6aG9Ma0lYT1hlR0tOMkJLVTZWcHpR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fb1dqTzFvUlEwMl9WcWhNWE9yM3RZNERFN08tWV9EVzlycU4zY29KY1dxZU42bXktaHEtNFBtZlZ6aG9Ma0lYT1hlR0tOMkJLVTZWcHpR?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "2027家庭旅遊必看！《CEOWORLD》最安全旅遊國家榜單出爐，台灣85.44高分擠進前十、亞洲僅次星日。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "2027家庭旅遊必看！《CEOWORLD》最安全旅遊國家榜單出爐，台灣85.44高分擠進前十、亞洲僅次星日。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "Mombaby 媽媽寶寶懷孕生活網",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-09T14:40:40+00:00",
-      "collected_at": "2026-12-10T02:59:39.568081+00:00",
-      "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmizwjbvv95cuxqmwprzhfudmnnv0dzz3n1s0e5bxhwa",
-      "title": "FOCASA《屏東野馬戲》好評加場 縣民公園化身南方馬戲樂園",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQMWprZHFUdmNnV0dzZ3N1S0E5bXhwaDAyZ1hVbDdfYm54VmF6OGtSRjlfUndTa19TUDJOUW1IQzRoMks5UExuU0l6SWRzbWE2OHRRVllGWFdTWWEweEg2Z2tHTmtpRXhsMXY3VW9sdHRta29OSUd5M2E2Nnp5LWx3S2lvQUFlTzREMk14UF85dVhXOUxIM3V1eEVzMFBPejVBYjFIS2hOVlE1Q2s5Y294eGtWRXpNUTJ4MU1MZDI2bS1wcm5hR0RiR0JSdVlFZ1Y0Qm5hWllTZzlnMEJQdkVyenZkeXNqaVk0bElzRU1wRElfOE43RkxacWw5VUFvczQ0b292SllJYzFGOGdFWEQxT2lUbm54RG10NWd0VkxxMFJsMnJUenZ0ODZ5UTJrdWhweURlTGp5SkhWbkQ0MW1za1lsbjBsTTQweVpTSEoxUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQMWprZHFUdmNnV0dzZ3N1S0E5bXhwaDAyZ1hVbDdfYm54VmF6OGtSRjlfUndTa19TUDJOUW1IQzRoMks5UExuU0l6SWRzbWE2OHRRVllGWFdTWWEweEg2Z2tHTmtpRXhsMXY3VW9sdHRta29OSUd5M2E2Nnp5LWx3S2lvQUFlTzREMk14UF85dVhXOUxIM3V1eEVzMFBPejVBYjFIS2hOVlE1Q2s5Y294eGtWRXpNUTJ4MU1MZDI2bS1wcm5hR0RiR0JSdVlFZ1Y0Qm5hWllTZzlnMEJQdkVyenZkeXNqaVk0bElzRU1wRElfOE43RkxacWw5VUFvczQ0b292SllJYzFGOGdFWEQxT2lUbm54RG10NWd0VkxxMFJsMnJUenZ0ODZ5UTJrdWhweURlTGp5SkhWbkQ0MW1za1lsbjBsTTQweVpTSEoxUQ?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "FOCASA《屏東野馬戲》好評加場 縣民公園化身南方馬戲樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "FOCASA《屏東野馬戲》好評加場 縣民公園化身南方馬戲樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-09T14:02:50+00:00",
-      "collected_at": "2026-12-11T05:51:44.848659+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmivefvx3lxtfbxn2djb1l5dxhvyjdob3lrnkgybxvxq",
-      "title": "彰化全新免費景點！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXN2djb1l5dXhvYjdob3lrNkgybXVXQTJBZnRjM3YtN1cxVi1LN2h6Qk80QXBzYjk0d3duaVZiaWJUNldhT2NXMVJ0djFCajJEOWc0LQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXN2djb1l5dXhvYjdob3lrNkgybXVXQTJBZnRjM3YtN1cxVi1LN2h6Qk80QXBzYjk0d3duaVZiaWJUNldhT2NXMVJ0djFCajJEOWc0LQ?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "彰化全新免費景點！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "彰化全新免費景點！鹿港生態公園兒童遊戲場開箱，全台第２座雲朵彈跳床必玩。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "食尚玩家",
-      "tags": [
-        "看動物",
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-09T10:40:00+00:00",
-      "collected_at": "2026-12-10T02:59:39.872009+00:00",
-      "query": "台灣 親子景點 最新"
     }
   ]
 }
