@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:50:34.534025+00:00",
+  "updated_at": "2026-12-16T21:02:58.676836+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
@@ -232,6 +232,39 @@
       "published_at": "2026-12-15T15:14:02+00:00",
       "collected_at": "2026-12-16T05:56:24.822947+00:00",
       "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-tw-news-yahoo-com-e6-ad-b2-e6-9c-ab-e5-8d-97-e5-8f-b0-e7-81-a3-e8-a6-aa-e5",
+      "title": "歲末南台灣親子國旅新情境    海味烤聚結合泡湯度假多元體驗",
+      "url": "https://tw.news.yahoo.com/%E6%AD%B2%E6%9C%AB%E5%8D%97%E5%8F%B0%E7%81%A3%E8%A6%AA%E5%AD%90%E5%9C%8B%E6%97%85%E6%96%B0%E6%83%85%E5%A2%83-%E6%B5%B7%E5%91%B3%E7%83%A4%E8%81%9A%E7%B5%90%E5%90%88%E6%B3%A1%E6%B9%AF%E5%BA%A6%E5%81%87%E5%A4%9A%E5%85%83%E9%AB%94%E9%A9%97-231402977.html",
+      "canonical_url": "https://tw.news.yahoo.com/%E6%AD%B2%E6%9C%AB%E5%8D%97%E5%8F%B0%E7%81%A3%E8%A6%AA%E5%AD%90%E5%9C%8B%E6%97%85%E6%96%B0%E6%83%85%E5%A2%83-%E6%B5%B7%E5%91%B3%E7%83%A4%E8%81%9A%E7%B5%90%E5%90%88%E6%B3%A1%E6%B9%AF%E5%BA%A6%E5%81%87%E5%A4%9A%E5%85%83%E9%AB%94%E9%A9%97-231402977.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/264628509dd483d376167c6646a5ae39b9f2a91d73181c22dc2645188d26a8dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2Fa0e794227c28241b02c1e793f568e837.jpg",
+      "images": [
+        "https://s.yimg.com/lo/mysterio/api/264628509dd483d376167c6646a5ae39b9f2a91d73181c22dc2645188d26a8dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2Fa0e794227c28241b02c1e793f568e837.jpg",
+        "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png",
+        "https://s.yimg.com/lo/mysterio/api/6280e7a018d917bcc1a199ac91789d35efee8e406ceb534708b6ce17699cdbf6/lightyear_networkapi/resizefill_h48%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2020-10%2Fc3945eb0-0862-11eb-bfdf-7eee5cb1f347",
+        "https://s.yimg.com/lo/mysterio/api/1a886039776c9f86eecc4009c5cc3dfe66c3777d1f742dd93e9644e4d9c3f394/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2Fa0e794227c28241b02c1e793f568e837.jpg",
+        "https://s.yimg.com/lo/mysterio/api/81a4a5a1feab6049d430088fe9c9b094f1e4581aeaf5d7c436dc71725d1f0e92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2F7115b48db8145f2c2eb31cc596cf317d.jpg",
+        "https://s.yimg.com/lo/mysterio/api/f20c72fca1a664b2b2b6f37f06ab1579991a2a890011fffca55b45774aab8035/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2Fd60c63d2d27ffaf3c2f2ed0df2a380e3.jpg",
+        "https://s.yimg.com/lo/mysterio/api/442cf86d88873f679cdc9c3f5fcda9f4fc30d8ba8bd9ebeac7cebac1f27c1f2e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2F11506fc52abbdb444b7f54745a42766e.jpg",
+        "https://s.yimg.com/lo/mysterio/api/CF6E16C97FA6DD1382D137F3D61DF519A7B08FBE44A09D472FED7304B4223410/subgraphmysterio/smartcrop_w184_h184_faces;quality_80;format_webp/https:%2F%2Fmedia.zenfs.com%2Fko%2Fnewtalk.tw%2F57b628b233ed29001fb494e216253418.png_up.jpg"
+      ],
+      "summary": "歲末南台灣親子國旅新情境    海味烤聚結合泡湯度假多元體驗。首頁 新聞 股市 運動 TV 汽機車 購物中心 拍賣 氣象 App 下載 搜尋 登入 焦點 即時 2026台灣之最 娛樂影劇 國際 政治 社會地方 財經 運動 玩樂 品味 健康 遊戲3C 2026選舉結果 AI 事件整理 更多專輯 焦點 AI 事件整理 Yahoo畫重點 熱門新聞 天氣 民調 專輯 合作媒體 即時 娛樂即時 國際即時 政治即時 社會即時 財經即時 生活即時 運動即時 科技即時 健康即時 2026台灣之最 2026流行語盤點 2026網友不會念的字 2027連假有哪些 2027政局焦點 年度十大新聞 年度十大人物 2026關鍵數據 2026全台熱門步道 台灣十大票房電影 十大熱門戲劇 娛樂影劇 2026演唱會指南 Yahoo特派 日韓新聞 院線電影 追劇情報 啦啦隊女孩 星座運勢 國際 中港澳 亞",
+      "analysis": {
+        "overview": "歲末南台灣親子國旅新情境    海味烤聚結合泡湯度假多元體驗。首頁 新聞 股市 運動 TV 汽機車 購物中心 拍賣 氣象 App 下載 搜尋 登入 焦點 即時 2026台灣之最 娛樂影劇 國際 政治 社會地方 財經 運動 玩樂 品味 健康 遊戲3C 2026選舉結果 AI 事件整理 更多專輯 焦點 AI 事件整理 Yahoo畫重點 熱門新聞 天氣 民調 專輯 合作媒體 即時 娛樂即時 國際即時 政治即時 社會即時 財經即時 生活即時 運動即時 科技即時 健康即時 2026台灣之最 2026流行語盤點 2026網友不",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "tw.news.yahoo.com",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-15T15:14:00+00:00",
+      "collected_at": "2026-12-16T21:02:54.840897+00:00",
+      "query": "台灣 親子旅遊 最新"
     },
     {
       "id": "https-news-pchome-com-tw-travel-funnews-20261216-index-79738808043397359015-html",
@@ -528,6 +561,31 @@
       "query": "台灣 親子景點 最新"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmis0fvx3lxte1zd1n3ewn4afr2ug9mu0nstnhrdw1yv",
+      "title": "2026臺灣科學節台北場攻略》科教館親子必玩、免費嘉年華、門票與交通一次看",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zd1N3eWN4aFR2UG9MU0NSTnhRdW1yVzlpeVVVc3ZoTTNBLVFrcXFuTEZ5LTJDY0Q1Nk1nRmxwQ1hMNndSR3U0N3B5aw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zd1N3eWN4aFR2UG9MU0NSTnhRdW1yVzlpeVVVc3ZoTTNBLVFrcXFuTEZ5LTJDY0Q1Nk1nRmxwQ1hMNndSR3U0N3B5aw?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "2026臺灣科學節台北場攻略》科教館親子必玩、免費嘉年華、門票與交通一次看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "2026臺灣科學節台北場攻略》科教館親子必玩、免費嘉年華、門票與交通一次看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "maygoddejia.com.tw",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "collected_at": "2026-12-16T21:02:55.297324+00:00",
+      "query": "台灣 免費親子景點"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmiqkfvx3lxte4yzxhpeg1xmfctb2rjalnjdmrfqjlux",
       "title": "從夏日親水到四季共遊 知卡宣八年蛻變花蓮縣政府打造水陸共融全齡樂園 - 墨新聞-MORE News",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yZXhpeG1XMFctb2RJalNJdmRFQjluX1N1WkpUUzNtTl9FMFo5SXFoZVB2Vi1vcHBIY2d4QTdwbHJRUQ?oc=5",
@@ -741,56 +799,6 @@
       "published_at": "2026-12-11T10:30:00+00:00",
       "collected_at": "2026-12-12T05:52:13.123340+00:00",
       "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiw0fvx3lxte51agd3lthqb0hguhzrec1wtunhumrje",
-      "title": "爸媽快筆記！台南虎頭埤滑草道、遊戲場12/12回歸 門票最低50元",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51aGd3LThQb0hGUHZreC1WTUNHUmRjeHJUOFRhUzNST25CMkJETFNRRnlYZGRjMWZvU3NiakZrT1U3dzg0Q1FkZTBnZXFnRjR0eklzdmg4Nm9yenM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51aGd3LThQb0hGUHZreC1WTUNHUmRjeHJUOFRhUzNST25CMkJETFNRRnlYZGRjMWZvU3NiakZrT1U3dzg0Q1FkZTBnZXFnRjR0eklzdmg4Nm9yenM?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "爸媽快筆記！台南虎頭埤滑草道、遊戲場12/12回歸 門票最低50元。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "爸媽快筆記！台南虎頭埤滑草道、遊戲場12/12回歸 門票最低50元。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "Newtalk新聞",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-11T08:50:43+00:00",
-      "collected_at": "2026-12-11T11:34:04.181183+00:00",
-      "query": "台灣 親子旅遊 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmibefvx3lxte90x3vzz3hrmddvnvfycjv5ntzsazbma",
-      "title": "「恐龍大復活關渡探險樂園」真實開箱！巨獸會動超擬真、電影場景完美復刻- 瘋台灣",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90X3VzZ3hRMDdvNVFycjV5NTZSazBMal9mekNHLXhZWFY2MDNBdDNxMXpndC1hMnBMZWhQdmIxeEZCcVBPcUxKbDREaTFIcFNhazVtazJtaVo2Tl80QWNTQzNRUlIyc2JGTFB6NQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90X3VzZ3hRMDdvNVFycjV5NTZSazBMal9mekNHLXhZWFY2MDNBdDNxMXpndC1hMnBMZWhQdmIxeEZCcVBPcUxKbDREaTFIcFNhazVtazJtaVo2Tl80QWNTQzNRUlIyc2JGTFB6NQ?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "「恐龍大復活關渡探險樂園」真實開箱！巨獸會動超擬真、電影場景完美復刻- 瘋台灣。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "「恐龍大復活關渡探險樂園」真實開箱！巨獸會動超擬真、電影場景完美復刻- 瘋台灣。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "觸mii",
-      "tags": [
-        "放電"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-11T04:44:31+00:00",
-      "collected_at": "2026-12-14T03:45:58.707174+00:00",
-      "query": "台灣 親子景點 最新"
     }
   ]
 }
