@@ -1,8 +1,88 @@
 {
-  "updated_at": "2026-12-17T02:25:25.399936+00:00",
+  "updated_at": "2026-12-17T17:55:15.789428+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmitkfvx3lxte43dtjlwndkdgfduk1ia1hpb2xqrtvzb",
+      "title": "煙波新竹湖濱館親子住房3840元起！8大動物探索任務、假日生態互動玩到5月",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43dTJLWndkdGFDUk1ia1hPb2xqRTVzbTQ2QWVmM3VjVWVOT21McWVWcGo5ajVwTlpCRzIwRENEVWozSXZlandpN3dYZjZXdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43dTJLWndkdGFDUk1ia1hPb2xqRTVzbTQ2QWVmM3VjVWVOT21McWVWcGo5ajVwTlpCRzIwRENEVWozSXZlandpN3dYZjZXdw?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "煙波新竹湖濱館親子住房3840元起！8大動物探索任務、假日生態互動玩到5月。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "煙波新竹湖濱館親子住房3840元起！8大動物探索任務、假日生態互動玩到5月。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "動物互動與自然觀察能提高孩子參與感。",
+        "cons": "互動體驗可能有時段限制，也要留意清潔與洗手動線。",
+        "tips": "出發前確認餵食、互動體驗與休園時間。"
+      },
+      "source_name": "輕旅行",
+      "tags": [
+        "看動物",
+        "大自然",
+        "好玩"
+      ],
+      "reason": "有動物或自然觀察元素，孩子比較容易投入；出發前可先確認餵食、展區與洗手設施。",
+      "published_at": "2026-12-17T11:03:39+00:00",
+      "collected_at": "2026-12-17T17:55:10.480476+00:00",
+      "query": "台灣 週末親子 去哪裡"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmi-ajbvv95cuxndnnrcvfcmmnrautdsnzrnxridhnts",
+      "title": "親子野餐、毛孩放電都OK！ 新北鶯歌鳳鳴公園全新設施一次開箱",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNdnNRcVFCMmNRaUtDSnZRNXRidHNTSkE3WjRxVmV5WGpxSkdMU1lydlJiN2Q0bHd2WlVhTy1ZNlo1WEkyUzNvT24tMEhMRkdLUWxqQk1XX1d6MG53QTlqRmdubjdFX3k0QVhXWVBNdkV2SGtKcXlEa1ZFTUFFQ25SNE1vVHpJYi1XQU80LTVUY1hwNUJzX0xhcWE1VjdDXzd4cUx4bEFZUzhhTzNKeVM4b19yUHVpV0IxeUhUVElYUExyR29oTjdaSENOaDFKejV2Nms4czVrMEJtLWpzREgxa01IX3lVdFdjYTViVjRhRUZFUktGdExPVmNaSkFVREJNTzl4QXh0M2JIcXpTcllucTJva2o5UG9HTDNQWGhKMW40UXhqUE5DZ3U5VmZlWDk1VzdKdmVlMThhTElOWWIyaWEtMDB0bXBYSHdEa1dYTDYyTjIwWUtPdG9JT1FZbXppa0dSRkx4TnU3SFhmcmkxb1phUnhyT1Zz?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNdnNRcVFCMmNRaUtDSnZRNXRidHNTSkE3WjRxVmV5WGpxSkdMU1lydlJiN2Q0bHd2WlVhTy1ZNlo1WEkyUzNvT24tMEhMRkdLUWxqQk1XX1d6MG53QTlqRmdubjdFX3k0QVhXWVBNdkV2SGtKcXlEa1ZFTUFFQ25SNE1vVHpJYi1XQU80LTVUY1hwNUJzX0xhcWE1VjdDXzd4cUx4bEFZUzhhTzNKeVM4b19yUHVpV0IxeUhUVElYUExyR29oTjdaSENOaDFKejV2Nms4czVrMEJtLWpzREgxa01IX3lVdFdjYTViVjRhRUZFUktGdExPVmNaSkFVREJNTzl4QXh0M2JIcXpTcllucTJva2o5UG9HTDNQWGhKMW40UXhqUE5DZ3U5VmZlWDk1VzdKdmVlMThhTElOWWIyaWEtMDB0bXBYSHdEa1dYTDYyTjIwWUtPdG9JT1FZbXppa0dSRkx4TnU3SFhmcmkxb1phUnhyT1Zz?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "親子野餐、毛孩放電都OK！ 新北鶯歌鳳鳴公園全新設施一次開箱。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "親子野餐、毛孩放電都OK！ 新北鶯歌鳳鳴公園全新設施一次開箱。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-17T08:06:00+00:00",
+      "collected_at": "2026-12-17T17:55:10.987969+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmit0fvx3lxte9qn1a2slbdzgdnde9xb2zway1wlxp4m",
+      "title": "台中市民野餐日成果亮眼！中央公園化身親子戶外教室吸引近12萬人次",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qN1A2SlBDZGdNdE9Xb2ZWay1WLXp4M2Y2TkdsS05KS2NWOEdjdVc3Z1NqVEgySS1qMjNUX2RxNVpGN1hVdm52V3NSYXRnQXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qN1A2SlBDZGdNdE9Xb2ZWay1WLXp4M2Y2TkdsS05KS2NWOEdjdVc3Z1NqVEgySS1qMjNUX2RxNVpGN1hVdm52V3NSYXRnQXc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "台中市民野餐日成果亮眼！中央公園化身親子戶外教室吸引近12萬人次。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "台中市民野餐日成果亮眼！中央公園化身親子戶外教室吸引近12萬人次。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "品傳媒",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-17T07:33:11+00:00",
+      "collected_at": "2026-12-17T17:55:11.558535+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmimgnbvv95cuxqatnpbxjytm1unlltznldzdv0wk0tm",
       "title": "宜蘭親子旅遊新體驗！捷絲旅海廢手作小夜燈 入住送金車蘭花園遊程",
@@ -208,6 +288,33 @@
       "published_at": "2026-12-16T02:28:00+00:00",
       "collected_at": "2026-12-16T05:56:23.826358+00:00",
       "query": "台灣 遊樂園 親子 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmib0fvx3lxte1byjgyyki3dzvyt1zonjq0nmz5uvhvb",
+      "title": "新北板橋親子公園再升級！ 攀爬遊戲塔、鳥巢鞦韆打造戶外遊樂空間",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BYjgyYkI3dzVYT1ZoNjQ0NmZ5UVhvbkFQbDBwOTdVQWVwb0RVbkMydkkzZDRJRWctUzM4NHF2Nmlxb2hkR19BZlZRbHBDakpUQjdRMTVJQ1JzeVBFRktiU1lEaHloWVJMSVg0V3JGWQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BYjgyYkI3dzVYT1ZoNjQ0NmZ5UVhvbkFQbDBwOTdVQWVwb0RVbkMydkkzZDRJRWctUzM4NHF2Nmlxb2hkR19BZlZRbHBDakpUQjdRMTVJQ1JzeVBFRktiU1lEaHloWVJMSVg0V3JGWQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "新北板橋親子公園再升級！ 攀爬遊戲塔、鳥巢鞦韆打造戶外遊樂空間。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "新北板橋親子公園再升級！ 攀爬遊戲塔、鳥巢鞦韆打造戶外遊樂空間。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "花花日報",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-16T02:28:00+00:00",
+      "collected_at": "2026-12-17T17:55:12.015047+00:00",
+      "query": "台灣 親子放電 景點"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmic0fvx3lxte8zsznkqjm5ce1sckptmentcvvsazvdt",
@@ -483,6 +590,32 @@
       "query": "台灣 兒童遊戲場 新景點"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmi-gjbvv95cuxnvtc4oeuzwgv6ef9jdxzmzhk0dmzoc",
+      "title": "嘉義番路12月19日啟用兒童遊戲場 柿子造型遊具融入在地特色",
+      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNVTc4OEUzWGV6eF9JdXZMZHk0dmZOcmt5SkZwNFZCdTktSnpfdktwTmcxZ2VfMHVJR0pXUjJqV2NPV21xWWhMUzlYYUtPMVRUb2NhdE8wbDdIZHd6dnJ0dWcwRVJvUXpuT3pVenJMTFFiVmE0ZnA2X1FKWmc2WHN2TXNrMWxuR1FFOTlTWTlhMWc0X1NuUHU5YkpoSjI0Y3ZTbTVUTVgxd3Y1bENjeGdyR2ZsQVFSLUFGd0NKZGN1MXIzYmowSnhGRG9xZ1ZjRzNVUHVsbnBYZUNOS0Nad1FraEpyNzB4aWpmakNpU1g4MWNyeG5ZdE9lZ2FBbHlORW1ka3FuYlBOX2VyOXBCejMyMjZ3aXp4M1hkQUFQSE1vblpaWW9XU0dPNHprOEtydC05SEhRZVk0Q2RwbUZUNkJIN09fdUFUUnVDZXFlZEdPdmxmcHdfVzlPYlZOSDhrRzg4SllnQVdESTdQRXZ6TXhUY2ExeVhOcjZBUHc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNVTc4OEUzWGV6eF9JdXZMZHk0dmZOcmt5SkZwNFZCdTktSnpfdktwTmcxZ2VfMHVJR0pXUjJqV2NPV21xWWhMUzlYYUtPMVRUb2NhdE8wbDdIZHd6dnJ0dWcwRVJvUXpuT3pVenJMTFFiVmE0ZnA2X1FKWmc2WHN2TXNrMWxuR1FFOTlTWTlhMWc0X1NuUHU5YkpoSjI0Y3ZTbTVUTVgxd3Y1bENjeGdyR2ZsQVFSLUFGd0NKZGN1MXIzYmowSnhGRG9xZ1ZjRzNVUHVsbnBYZUNOS0Nad1FraEpyNzB4aWpmakNpU1g4MWNyeG5ZdE9lZ2FBbHlORW1ka3FuYlBOX2VyOXBCejMyMjZ3aXp4M1hkQUFQSE1vblpaWW9XU0dPNHprOEtydC05SEhRZVk0Q2RwbUZUNkJIN09fdUFUUnVDZXFlZEdPdmxmcHdfVzlPYlZOSDhrRzg4SllnQVdESTdQRXZ6TXhUY2ExeVhOcjZBUHc?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "嘉義番路12月19日啟用兒童遊戲場 柿子造型遊具融入在地特色。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "嘉義番路12月19日啟用兒童遊戲場 柿子造型遊具融入在地特色。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "放電",
+        "好玩"
+      ],
+      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
+      "published_at": "2026-12-14T04:23:29+00:00",
+      "collected_at": "2026-12-17T17:55:12.537497+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmi-gjbvv95cuxorgzymxzdr1bjc3n6ejvrmw1iuujyc",
       "title": "鶯歌鳳鳴公園啟用 新北市政府撥付約新臺幣2,000萬元打造親子毛孩樂園",
       "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxORGZyMXZDR1Bjc3N6ejVrMW1IUUJycUtCeExnX0dMT0hNTFdDU19XMFZMeVFrSk5qNHN1MGJVVWVGUmJ4OGN2a0N0eTIwZTZTSUg2Snp5MHdTVnhVbnZXQmpXU3JEMEpCRkdRRjA3eWNHSjgxcWVRNEUyZWFhaHFfczk4dy1xMzNvcm9SQk9NOFEtbjdGMXY4OFB5NjdkRklBQ01Ic0gxYllJRDZCOGx2LU13aHZRMjJ6bThkaHN2T29VMFRabXZENXNSUnVzOGVUZW5BMDlORUNIZFNMOWtTa284ZnNYUG8wRkYtTXhHSlZTdDZmaDBvLVZrOHAxTkxnYVRoc21va2k2QXJ1UzJIWVc1QkVVTVhUUEJaazZHVFljbTFXdGZPZnN5ZHp3YU1hTmlqMC1CaFd0VzJNSFlPeHRSamlDTjdvTFdHYTV6STZBRjRGdUF4M0U2RWNuRm5sY0R3NzFaUlBMQlotVWdZZGh2R0xjVzlqSnc?oc=5",
@@ -660,145 +793,6 @@
       "published_at": "2026-12-12T06:10:59+00:00",
       "collected_at": "2026-12-12T11:51:21.787756+00:00",
       "query": "台灣 室內親子景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiukfvx3lxte1fczjfbnliumjoywplt2xjsjbzsujam",
-      "title": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fczJfbnliUmJOYWpLT2xjSjBZSUJaMi1pNWVHNlhOTXpHcXZWMkxKQ1FWb09GQVJmSHp6Vzc1dlpKSXpYUFRCNkNIRndWWS1qakE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fczJfbnliUmJOYWpLT2xjSjBZSUJaMi1pNWVHNlhOTXpHcXZWMkxKQ1FWb09GQVJmSHp6Vzc1dlpKSXpYUFRCNkNIRndWWS1qakE?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "蕃新聞",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-12T00:30:00+00:00",
-      "collected_at": "2026-12-12T05:52:01.953814+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmi9wjbvv95cuxqzti4chnvyzbwchnux1r2eufsv1zgb",
-      "title": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZTI4cHNvYzBwcHNUX1R2eUFsV1ZGbVdYc3MxOVJ6WnI3aE41WHJZaC1aRnlyYmxBWU1oaXZvVF92ZXc1Vk9jQlB4ZThOQVBWc2Vpa3Z5UWt1Y08xb0dWMHFiUWI2eE5UVUViRG83LVRiVnByUldVUjM0b1V1VGJKRkQwTTkyWlR0a1FHRFJCMFhPLUlfeUhKa0didGdzVGlLTl80WmdSR21WV1htdHBVaE96MVEyNU5CQS1SMEwzVW8tNjB5VC1wM3NoeFBhbzNCMWdHeE05aFZYWTV1RUE0Y0hFSjJMWlFpcDNHZktOUXAzUG0yOWIxMXNzMFEwWUVNbHJjNFc0Nk5HWWJsdllXRXpta0xJaDVlY3F2dGd3VU9JLWI3SE45VWtNX3FoNjRjekRUbk5uMTdBZzk5STNZYlliRm9qMmFDZ3JqaHdnTi1DSEdzWnhZWHRZalJkMTQ0OWFQZDJxTWU5SWF5LVF1UTYtT3BJNWM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZTI4cHNvYzBwcHNUX1R2eUFsV1ZGbVdYc3MxOVJ6WnI3aE41WHJZaC1aRnlyYmxBWU1oaXZvVF92ZXc1Vk9jQlB4ZThOQVBWc2Vpa3Z5UWt1Y08xb0dWMHFiUWI2eE5UVUViRG83LVRiVnByUldVUjM0b1V1VGJKRkQwTTkyWlR0a1FHRFJCMFhPLUlfeUhKa0didGdzVGlLTl80WmdSR21WV1htdHBVaE96MVEyNU5CQS1SMEwzVW8tNjB5VC1wM3NoeFBhbzNCMWdHeE05aFZYWTV1RUE0Y0hFSjJMWlFpcDNHZktOUXAzUG0yOWIxMXNzMFEwWUVNbHJjNFc0Nk5HWWJsdllXRXpta0xJaDVlY3F2dGd3VU9JLWI3SE45VWtNX3FoNjRjekRUbk5uMTdBZzk5STNZYlliRm9qMmFDZ3JqaHdnTi1DSEdzWnhZWHRZalJkMTQ0OWFQZDJxTWU5SWF5LVF1UTYtT3BJNWM?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-12T00:30:00+00:00",
-      "collected_at": "2026-12-12T05:52:02.436784+00:00",
-      "query": "台灣 遊樂園 親子 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmib0fvx3lxte1kdm15qlbys0nntdbtzexjugtrs2fjm",
-      "title": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kdm15QlBYS0NnTDBtZExJUGtRS2FJMk5BN1RabTM3ZzZDR2h5MVJSbVBzcXowY2M0Y3cxTGNsRlJ6ZVNhUi1LWmpSSjhUZGtLV3lXREVqNWhHLS1lVktscnJkenp5UWtMeEFRSnU4cw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kdm15QlBYS0NnTDBtZExJUGtRS2FJMk5BN1RabTM3ZzZDR2h5MVJSbVBzcXowY2M0Y3cxTGNsRlJ6ZVNhUi1LWmpSSjhUZGtLV3lXREVqNWhHLS1lVktscnJkenp5UWtMeEFRSnU4cw?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "花花日報",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-12T00:30:00+00:00",
-      "collected_at": "2026-12-12T11:51:22.124484+00:00",
-      "query": "台北 新北 桃園 親子景點"
-    },
-    {
-      "id": "https-n-yam-com-article-20261212966451",
-      "title": "彰化鹿港親子新景點開玩！　全台公部門第二座「雲朵蹦丘」亮相 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261212966451",
-      "canonical_url": "https://n.yam.com/Article/20261212966451",
-      "image_url": "https://ni.yam.com/20261212/v01-566c5dcb79e9595a.webp",
-      "images": [
-        "https://ni.yam.com/20261212/v01-566c5dcb79e9595a.webp",
-        "https://ni.yam.com/20261212/v01-f4e01964f9b8c546.webp",
-        "https://ni.yam.com/20261212/v01-61fe146bf8778f23.webp",
-        "https://ni.yam.com/20261214/frontsite-cover-story-94518-manual-f3141007cafe887a-norm-v2-w1536-h1024.webp",
-        "https://ni.yam.com/20261212/0-0-1500x1125-2e2fa3b03dba5b70.webp",
-        "https://ni.yam.com/20261212/f5712cee-5b43-4410-82ad-64510e042313-eff6a9843a5c8183.webp",
-        "https://ni.yam.com/20261212/2027-taipingshan-new-year-sunrise-hero-b41dbdd70f40-e8b09cc7ae2ba601.webp",
-        "https://ni.yam.com/20261212/line-album-20261211-261212-1-1500x1125-afd98cd12d7b1fad.webp"
-      ],
-      "summary": "彰化鹿港親子新景點開玩！　全台公部門第二座「雲朵蹦丘」亮相 | 蕃新聞。（圖／彰化縣政府） 【記者陳夏恩／綜合報導】彰化鹿港又有親子放電新去處！假日不必只往百貨公司或遊樂園跑，現在到鹿港就能在一大片綠地上盡情玩耍。彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」正式完工啟用，斥資4,500萬元重新打造鹿港最大公園綠地，除了有以梅花鹿為靈感的可愛造景，還有全台公部門第二座「雲朵蹦丘」，讓孩子可以直接在一朵巨型白雲上跳躍、翻滾，光聽就讓人忍不住想帶小朋友來試試！這座公園最受矚目的設施，就是外型像一朵巨大白雲的「雲朵蹦丘」。不同於一般公園的溜滑梯、盪鞦韆，這項源自丹麥的特色遊具，將大型立體彈跳空間搬進戶外草地，也是繼桃園之後，全台公部門第二座設置的同類型設施。孩子踩上柔軟的彈跳面，就能感受上下起伏的樂趣，還能和其他小朋友一起跳躍、追逐，彷彿真的在雲朵上玩耍，成為園區最吸睛的放電舞台。「雲朵蹦丘」潔白圓潤的立體外型，坐落在翠綠草地上，就像一朵降落公園的大白雲。（圖／彰化縣政府） 除了雲朵蹦丘，整座遊戲場也融入鹿港在地特色，以梅花鹿作為設計主題，從入口處就能看見討喜的「萌鹿寶寶」裝置藝術，彷彿公園小主人熱情迎接來訪的大小朋友。",
-      "analysis": {
-        "overview": "彰化鹿港親子新景點開玩！　全台公部門第二座「雲朵蹦丘」亮相 | 蕃新聞。（圖／彰化縣政府） 【記者陳夏恩／綜合報導】彰化鹿港又有親子放電新去處！假日不必只往百貨公司或遊樂園跑，現在到鹿港就能在一大片綠地上盡情玩耍。彰化縣第23座共融式特色公園「鹿港生態公園兒童遊戲場」正式完工啟用，斥資4,500萬元重新打造鹿港最大公園綠地，除了有以梅花鹿為靈感的可愛造景，還有全台公部門第二座「雲朵蹦丘」，讓孩子可以直接在一朵巨型白雲上跳躍、翻滾，光聽就讓人忍不住想帶小朋友來試試！這座公園最受矚目的設施，就是外型像一朵巨大白雲的「雲",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 室內活動比較不受天氣影響，適合當雨天或高溫備案。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 熱門時段可能人多，互動設施也可能需要排隊。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 可先預約或確認場次，並安排附近用餐點。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "n.yam.com",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-12T00:30:00+00:00",
-      "collected_at": "2026-12-14T09:59:36.662597+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiigfbvv95cuxncjhpdg5ibhkzmjlwz1d6cunnampnz",
-      "title": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjhpdG5ibHkzMjlwZ1d6cUNNampnZkNVaTdQVldYd0ozLXNRczhneFVyUFQ2UkJ2RG1ha1pRcS1kVlZRTVhMU0plVThRTEY5bFRDVEp1U3VwSTUxTDg1RVJ0ZWFLXzRLdlpHOUtOa0t4N0dxSENfMzFsZVZic2toZXZiRmRpNXRQU2c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjhpdG5ibHkzMjlwZ1d6cUNNampnZkNVaTdQVldYd0ozLXNRczhneFVyUFQ2UkJ2RG1ha1pRcS1kVlZRTVhMU0plVThRTEY5bFRDVEp1U3VwSTUxTDg1RVJ0ZWFLXzRLdlpHOUtOa0t4N0dxSENfMzFsZVZic2toZXZiRmRpNXRQU2c?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "PChome Online 新聞",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-12T00:30:00+00:00",
-      "collected_at": "2026-12-17T02:25:23.771893+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
     }
   ]
 }
