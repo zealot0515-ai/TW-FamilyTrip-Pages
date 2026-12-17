@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-16T21:02:58.676836+00:00",
+  "updated_at": "2026-12-17T02:25:25.399936+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmimgnbvv95cuxqatnpbxjytm1unlltznldzdv0wk0tm",
+      "title": "宜蘭親子旅遊新體驗！捷絲旅海廢手作小夜燈 入住送金車蘭花園遊程",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQaTNpbXJyTm1UNllTZnlDZDV0Wk0tMFJOUTdtbXltOGNQM1EwOXJIc1p5dU1QbmZmS0lZV2dVT2VFanRJRjBiN3lpbkdOaFdHZ2Y3TDZ6aXdjWkM0ODhDUHQ4UHIzZDRWWndnOTc2Ni1OeENTaWVkUUNqRk1yTlpkelBQX2hKSVJCMDhwQWp4aTBDSklacG80YmwyWlFNa2dfdjJqel9YMmh5TzNncnBDZEljMFlYV1NJRVh6bDJYajZoNzU1NEloZDhkaDh3ZkFvM3hRbW1qdVhkYWRSWmw4T2RydUpvcTBTcUFNVUdCOHlSN2tlWWJRUXFWYkZsSW8xSlpoZGtON09KZUFpdmdHZGU5aTBXWXcwbDdfWlhQQnJoV0o5QWYzZm9ULWMyZ1ZmUjQwdlFOd3J4eFdyeVg5eFZSVlA2RDdUd0hPYUFJOG9qXzhHMWFXcTNEOC1VejRUMUNIZENPcHJ3Z0t6SVFmMkR1UmxicEVIcXJRU2c5c1RQZENsOWxqdWFFZjFWUUxWV2tIYzA3X0ttUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQaTNpbXJyTm1UNllTZnlDZDV0Wk0tMFJOUTdtbXltOGNQM1EwOXJIc1p5dU1QbmZmS0lZV2dVT2VFanRJRjBiN3lpbkdOaFdHZ2Y3TDZ6aXdjWkM0ODhDUHQ4UHIzZDRWWndnOTc2Ni1OeENTaWVkUUNqRk1yTlpkelBQX2hKSVJCMDhwQWp4aTBDSklacG80YmwyWlFNa2dfdjJqel9YMmh5TzNncnBDZEljMFlYV1NJRVh6bDJYajZoNzU1NEloZDhkaDh3ZkFvM3hRbW1qdVhkYWRSWmw4T2RydUpvcTBTcUFNVUdCOHlSN2tlWWJRUXFWYkZsSW8xSlpoZGtON09KZUFpdmdHZGU5aTBXWXcwbDdfWlhQQnJoV0o5QWYzZm9ULWMyZ1ZmUjQwdlFOd3J4eFdyeVg5eFZSVlA2RDdUd0hPYUFJOG9qXzhHMWFXcTNEOC1VejRUMUNIZENPcHJ3Z0t6SVFmMkR1UmxicEVIcXJRU2c5c1RQZENsOWxqdWFFZjFWUUxWV2tIYzA3X0ttUQ?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "宜蘭親子旅遊新體驗！捷絲旅海廢手作小夜燈 入住送金車蘭花園遊程。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "宜蘭親子旅遊新體驗！捷絲旅海廢手作小夜燈 入住送金車蘭花園遊程。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-17T01:37:00+00:00",
+      "collected_at": "2026-12-17T02:25:23.119505+00:00",
+      "query": "台灣 室內親子景點"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmic0fvx3lxte85vld4qzf0redlykz5u1rwzmdluw5uy",
       "title": "台灣觀光工廠親子DIY推薦2026～2027｜手信霧隱城、蠟筆城堡、緞帶王等9間，門票折抵與休館日一次整理",
@@ -750,54 +775,29 @@
       "query": "台灣 兒童遊戲場 新景點"
     },
     {
-      "id": "https-news-google-com-rss-articles-cbmivkfvx3lxte9wq2nnufu5cs14bjqydu02tvjemnlcu",
-      "title": "爸媽快筆記！台南虎頭埤滑草道、遊戲場12/12回歸 門票最低50元 | Newtalk",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wQ2NNUFU5cS14bjQydU02TVJEMnlCUlpMY2U4TjNnQWRIcmNUR1BTcnlXN292ZGJEUkM2QzVMbkJlWF8xOEtWV3IyM0M3ekEwY191OTln?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wQ2NNUFU5cS14bjQydU02TVJEMnlCUlpMY2U4TjNnQWRIcmNUR1BTcnlXN292ZGJEUkM2QzVMbkJlWF8xOEtWV3IyM0M3ekEwY191OTln?oc=5",
+      "id": "https-news-google-com-rss-articles-cbmiigfbvv95cuxncjhpdg5ibhkzmjlwz1d6cunnampnz",
+      "title": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjhpdG5ibHkzMjlwZ1d6cUNNampnZkNVaTdQVldYd0ozLXNRczhneFVyUFQ2UkJ2RG1ha1pRcS1kVlZRTVhMU0plVThRTEY5bFRDVEp1U3VwSTUxTDg1RVJ0ZWFLXzRLdlpHOUtOa0t4N0dxSENfMzFsZVZic2toZXZiRmRpNXRQU2c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjhpdG5ibHkzMjlwZ1d6cUNNampnZkNVaTdQVldYd0ozLXNRczhneFVyUFQ2UkJ2RG1ha1pRcS1kVlZRTVhMU0plVThRTEY5bFRDVEp1U3VwSTUxTDg1RVJ0ZWFLXzRLdlpHOUtOa0t4N0dxSENfMzFsZVZic2toZXZiRmRpNXRQU2c?oc=5",
       "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "images": [
         "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
       ],
-      "summary": "爸媽快筆記！台南虎頭埤滑草道、遊戲場12/12回歸 門票最低50元 | Newtalk。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "summary": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "analysis": {
-        "overview": "爸媽快筆記！台南虎頭埤滑草道、遊戲場12/12回歸 門票最低50元 | Newtalk。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "overview": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
         "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
         "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
         "tips": "先確認地址、營業時間、停車與是否推車友善。"
       },
-      "source_name": "LINE TODAY",
+      "source_name": "PChome Online 新聞",
       "tags": [
+        "看動物",
         "好玩"
       ],
       "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-11T11:31:49+00:00",
-      "collected_at": "2026-12-15T16:01:37.437061+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-news-pchome-com-tw-travel-funnews-20261212-index-79703540067479359015-html",
-      "title": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相",
-      "url": "https://news.pchome.com.tw/travel/funnews/20261212/index-79703540067479359015.html",
-      "canonical_url": "https://news.pchome.com.tw/travel/funnews/20261212/index-79703540067479359015.html",
-      "image_url": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。鹿港生態公園的位置也很適合安排一趟半日小旅行，鄰近鹿江國際中小學，對面就是鹿港轉運站，從周邊交通到休憩空間都相當便利。可以先到鹿港老街品嚐在地小吃、欣賞傳統街屋與古蹟，再帶孩子到公園跑跳放電，讓原本以文化巡禮為主的鹿港行程，多了親子同樂的新選擇。無論是想讓孩子盡情消耗體力，還是陪長輩在草地旁散步，都能在這裡找到舒服的戶外節奏。",
-      "analysis": {
-        "overview": "彰化鹿港親子新景點開玩！ 全台公部門第二座「雲朵蹦丘」亮相。鹿港生態公園的位置也很適合安排一趟半日小旅行，鄰近鹿江國際中小學，對面就是鹿港轉運站，從周邊交通到休憩空間都相當便利。可以先到鹿港老街品嚐在地小吃、欣賞傳統街屋與古蹟，再帶孩子到公園跑跳放電，讓原本以文化巡禮為主的鹿港行程，多了親子同樂的新選擇。無論是想讓孩子盡情消耗體力，還是陪長輩在草地旁散步，都能在這裡找到舒服的戶外節奏。",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "看動物",
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-11T10:30:00+00:00",
-      "collected_at": "2026-12-12T05:52:13.123340+00:00",
+      "published_at": "2026-12-12T00:30:00+00:00",
+      "collected_at": "2026-12-17T02:25:23.771893+00:00",
       "query": "台灣 親子旅遊 景點 公園"
     }
   ]
