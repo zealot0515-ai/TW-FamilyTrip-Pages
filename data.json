@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:29:25.875407+00:00",
+  "updated_at": "2026-12-18T17:43:12.890717+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
@@ -29,6 +29,31 @@
       "published_at": "2026-12-17T11:03:39+00:00",
       "collected_at": "2026-12-17T17:55:10.480476+00:00",
       "query": "台灣 週末親子 去哪裡"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmix0fvx3lxtfbjc1pbcwlpa3y4nznsnk84wmllbmqxe",
+      "title": "雲林土庫老街變身大型遊戲場！「土庫萬事屋」實境解謎開玩",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjc1pBcWlpa3Y4NzNSNk84WmllbmQxemh0S1NZUVpJSG53M0M0cU9rVVh4SHdqZ2dqeFBRcXJydnZTOGVFY3g1OG51V2UtaHd0VXdJSHdWTHVOX0FKZFpr?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjc1pBcWlpa3Y4NzNSNk84WmllbmQxemh0S1NZUVpJSG53M0M0cU9rVVh4SHdqZ2dqeFBRcXJydnZTOGVFY3g1OG51V2UtaHd0VXdJSHdWTHVOX0FKZFpr?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "雲林土庫老街變身大型遊戲場！「土庫萬事屋」實境解謎開玩。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "雲林土庫老街變身大型遊戲場！「土庫萬事屋」實境解謎開玩。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "ShareLife 台灣旅行趣",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-17T09:24:12+00:00",
+      "collected_at": "2026-12-18T17:42:48.669841+00:00",
+      "query": "台灣 親子旅遊 最新"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmi-ajbvv95cuxndnnrcvfcmmnrautdsnzrnxridhnts",
@@ -132,6 +157,31 @@
       "published_at": "2026-12-16T05:24:25+00:00",
       "collected_at": "2026-12-16T09:50:33.886145+00:00",
       "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmix0fvx3lxte8xsnqzy1juqlrobgztsfjkrvvrafdkv",
+      "title": "新北鶯歌假日放電去！消防遊戲場與寵物園區改造完成！",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSnQzY1JUQlRObGZTSFJkRVVRaFdkVGNVTjlSNjlDbFdUXzdWcjJxaC1oVlQxTGxXUlAyNC1qc1pwaXhOTkdneFdfNHU4aWtmbkdkQVVCUXlzVUIyM2V3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xSnQzY1JUQlRObGZTSFJkRVVRaFdkVGNVTjlSNjlDbFdUXzdWcjJxaC1oVlQxTGxXUlAyNC1qc1pwaXhOTkdneFdfNHU4aWtmbkdkQVVCUXlzVUIyM2V3?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "新北鶯歌假日放電去！消防遊戲場與寵物園區改造完成！。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "新北鶯歌假日放電去！消防遊戲場與寵物園區改造完成！。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "ShareLife 台灣旅行趣",
+      "tags": [
+        "放電"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-16T04:36:06+00:00",
+      "collected_at": "2026-12-18T17:42:49.486387+00:00",
+      "query": "台灣 兒童遊戲場 新景點"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmic0fvx3lxte9gvm9gc0q3etjwz29wx2j4stbfamq4d",
@@ -742,57 +792,6 @@
       "published_at": "2026-12-13T08:00:00+00:00",
       "collected_at": "2026-12-16T21:02:55.297324+00:00",
       "query": "台灣 免費親子景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiqkfvx3lxte4yzxhpeg1xmfctb2rjalnjdmrfqjlux",
-      "title": "從夏日親水到四季共遊 知卡宣八年蛻變花蓮縣政府打造水陸共融全齡樂園 - 墨新聞-MORE News",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yZXhpeG1XMFctb2RJalNJdmRFQjluX1N1WkpUUzNtTl9FMFo5SXFoZVB2Vi1vcHBIY2d4QTdwbHJRUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4yZXhpeG1XMFctb2RJalNJdmRFQjluX1N1WkpUUzNtTl9FMFo5SXFoZVB2Vi1vcHBIY2d4QTdwbHJRUQ?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "從夏日親水到四季共遊 知卡宣八年蛻變花蓮縣政府打造水陸共融全齡樂園 - 墨新聞-MORE News。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "從夏日親水到四季共遊 知卡宣八年蛻變花蓮縣政府打造水陸共融全齡樂園 - 墨新聞-MORE News。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "墨新聞-MORE News",
-      "tags": [
-        "放電"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-12T12:58:14+00:00",
-      "collected_at": "2026-12-13T04:24:11.812482+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmitefvx3lxtfbwalj0thbkt2yzv1e3enhlvdncuxdrr",
-      "title": "桃園親子快衝！樂天桃猿聯名主題樂園登場 高空滑索、棒球九宮格玩透透",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWalJ0THBkT2YzV1E3enhLVDNCUXdrRjFBcnBwVXRKRWNMLVlqQ0pHa2pCbDQ0SzQ1Wkh1QmNxQlhLTjlCQU5fZzN4eVY?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWalJ0THBkT2YzV1E3enhLVDNCUXdrRjFBcnBwVXRKRWNMLVlqQ0pHa2pCbDQ0SzQ1Wkh1QmNxQlhLTjlCQU5fZzN4eVY?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "桃園親子快衝！樂天桃猿聯名主題樂園登場 高空滑索、棒球九宮格玩透透。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "桃園親子快衝！樂天桃猿聯名主題樂園登場 高空滑索、棒球九宮格玩透透。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "桃園電子報",
-      "tags": [
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-12T06:10:59+00:00",
-      "collected_at": "2026-12-12T11:51:21.787756+00:00",
-      "query": "台灣 室內親子景點"
     }
   ]
 }
