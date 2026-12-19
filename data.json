@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-18T17:43:12.890717+00:00",
+  "updated_at": "2026-12-19T01:17:39.178080+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiuefvx3lxte1wcjd0bdhvtjfnvhhcbkfqbjqyue1jd",
+      "title": "九份、淡水老街都輸了！新北最強景點吸3084萬人次，遊客讚：捷運出站就能玩、 野餐遛小孩都適合",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wcjd0bDhvTjFnVHhCbkFqbjQyUE1JdjdoaE90M1dkSU1CdWRIYW0xd1k4eHpxZmpQNk1fR0xUcmIyQ3lndHFBRFBtbFR2ZmpC?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wcjd0bDhvTjFnVHhCbkFqbjQyUE1JdjdoaE90M1dkSU1CdWRIYW0xd1k4eHpxZmpQNk1fR0xUcmIyQ3lndHFBRFBtbFR2ZmpC?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "九份、淡水老街都輸了！新北最強景點吸3084萬人次，遊客讚：捷運出站就能玩、 野餐遛小孩都適合。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "九份、淡水老街都輸了！新北最強景點吸3084萬人次，遊客讚：捷運出站就能玩、 野餐遛小孩都適合。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "風傳媒",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-18T02:10:00+00:00",
+      "collected_at": "2026-12-19T01:17:37.681922+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmitkfvx3lxte43dtjlwndkdgfduk1ia1hpb2xqrtvzb",
       "title": "煙波新竹湖濱館親子住房3840元起！8大動物探索任務、假日生態互動玩到5月",
@@ -767,31 +792,6 @@
       "published_at": "2026-12-13T09:01:03+00:00",
       "collected_at": "2026-12-13T09:39:56.346719+00:00",
       "query": "台灣 親子景點 最新"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmis0fvx3lxte1zd1n3ewn4afr2ug9mu0nstnhrdw1yv",
-      "title": "2026臺灣科學節台北場攻略》科教館親子必玩、免費嘉年華、門票與交通一次看",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zd1N3eWN4aFR2UG9MU0NSTnhRdW1yVzlpeVVVc3ZoTTNBLVFrcXFuTEZ5LTJDY0Q1Nk1nRmxwQ1hMNndSR3U0N3B5aw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zd1N3eWN4aFR2UG9MU0NSTnhRdW1yVzlpeVVVc3ZoTTNBLVFrcXFuTEZ5LTJDY0Q1Nk1nRmxwQ1hMNndSR3U0N3B5aw?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "2026臺灣科學節台北場攻略》科教館親子必玩、免費嘉年華、門票與交通一次看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "2026臺灣科學節台北場攻略》科教館親子必玩、免費嘉年華、門票與交通一次看。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "maygoddejia.com.tw",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-13T08:00:00+00:00",
-      "collected_at": "2026-12-16T21:02:55.297324+00:00",
-      "query": "台灣 免費親子景點"
     }
   ]
 }
