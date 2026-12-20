@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-19T17:03:16.438504+00:00",
+  "updated_at": "2026-12-20T00:58:39.965451+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiukfvx3lxtfblcjroqjixwnhawjv1vjnhovnzvnf5u",
+      "title": "新北板橋第10座特色遊戲場登場！ 音樂公園變身童趣樂園",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlcjRoQjIxWnhaWjV1VjNhOVNzVnF5UEU1aTZVNXByUHBSRjdZc2FZWEJ2VjJaMnozSEhTNWxvMXRtRFpaS1hIRlI2LUI2bVZ0aEE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlcjRoQjIxWnhaWjV1VjNhOVNzVnF5UEU1aTZVNXByUHBSRjdZc2FZWEJ2VjJaMnozSEhTNWxvMXRtRFpaS1hIRlI2LUI2bVZ0aEE?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "新北板橋第10座特色遊戲場登場！ 音樂公園變身童趣樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "新北板橋第10座特色遊戲場登場！ 音樂公園變身童趣樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "蕃新聞",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-20T00:33:00+00:00",
+      "collected_at": "2026-12-20T00:58:27.970584+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
     {
       "id": "https-tw-news-yahoo-com-e5-85-a8-e5-8f-b0-e6-9c-80-e6-97-a9-e8-b7-a8-e5-b9-b4-e5",
       "title": "全台最早跨年！台北兒童新樂園放2場煙火　666元套票限量300組",
@@ -59,6 +86,30 @@
       "published_at": "2026-12-18T02:10:00+00:00",
       "collected_at": "2026-12-19T01:17:37.681922+00:00",
       "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-www-yesmedia-com-tw-e9-9b-99-e5-ad-90-e5-ba-a7-e6-b5-81-e6-98-9f-e9-9b-a8-",
+      "title": "雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空",
+      "url": "https://www.yesmedia.com.tw/%e9%9b%99%e5%ad%90%e5%ba%a7%e6%b5%81%e6%98%9f%e9%9b%a8%e9%bb%9e%e4%ba%ae%e9%ab%98%e5%b1%8f%e5%a4%9c%e7%a9%ba%e3%80%80%e5%a4%a7%e8%a7%92%e5%a4%a9%e6%96%87%e5%b0%8f%e9%8e%ae%e5%90%b8%e5%bc%95%e8%bf%9130/",
+      "canonical_url": "https://www.yesmedia.com.tw/%e9%9b%99%e5%ad%90%e5%ba%a7%e6%b5%81%e6%98%9f%e9%9b%a8%e9%bb%9e%e4%ba%ae%e9%ab%98%e5%b1%8f%e5%a4%9c%e7%a9%ba%e3%80%80%e5%a4%a7%e8%a7%92%e5%a4%a9%e6%96%87%e5%b0%8f%e9%8e%ae%e5%90%b8%e5%bc%95%e8%bf%9130",
+      "image_url": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1400&q=80",
+      "images": [],
+      "summary": "雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空。年度壓軸天象「雙子座流星雨」登場，大角天文小鎮於高雄同學農場舉辦「2026星空盛宴－南天星旅｜歲末星願」親子觀測活動，一連兩晚吸引近300名民眾及親子家庭參與，共同感受南臺灣冬季星空之美。近300名民眾參與大角天文小鎮雙子座流星雨觀測活動，親子家庭齊聚高雄同學農場，共賞冬季星空。（圖／大角天文小鎮提供） 活動結合流星雨觀測、專業天文望遠鏡導覽、智慧深空觀測及望遠鏡DIY課程，帶領民眾探索土星、獵 ...",
+      "analysis": {
+        "overview": "雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空。年度壓軸天象「雙子座流星雨」登場，大角天文小鎮於高雄同學農場舉辦「2026星空盛宴－南天星旅｜歲末星願」親子觀測活動，一連兩晚吸引近300名民眾及親子家庭參與，共同感受南臺灣冬季星空之美。近300名民眾參與大角天文小鎮雙子座流星雨觀測活動，親子家庭齊聚高雄同學農場，共賞冬季星空。（圖／大角天文小鎮提供） 活動結合流星雨觀測、專業天文望遠鏡導覽、智慧深空觀測及望遠鏡DIY課程，帶領民眾探索土星、獵 ...",
+        "pros": "動物互動與自然觀察能提高孩子參與感。",
+        "cons": "互動體驗可能有時段限制，也要留意清潔與洗手動線。",
+        "tips": "出發前確認餵食、互動體驗與休園時間。"
+      },
+      "source_name": "yesmedia.com.tw",
+      "tags": [
+        "看動物",
+        "好玩"
+      ],
+      "reason": "有動物或自然觀察元素，孩子比較容易投入；出發前可先確認餵食、展區與洗手設施。",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "collected_at": "2026-12-20T00:58:37.262205+00:00",
+      "query": "台南 高雄 屏東 親子景點"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmitkfvx3lxte43dtjlwndkdgfduk1ia1hpb2xqrtvzb",
@@ -748,57 +799,6 @@
       "published_at": "2026-12-14T04:23:29+00:00",
       "collected_at": "2026-12-17T17:55:12.537497+00:00",
       "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmi-gjbvv95cuxorgzymxzdr1bjc3n6ejvrmw1iuujyc",
-      "title": "鶯歌鳳鳴公園啟用 新北市政府撥付約新臺幣2,000萬元打造親子毛孩樂園",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxORGZyMXZDR1Bjc3N6ejVrMW1IUUJycUtCeExnX0dMT0hNTFdDU19XMFZMeVFrSk5qNHN1MGJVVWVGUmJ4OGN2a0N0eTIwZTZTSUg2Snp5MHdTVnhVbnZXQmpXU3JEMEpCRkdRRjA3eWNHSjgxcWVRNEUyZWFhaHFfczk4dy1xMzNvcm9SQk9NOFEtbjdGMXY4OFB5NjdkRklBQ01Ic0gxYllJRDZCOGx2LU13aHZRMjJ6bThkaHN2T29VMFRabXZENXNSUnVzOGVUZW5BMDlORUNIZFNMOWtTa284ZnNYUG8wRkYtTXhHSlZTdDZmaDBvLVZrOHAxTkxnYVRoc21va2k2QXJ1UzJIWVc1QkVVTVhUUEJaazZHVFljbTFXdGZPZnN5ZHp3YU1hTmlqMC1CaFd0VzJNSFlPeHRSamlDTjdvTFdHYTV6STZBRjRGdUF4M0U2RWNuRm5sY0R3NzFaUlBMQlotVWdZZGh2R0xjVzlqSnc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxORGZyMXZDR1Bjc3N6ejVrMW1IUUJycUtCeExnX0dMT0hNTFdDU19XMFZMeVFrSk5qNHN1MGJVVWVGUmJ4OGN2a0N0eTIwZTZTSUg2Snp5MHdTVnhVbnZXQmpXU3JEMEpCRkdRRjA3eWNHSjgxcWVRNEUyZWFhaHFfczk4dy1xMzNvcm9SQk9NOFEtbjdGMXY4OFB5NjdkRklBQ01Ic0gxYllJRDZCOGx2LU13aHZRMjJ6bThkaHN2T29VMFRabXZENXNSUnVzOGVUZW5BMDlORUNIZFNMOWtTa284ZnNYUG8wRkYtTXhHSlZTdDZmaDBvLVZrOHAxTkxnYVRoc21va2k2QXJ1UzJIWVc1QkVVTVhUUEJaazZHVFljbTFXdGZPZnN5ZHp3YU1hTmlqMC1CaFd0VzJNSFlPeHRSamlDTjdvTFdHYTV6STZBRjRGdUF4M0U2RWNuRm5sY0R3NzFaUlBMQlotVWdZZGh2R0xjVzlqSnc?oc=5",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "images": [
-        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
-      ],
-      "summary": "鶯歌鳳鳴公園啟用 新北市政府撥付約新臺幣2,000萬元打造親子毛孩樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "analysis": {
-        "overview": "鶯歌鳳鳴公園啟用 新北市政府撥付約新臺幣2,000萬元打造親子毛孩樂園。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "LIFE 生活網",
-      "tags": [
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-14T03:34:36+00:00",
-      "collected_at": "2026-12-14T09:59:25.473860+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
-    },
-    {
-      "id": "https-news-pchome-com-tw-expense-lifetoutiao-20261214-index-79723038047203315013",
-      "title": "台中草莓園 免門票採果超輕鬆 神岡旅遊必訪景點懶人包",
-      "url": "https://news.pchome.com.tw/expense/lifetoutiao/20261214/index-79723038047203315013.html",
-      "canonical_url": "https://news.pchome.com.tw/expense/lifetoutiao/20261214/index-79723038047203315013.html",
-      "image_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "台中草莓園 免門票採果超輕鬆 神岡旅遊必訪景點懶人包。不只是讓小孩跑跳、拍照打卡，更能讓大人在體驗活動中放鬆心情，並將新鮮的當季水果打包回家。",
-      "analysis": {
-        "overview": "台中草莓園 免門票採果超輕鬆 神岡旅遊必訪景點懶人包。不只是讓小孩跑跳、拍照打卡，更能讓大人在體驗活動中放鬆心情，並將新鮮的當季水果打包回家。",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "放電",
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-13T16:39:00+00:00",
-      "collected_at": "2026-12-14T09:59:36.098277+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
     }
   ]
 }
