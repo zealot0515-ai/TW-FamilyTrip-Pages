@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-22T03:19:56.083889+00:00",
+  "updated_at": "2026-12-22T19:18:48.787462+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmit0fvx3lxtfb3me84ehdzajbpzv9trjbvmgdgmfrmz",
+      "title": "從性別友善到親子寵物共融！高雄攜手14家業者打造全齡觀光新環境",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3ME84eHdzajBPZV9TRjBvMGdGMFRMZThnalB2RklfQjVFWDRfZ0VkSVE0dzRTZFhmYTNQZnJoNXhNbWRfMmZ3MnhCbFF1VWs?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3ME84eHdzajBPZV9TRjBvMGdGMFRMZThnalB2RklfQjVFWDRfZ0VkSVE0dzRTZFhmYTNQZnJoNXhNbWRfMmZ3MnhCbFF1VWs?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "從性別友善到親子寵物共融！高雄攜手14家業者打造全齡觀光新環境。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "從性別友善到親子寵物共融！高雄攜手14家業者打造全齡觀光新環境。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
+        "tips": "先確認地址、營業時間、停車與是否推車友善。"
+      },
+      "source_name": "品傳媒",
+      "tags": [
+        "好玩"
+      ],
+      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
+      "published_at": "2026-12-22T06:28:06+00:00",
+      "collected_at": "2026-12-22T19:18:46.951986+00:00",
+      "query": "台灣 親子旅遊 最新"
+    },
     {
       "id": "https-udn-com-news-story-7270-9954520",
       "title": "2026親子耶誕節去哪玩？台北101史努比燈飾、魔法城堡、夢想音樂會攻略一次看 | 聯合新聞網",
@@ -241,6 +266,33 @@
       "published_at": "2026-12-21T06:30:41+00:00",
       "collected_at": "2026-12-22T03:19:44.164678+00:00",
       "query": "台灣 親子旅遊 最新"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmivkfvx3lxte96au8wmdlra2p5v2zxmwxzws1pm0g0d",
+      "title": "彰化第24座特色共融公園落腳芳苑 蛋寶三合樂園竣工啟用 | 台灣好新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96aU8wMDlRa2p5V2ZxMWxzWS1PM0g0d2JwUVl6cTFWeGx0QU9ickJKdGtmWXA2TC13SFg3YUVuRkdIZmVSYnliTUhGaEY2UUpqSGFWU0Fn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96aU8wMDlRa2p5V2ZxMWxzWS1PM0g0d2JwUVl6cTFWeGx0QU9ickJKdGtmWXA2TC13SFg3YUVuRkdIZmVSYnliTUhGaEY2UUpqSGFWU0Fn?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "彰化第24座特色共融公園落腳芳苑 蛋寶三合樂園竣工啟用 | 台灣好新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "彰化第24座特色共融公園落腳芳苑 蛋寶三合樂園竣工啟用 | 台灣好新聞。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "LINE TODAY",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-21T03:16:48+00:00",
+      "collected_at": "2026-12-22T19:18:47.289968+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmi6wjbvv95cuxpzek2y2o3zevxskjyb0zmb2kzdjr0a",
@@ -765,60 +817,6 @@
       "published_at": "2026-12-18T02:10:00+00:00",
       "collected_at": "2026-12-19T01:17:37.681922+00:00",
       "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-www-yesmedia-com-tw-e9-9b-99-e5-ad-90-e5-ba-a7-e6-b5-81-e6-98-9f-e9-9b-a8-",
-      "title": "雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空",
-      "url": "https://www.yesmedia.com.tw/%e9%9b%99%e5%ad%90%e5%ba%a7%e6%b5%81%e6%98%9f%e9%9b%a8%e9%bb%9e%e4%ba%ae%e9%ab%98%e5%b1%8f%e5%a4%9c%e7%a9%ba%e3%80%80%e5%a4%a7%e8%a7%92%e5%a4%a9%e6%96%87%e5%b0%8f%e9%8e%ae%e5%90%b8%e5%bc%95%e8%bf%9130/",
-      "canonical_url": "https://www.yesmedia.com.tw/%e9%9b%99%e5%ad%90%e5%ba%a7%e6%b5%81%e6%98%9f%e9%9b%a8%e9%bb%9e%e4%ba%ae%e9%ab%98%e5%b1%8f%e5%a4%9c%e7%a9%ba%e3%80%80%e5%a4%a7%e8%a7%92%e5%a4%a9%e6%96%87%e5%b0%8f%e9%8e%ae%e5%90%b8%e5%bc%95%e8%bf%9130",
-      "image_url": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空。年度壓軸天象「雙子座流星雨」登場，大角天文小鎮於高雄同學農場舉辦「2026星空盛宴－南天星旅｜歲末星願」親子觀測活動，一連兩晚吸引近300名民眾及親子家庭參與，共同感受南臺灣冬季星空之美。近300名民眾參與大角天文小鎮雙子座流星雨觀測活動，親子家庭齊聚高雄同學農場，共賞冬季星空。（圖／大角天文小鎮提供） 活動結合流星雨觀測、專業天文望遠鏡導覽、智慧深空觀測及望遠鏡DIY課程，帶領民眾探索土星、獵 ...",
-      "analysis": {
-        "overview": "雙子座流星雨點亮高屏夜空 大角天文小鎮吸引近300人共賞星空。年度壓軸天象「雙子座流星雨」登場，大角天文小鎮於高雄同學農場舉辦「2026星空盛宴－南天星旅｜歲末星願」親子觀測活動，一連兩晚吸引近300名民眾及親子家庭參與，共同感受南臺灣冬季星空之美。近300名民眾參與大角天文小鎮雙子座流星雨觀測活動，親子家庭齊聚高雄同學農場，共賞冬季星空。（圖／大角天文小鎮提供） 活動結合流星雨觀測、專業天文望遠鏡導覽、智慧深空觀測及望遠鏡DIY課程，帶領民眾探索土星、獵 ...",
-        "pros": "動物互動與自然觀察能提高孩子參與感。",
-        "cons": "互動體驗可能有時段限制，也要留意清潔與洗手動線。",
-        "tips": "出發前確認餵食、互動體驗與休園時間。"
-      },
-      "source_name": "yesmedia.com.tw",
-      "tags": [
-        "看動物",
-        "好玩"
-      ],
-      "reason": "有動物或自然觀察元素，孩子比較容易投入；出發前可先確認餵食、展區與洗手設施。",
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "collected_at": "2026-12-20T00:58:37.262205+00:00",
-      "query": "台南 高雄 屏東 親子景點"
-    },
-    {
-      "id": "https-www-ctee-com-tw-news-20261218701357-431401",
-      "title": "行憲連假出遊省荷包！全台7大樂園祭優惠　免費入園、百元門票一次看",
-      "url": "https://www.ctee.com.tw/news/20261218701357-431401",
-      "canonical_url": "https://www.ctee.com.tw/news/20261218701357-431401",
-      "image_url": "https://images.ctee.com.tw/newsphoto/2026-12-18/1024/20261218701358.jpg",
-      "images": [
-        "https://sb.scorecardresearch.com/p?c1=2&c2=9457284&cv=4.4.0&cj=1",
-        "https://images.ctee.com.tw/newsphoto/2026-12-18/1024/20261218701358.jpg",
-        "https://images.ctee.com.tw/newsphoto/2026-12-18/1024/20261218701359.jpg",
-        "https://images.ctee.com.tw/newsphoto/2026-12-14/Miscellaneous/h20261214639328293014591105.jpg"
-      ],
-      "summary": "行憲連假出遊省荷包！全台7大樂園祭優惠　免費入園、百元門票一次看。迎接2026年行憲紀念日連續假期（12月25日至12月27日），適逢歲末聖誕佳節與冬日旅遊旺季，全臺各大主題樂園紛紛端出豐富優惠方案。交通部觀光署彙整7大主題樂園優惠，包括六福村聖誕變裝享599元、劍湖山指定角色變裝享299元、小人國捐3張發票享333元，以及麗寶樂園18歲以下搭配成人購買全票即可免費入園等好康，部分樂園更推出聖誕花火秀、壽星免費入園及住宿下殺5折等優惠，讓民眾連假出遊省荷包。六福村主題遊樂園於連假期間推出「耶誕變裝大作戰」，全身變裝達70%以上並具備明顯造型元素即享599元優惠；同時規劃「耶誕親子歡樂頌」，成人與12歲（含）以下兒童同行雙人優惠999元（陪同親友699元/位），桃竹鄉親憑身分證字號或戶籍證明則享499元優惠。劍湖山世界12月25日至26日加碼300秒凡爾賽廣場聖誕花火秀，12月期間穿著聖誕指定角色裝扮享299元/人，車牌含「ABCDE」對中1碼399元/人、對中2碼（含）以上299元/人，當月與當日壽星也分別享有399元與100元優惠。",
-      "analysis": {
-        "overview": "行憲連假出遊省荷包！全台7大樂園祭優惠　免費入園、百元門票一次看。迎接2026年行憲紀念日連續假期（12月25日至12月27日），適逢歲末聖誕佳節與冬日旅遊旺季，全臺各大主題樂園紛紛端出豐富優惠方案。交通部觀光署彙整7大主題樂園優惠，包括六福村聖誕變裝享599元、劍湖山指定角色變裝享299元、小人國捐3張發票享333元，以及麗寶樂園18歲以下搭配成人購買全票即可免費入園等好康，部分樂園更推出聖誕花火秀、壽星免費入園及住宿下殺5折等優惠，讓民眾連假出遊省荷包。六福村主題遊樂園於連假期間推出「耶誕變裝大作戰」，全身變裝",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。 住宿型行程能降低移動疲勞，對小小孩家庭較友善。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。 價格與房型差異大，親子設施也可能需預約。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。 訂房前確認停車、早餐、嬰幼兒備品與退房時間。"
-      },
-      "source_name": "ctee.com.tw",
-      "tags": [
-        "大自然",
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "collected_at": "2026-12-21T01:16:36.967288+00:00",
-      "query": "台灣 遊樂園 親子 最新"
     }
   ]
 }
