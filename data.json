@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:44:03.569004+00:00",
+  "updated_at": "2026-12-25T02:34:52.943619+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
@@ -105,6 +105,39 @@
       "published_at": "2026-12-24T08:06:36+00:00",
       "collected_at": "2026-12-24T18:43:50.717509+00:00",
       "query": "台北 新北 桃園 親子景點"
+    },
+    {
+      "id": "https-tw-news-yahoo-com-e8-98-86-e7-ab-b9-e7-87-9f-e7-9b-a4-e8-a6-aa-e5-ad-90-e5",
+      "title": "蘆竹營盤親子公園啟用　張善政：活化閒置土地打造全齡友善休憩空間",
+      "url": "https://tw.news.yahoo.com/%E8%98%86%E7%AB%B9%E7%87%9F%E7%9B%A4%E8%A6%AA%E5%AD%90%E5%85%AC%E5%9C%92%E5%95%9F%E7%94%A8-%E5%BC%B5%E5%96%84%E6%94%BF-%E6%B4%BB%E5%8C%96%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E6%89%93%E9%80%A0%E5%85%A8%E9%BD%A1%E5%8F%8B%E5%96%84%E4%BC%91%E6%86%A9%E7%A9%BA%E9%96%93-093528353.html",
+      "canonical_url": "https://tw.news.yahoo.com/%E8%98%86%E7%AB%B9%E7%87%9F%E7%9B%A4%E8%A6%AA%E5%AD%90%E5%85%AC%E5%9C%92%E5%95%9F%E7%94%A8-%E5%BC%B5%E5%96%84%E6%94%BF-%E6%B4%BB%E5%8C%96%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E6%89%93%E9%80%A0%E5%85%A8%E9%BD%A1%E5%8F%8B%E5%96%84%E4%BC%91%E6%86%A9%E7%A9%BA%E9%96%93-093528353.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/661f6c2d796a5cb1cbe25cfd6c03afb4cbbc98028b598379b5212960a11fc88a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2Fd6eb6babe648eedb2cbb9940872c05a7.jpg_up.jpg",
+      "images": [
+        "https://s.yimg.com/lo/mysterio/api/661f6c2d796a5cb1cbe25cfd6c03afb4cbbc98028b598379b5212960a11fc88a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2Fd6eb6babe648eedb2cbb9940872c05a7.jpg_up.jpg",
+        "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png",
+        "https://s.yimg.com/lo/mysterio/api/4e01caf7af4b660cb2fe711c385320a7cd81e6d8b92f89e4f24cb5bcf6e7a35a/lightyear_networkapi/resizefill_h48%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2018-11%2F67dd2210-ed42-11e8-aff3-9d3d95fbbef3",
+        "https://s.yimg.com/lo/mysterio/api/0937a9261395b730303328a562b440f640aff86a5ae7de9362e6690e4221d319/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2Fd6eb6babe648eedb2cbb9940872c05a7.jpg_up.jpg",
+        "https://s.yimg.com/lo/mysterio/api/946bf1fe58473ca6647f62aec6ef06d77ed720cc706d4ea0559c7de1e49020ce/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2F5f45fdcb4a5ea46222e55dc632f802f6.jpg",
+        "https://s.yimg.com/lo/mysterio/api/e813c7aa5aae6035bd28f4d941a7ec8c390dd61034218341f5fd6b823161ebfa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2F3300ff4b58ef3ad624456aabf7c95e82.jpg",
+        "https://s.yimg.com/lo/mysterio/api/98EA104AC2DA3ACBC774286B7C475CD7E0B13409F6370738437EA7E62913BEDC/subgraphmysterio/smartcrop_w184_h184_faces;quality_80;format_webp/https:%2F%2Fmedia.zenfs.com%2Fko%2Fcmmedia.com.tw%2F53a5c4ee70833a8f3f9474436f47bdb0.jpg",
+        "https://s.yimg.com/lo/mysterio/api/64955E08E9887ACF9F310999AAC0EA72ADAF44171C5C3762433A80AFECDFC86B/subgraphmysterio/smartcrop_w184_h184_faces;quality_80;format_webp/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstormmediagroup.com%2Fb36cf052583738c8208cfc4de3399feb_up.jpg"
+      ],
+      "summary": "蘆竹營盤親子公園啟用　張善政：活化閒置土地打造全齡友善休憩空間。首頁 新聞 股市 運動 TV 汽機車 購物中心 拍賣 氣象 App 下載 搜尋 登入 焦點 即時 2026台灣之最 娛樂影劇 國際 政治 社會地方 財經 運動 玩樂 品味 健康 遊戲3C 2026選舉結果 AI 事件整理 更多專輯 焦點 AI 事件整理 Yahoo畫重點 熱門新聞 天氣 民調 專輯 合作媒體 即時 娛樂即時 國際即時 政治即時 社會即時 財經即時 生活即時 運動即時 科技即時 健康即時 2026台灣之最 Yahoo搜尋大數據揭密 2026流行語盤點 2026網友不會念的字 2027連假有哪些 2027政局焦點 年度十大新聞 年度十大人物 2026關鍵數據 娛樂影劇 2026演唱會指南 Yahoo特派 日韓新聞 院線電影 追劇情報 啦啦隊女孩 星座運勢 國際 中港澳 亞澳 美洲 歐非 德國之聲 B",
+      "analysis": {
+        "overview": "蘆竹營盤親子公園啟用　張善政：活化閒置土地打造全齡友善休憩空間。首頁 新聞 股市 運動 TV 汽機車 購物中心 拍賣 氣象 App 下載 搜尋 登入 焦點 即時 2026台灣之最 娛樂影劇 國際 政治 社會地方 財經 運動 玩樂 品味 健康 遊戲3C 2026選舉結果 AI 事件整理 更多專輯 焦點 AI 事件整理 Yahoo畫重點 熱門新聞 天氣 民調 專輯 合作媒體 即時 娛樂即時 國際即時 政治即時 社會即時 財經即時 生活即時 運動即時 科技即時 健康即時 2026台灣之最 Yahoo搜尋大數據揭密 202",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
+      },
+      "source_name": "tw.news.yahoo.com",
+      "tags": [
+        "大自然",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-24T01:35:00+00:00",
+      "collected_at": "2026-12-25T02:34:41.948863+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
     },
     {
       "id": "https-www-storm-mg-lifestyle-11193694",
@@ -796,31 +829,6 @@
       "published_at": "2026-12-20T16:00:00+00:00",
       "collected_at": "2026-12-21T21:02:42.673518+00:00",
       "query": "台灣 雨天 親子 室內 景點"
-    },
-    {
-      "id": "https-news-pchome-com-tw-living-pronews-20261220-index-79776944748619353009-html",
-      "title": "亞洲大型魔術師吳冠達攜手恐龍軍團，零距離互動《2027魔幻新樂園親子魔術秀》寒假春節登場",
-      "url": "https://news.pchome.com.tw/living/pronews/20261220/index-79776944748619353009.html",
-      "canonical_url": "https://news.pchome.com.tw/living/pronews/20261220/index-79776944748619353009.html",
-      "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1400&q=80",
-      "images": [],
-      "summary": "亞洲大型魔術師吳冠達攜手恐龍軍團，零距離互動《2027魔幻新樂園親子魔術秀》寒假春節登場。自2023年起，藝響臺灣劇團每年寒假都在兒童新樂園推出恐龍系列劇場：2023至2025連續三年合計演出265場、吸引超過5萬名觀眾，每一年，只要身長6米的巨型擬真恐龍一登場，總能掀起全場尖叫與高潮，臺北大眾捷運公司更曾稱讚2024尋龍祭為「大小朋友寒假首選」；恐龍系列也曾登上《小姐不熙娣》《綜藝大熱門》等電視節目宣傳。資深經紀人孫德榮（孫總）更是一路力挺，2024年親自出席恐龍馬戲團剪綵，今年也親 ...",
-      "analysis": {
-        "overview": "亞洲大型魔術師吳冠達攜手恐龍軍團，零距離互動《2027魔幻新樂園親子魔術秀》寒假春節登場。自2023年起，藝響臺灣劇團每年寒假都在兒童新樂園推出恐龍系列劇場：2023至2025連續三年合計演出265場、吸引超過5萬名觀眾，每一年，只要身長6米的巨型擬真恐龍一登場，總能掀起全場尖叫與高潮，臺北大眾捷運公司更曾稱讚2024尋龍祭為「大小朋友寒假首選」；恐龍系列也曾登上《小姐不熙娣》《綜藝大熱門》等電視節目宣傳。資深經紀人孫德榮（孫總）更是一路力挺，2024年親自出席恐龍馬戲團剪綵，今年也親 ...",
-        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
-        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
-        "tips": "建議備替換衣物、毛巾與簡單點心。"
-      },
-      "source_name": "news.pchome.com.tw",
-      "tags": [
-        "看動物",
-        "放電",
-        "好玩"
-      ],
-      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
-      "published_at": "2026-12-20T12:24:00+00:00",
-      "collected_at": "2026-12-22T03:19:55.188184+00:00",
-      "query": "台灣 遊樂園 親子 最新"
     }
   ]
 }
