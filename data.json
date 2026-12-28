@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-27T18:03:40.506216+00:00",
+  "updated_at": "2026-12-28T02:09:09.541761+00:00",
   "source": "TW-FamilyTrip-Data",
   "count": 30,
   "items": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmixgjbvv95cuxoau43dllsue5kvmiydws4ckjvsk80c",
+      "title": "彰化首座雞蛋主題共融遊戲場「蛋寶三合樂園」開放",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaU43dllSUE5kVmIydWs4ckJvSk80c3ZobEZXNm5aLVU0cllVYlNwYjlSbmF5dUdpTzBtNWVOVHdtWDBrYnRVUUhGcm9TQ2tJM1ZGN3c3QkZ5UUYxbE93Q0dTTDdVN0RNU2FUTm9PanM3LXItSXpoU2NvVXJsLXBBVDRRWkFqZURNQkxqa0UzNi15RkZfS0g3VDFIZ1dRd1ktYWFlTzNDcG9aZllQT1FJNlNGeFNYRXVfODhYVmdSRHNKODA5WVVFQ3RzTGJFNk1GYjFDVHkxNHdRenZWazROdlZRcjdvVllUUm5WeThXaGdrelpiQUlnTEZONkhSRUphS3N1U3p4RmdrU3gwaTloRWdSTi1DMGhIdFlmRkp0Tl9IaEZKRFRhYlB4R0czOG8tNERnWmQxSzc4enlBN2xmSlo4aDJOdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaU43dllSUE5kVmIydWs4ckJvSk80c3ZobEZXNm5aLVU0cllVYlNwYjlSbmF5dUdpTzBtNWVOVHdtWDBrYnRVUUhGcm9TQ2tJM1ZGN3c3QkZ5UUYxbE93Q0dTTDdVN0RNU2FUTm9PanM3LXItSXpoU2NvVXJsLXBBVDRRWkFqZURNQkxqa0UzNi15RkZfS0g3VDFIZ1dRd1ktYWFlTzNDcG9aZllQT1FJNlNGeFNYRXVfODhYVmdSRHNKODA5WVVFQ3RzTGJFNk1GYjFDVHkxNHdRenZWazROdlZRcjdvVllUUm5WeThXaGdrelpiQUlnTEZONkhSRUphS3N1U3p4RmdrU3gwaTloRWdSTi1DMGhIdFlmRkp0Tl9IaEZKRFRhYlB4R0czOG8tNERnWmQxSzc4enlBN2xmSlo4aDJOdw?oc=5",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "images": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw"
+      ],
+      "summary": "彰化首座雞蛋主題共融遊戲場「蛋寶三合樂園」開放。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "analysis": {
+        "overview": "彰化首座雞蛋主題共融遊戲場「蛋寶三合樂園」開放。Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+        "pros": "遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "LIFE 生活網",
+      "tags": [
+        "放電"
+      ],
+      "reason": "遊具與體驗性強，適合安排半日放電；建議避開尖峰並先確認身高限制與排隊時間。",
+      "published_at": "2026-12-28T01:00:00+00:00",
+      "collected_at": "2026-12-28T02:09:07.748211+00:00",
+      "query": "台灣 親子放電 景點"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmiggnbvv95cuxorhf1q0nhsnlsyzr5elzfylb5cvhke",
       "title": "台北親子新景點春節登場 景勤一號公園冒險穀倉還能遠眺101",
@@ -163,6 +188,40 @@
       "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
       "published_at": "2026-12-27T00:32:00+00:00",
       "collected_at": "2026-12-27T18:03:36.277181+00:00",
+      "query": "台灣 親子旅遊 景點 公園"
+    },
+    {
+      "id": "https-tdn-today-posts-795881-e5-8f-b0-e5-8c-97-e8-a6-aa-e5-ad-90-e6-96-b0-e6-99-",
+      "title": "台北親子新景點春節登場　景勤一號公園冒險穀倉還能遠眺101 - TDN TODAY 善思新聞網",
+      "url": "https://tdn.today/posts/795881/%E5%8F%B0%E5%8C%97%E8%A6%AA%E5%AD%90%E6%96%B0%E6%99%AF%E9%BB%9E%E6%98%A5%E7%AF%80%E7%99%BB%E5%A0%B4%E3%80%80%E6%99%AF%E5%8B%A4%E4%B8%80%E8%99%9F%E5%85%AC%E5%9C%92%E5%86%92%E9%9A%AA%E7%A9%80%E5%80%89/",
+      "canonical_url": "https://tdn.today/posts/795881/%E5%8F%B0%E5%8C%97%E8%A6%AA%E5%AD%90%E6%96%B0%E6%99%AF%E9%BB%9E%E6%98%A5%E7%AF%80%E7%99%BB%E5%A0%B4%E3%80%80%E6%99%AF%E5%8B%A4%E4%B8%80%E8%99%9F%E5%85%AC%E5%9C%92%E5%86%92%E9%9A%AA%E7%A9%80%E5%80%89",
+      "image_url": "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261227-6b30c6272c134.jpeg",
+      "images": [
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261227-6b30c6272c134.jpeg",
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/cropped-td_ad_173072.jpg?fit=930%2C110&ssl=1",
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261227-6b30c6272c134.jpeg?fit=562%2C897&ssl=1",
+        "https://i0.wp.com/www.taiwanhot.net/cache/1326267/lgnw/medias-20261227-6b30c6272c134.jpeg?w=640&ssl=1",
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261227-6b3081a0c6e7d.jpeg?fit=640%2C480&ssl=1",
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261226-6b2fbb01cdd1f.jpeg?fit=640%2C853&ssl=1",
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261226-6b2f8d1405585.jpeg?fit=640%2C426&ssl=1",
+        "https://i0.wp.com/tdn.today/wp-content/uploads/2026/12/medias-20261227-6b30d47029da3.jpeg?fit=640%2C360&ssl=1"
+      ],
+      "summary": "台北親子新景點春節登場　景勤一號公園冒險穀倉還能遠眺101 - TDN TODAY 善思新聞網。TDN TODAY 善思新聞網 倡議新興媒體以多元思考角度進行報導，在事實的前提下，善加思考不同面向，結合社群、自媒體與影音呈現，盼閱聽眾擁有更多省思及發聲管道。記者楊博喻／生活報導 台北又將多一處親子放電新景點！位於信義區吳興街的景勤一號公園，近期進行兒童遊戲場改造，以「冒險穀倉」為主題，打造結合旋轉滑梯、攀爬架、鑽管及吊環等多元遊具的探索空間，登上遊戲高塔還能遠眺台北101。台北市工務局公園處表示，全新遊戲場預計於2027年農曆春節正式開放。景勤一號公園是台北市首座以「田園城市」為理念打造的公園，此次改造延續原有田園特色，將農村常見的穀倉意象融入兒童遊戲設施，讓孩子在都市生活中，也能享受戶外探索的樂趣。穀倉高塔藏多種遊具 攀爬闖關還能欣賞城市風景 此次改造最受矚目的設施，是穀倉造型的遊戲高塔。設計團隊將旋轉滑梯、攀爬架、鑽管及吊環融入遊戲空間，讓孩子依照自身年齡與能力，選擇不同難度的遊戲方式，透過攀爬、穿越及懸吊等活動，練習肢體協調與平衡。",
+      "analysis": {
+        "overview": "台北親子新景點春節登場　景勤一號公園冒險穀倉還能遠眺101 - TDN TODAY 善思新聞網。TDN TODAY 善思新聞網 倡議新興媒體以多元思考角度進行報導，在事實的前提下，善加思考不同面向，結合社群、自媒體與影音呈現，盼閱聽眾擁有更多省思及發聲管道。記者楊博喻／生活報導 台北又將多一處親子放電新景點！位於信義區吳興街的景勤一號公園，近期進行兒童遊戲場改造，以「冒險穀倉」為主題，打造結合旋轉滑梯、攀爬架、鑽管及吊環等多元遊具的探索空間，登上遊戲高塔還能遠眺台北101。台北市工務局公園處表示，全新遊戲場預計於2",
+        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。 遊具與體驗性強，適合安排半日到一日放電。",
+        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。 假日容易排隊，部分設施可能有年齡或身高限制。",
+        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。 建議備替換衣物、毛巾與簡單點心。"
+      },
+      "source_name": "tdn.today",
+      "tags": [
+        "大自然",
+        "放電",
+        "好玩"
+      ],
+      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
+      "published_at": "2026-12-27T00:32:00+00:00",
+      "collected_at": "2026-12-28T02:09:09.449003+00:00",
       "query": "台灣 親子旅遊 景點 公園"
     },
     {
@@ -751,71 +810,6 @@
       "published_at": "2026-12-24T02:13:36+00:00",
       "collected_at": "2026-12-27T01:30:00.591634+00:00",
       "query": "台灣 親子景點 最新"
-    },
-    {
-      "id": "https-tw-news-yahoo-com-e8-98-86-e7-ab-b9-e7-87-9f-e7-9b-a4-e8-a6-aa-e5-ad-90-e5",
-      "title": "蘆竹營盤親子公園啟用　張善政：活化閒置土地打造全齡友善休憩空間",
-      "url": "https://tw.news.yahoo.com/%E8%98%86%E7%AB%B9%E7%87%9F%E7%9B%A4%E8%A6%AA%E5%AD%90%E5%85%AC%E5%9C%92%E5%95%9F%E7%94%A8-%E5%BC%B5%E5%96%84%E6%94%BF-%E6%B4%BB%E5%8C%96%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E6%89%93%E9%80%A0%E5%85%A8%E9%BD%A1%E5%8F%8B%E5%96%84%E4%BC%91%E6%86%A9%E7%A9%BA%E9%96%93-093528353.html",
-      "canonical_url": "https://tw.news.yahoo.com/%E8%98%86%E7%AB%B9%E7%87%9F%E7%9B%A4%E8%A6%AA%E5%AD%90%E5%85%AC%E5%9C%92%E5%95%9F%E7%94%A8-%E5%BC%B5%E5%96%84%E6%94%BF-%E6%B4%BB%E5%8C%96%E9%96%92%E7%BD%AE%E5%9C%9F%E5%9C%B0%E6%89%93%E9%80%A0%E5%85%A8%E9%BD%A1%E5%8F%8B%E5%96%84%E4%BC%91%E6%86%A9%E7%A9%BA%E9%96%93-093528353.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/661f6c2d796a5cb1cbe25cfd6c03afb4cbbc98028b598379b5212960a11fc88a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2Fd6eb6babe648eedb2cbb9940872c05a7.jpg_up.jpg",
-      "images": [
-        "https://s.yimg.com/lo/mysterio/api/661f6c2d796a5cb1cbe25cfd6c03afb4cbbc98028b598379b5212960a11fc88a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2Fd6eb6babe648eedb2cbb9940872c05a7.jpg_up.jpg",
-        "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png",
-        "https://s.yimg.com/lo/mysterio/api/4e01caf7af4b660cb2fe711c385320a7cd81e6d8b92f89e4f24cb5bcf6e7a35a/lightyear_networkapi/resizefill_h48%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2018-11%2F67dd2210-ed42-11e8-aff3-9d3d95fbbef3",
-        "https://s.yimg.com/lo/mysterio/api/0937a9261395b730303328a562b440f640aff86a5ae7de9362e6690e4221d319/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2Fd6eb6babe648eedb2cbb9940872c05a7.jpg_up.jpg",
-        "https://s.yimg.com/lo/mysterio/api/946bf1fe58473ca6647f62aec6ef06d77ed720cc706d4ea0559c7de1e49020ce/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2F5f45fdcb4a5ea46222e55dc632f802f6.jpg",
-        "https://s.yimg.com/lo/mysterio/api/e813c7aa5aae6035bd28f4d941a7ec8c390dd61034218341f5fd6b823161ebfa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftaiwanhot.net.tw%2F3300ff4b58ef3ad624456aabf7c95e82.jpg",
-        "https://s.yimg.com/lo/mysterio/api/98EA104AC2DA3ACBC774286B7C475CD7E0B13409F6370738437EA7E62913BEDC/subgraphmysterio/smartcrop_w184_h184_faces;quality_80;format_webp/https:%2F%2Fmedia.zenfs.com%2Fko%2Fcmmedia.com.tw%2F53a5c4ee70833a8f3f9474436f47bdb0.jpg",
-        "https://s.yimg.com/lo/mysterio/api/64955E08E9887ACF9F310999AAC0EA72ADAF44171C5C3762433A80AFECDFC86B/subgraphmysterio/smartcrop_w184_h184_faces;quality_80;format_webp/https:%2F%2Fmedia.zenfs.com%2Fen%2Fstormmediagroup.com%2Fb36cf052583738c8208cfc4de3399feb_up.jpg"
-      ],
-      "summary": "蘆竹營盤親子公園啟用　張善政：活化閒置土地打造全齡友善休憩空間。首頁 新聞 股市 運動 TV 汽機車 購物中心 拍賣 氣象 App 下載 搜尋 登入 焦點 即時 2026台灣之最 娛樂影劇 國際 政治 社會地方 財經 運動 玩樂 品味 健康 遊戲3C 2026選舉結果 AI 事件整理 更多專輯 焦點 AI 事件整理 Yahoo畫重點 熱門新聞 天氣 民調 專輯 合作媒體 即時 娛樂即時 國際即時 政治即時 社會即時 財經即時 生活即時 運動即時 科技即時 健康即時 2026台灣之最 Yahoo搜尋大數據揭密 2026流行語盤點 2026網友不會念的字 2027連假有哪些 2027政局焦點 年度十大新聞 年度十大人物 2026關鍵數據 娛樂影劇 2026演唱會指南 Yahoo特派 日韓新聞 院線電影 追劇情報 啦啦隊女孩 星座運勢 國際 中港澳 亞澳 美洲 歐非 德國之聲 B",
-      "analysis": {
-        "overview": "蘆竹營盤親子公園啟用　張善政：活化閒置土地打造全齡友善休憩空間。首頁 新聞 股市 運動 TV 汽機車 購物中心 拍賣 氣象 App 下載 搜尋 登入 焦點 即時 2026台灣之最 娛樂影劇 國際 政治 社會地方 財經 運動 玩樂 品味 健康 遊戲3C 2026選舉結果 AI 事件整理 更多專輯 焦點 AI 事件整理 Yahoo畫重點 熱門新聞 天氣 民調 專輯 合作媒體 即時 娛樂即時 國際即時 政治即時 社會即時 財經即時 生活即時 運動即時 科技即時 健康即時 2026台灣之最 Yahoo搜尋大數據揭密 202",
-        "pros": "戶外空間較大，孩子比較能跑跳放電，也適合拍照與簡單野餐。",
-        "cons": "天氣影響大，夏天要留意遮蔭、防曬與補水。",
-        "tips": "建議早上或傍晚前往，並先查停車與洗手間位置。"
-      },
-      "source_name": "tw.news.yahoo.com",
-      "tags": [
-        "大自然",
-        "好玩"
-      ],
-      "reason": "戶外空間感較足，適合讓孩子跑跳放電；建議搭配防曬、飲水與推車動線確認。",
-      "published_at": "2026-12-24T01:35:00+00:00",
-      "collected_at": "2026-12-25T02:34:41.948863+00:00",
-      "query": "台灣 親子旅遊 景點 公園"
-    },
-    {
-      "id": "https-life-tw-article-e5-85-a8-e5-8f-b0-e6-af-8f-e5-85-a9-e9-a1-86-e9-9b-9e-e8-9",
-      "title": "全台每兩顆雞蛋就有一顆來自這裡！　彰化芳苑打造雞蛋主題共融遊戲場 | LIFE生活網",
-      "url": "https://life.tw/article/%E5%85%A8%E5%8F%B0%E6%AF%8F%E5%85%A9%E9%A1%86%E9%9B%9E%E8%9B%8B%E5%B0%B1%E6%9C%89%E4%B8%80%E9%A1%86%E4%BE%86%E8%87%AA%E9%80%99%E8%A3%A1-%E5%BD%B0%E5%8C%96%E8%8A%B3%E8%8B%91%E6%89%93%E9%80%A0%E9%9B%9E%E8%9B%8B%E4%B8%BB%E9%A1%8C%E5%85%B1%E8%9E%8D%E9%81%8A%E6%88%B2-3281846",
-      "canonical_url": "https://life.tw/article/%E5%85%A8%E5%8F%B0%E6%AF%8F%E5%85%A9%E9%A1%86%E9%9B%9E%E8%9B%8B%E5%B0%B1%E6%9C%89%E4%B8%80%E9%A1%86%E4%BE%86%E8%87%AA%E9%80%99%E8%A3%A1-%E5%BD%B0%E5%8C%96%E8%8A%B3%E8%8B%91%E6%89%93%E9%80%A0%E9%9B%9E%E8%9B%8B%E4%B8%BB%E9%A1%8C%E5%85%B1%E8%9E%8D%E9%81%8A%E6%88%B2-3281846",
-      "image_url": "https://funnews-tw.b-cdn.net/spi/funnews/dl/902551f6e7a647dca3f8f98d0e1ff030/v01?tn=1280",
-      "images": [
-        "https://funnews-tw.b-cdn.net/spi/funnews/dl/902551f6e7a647dca3f8f98d0e1ff030/v01?tn=1280",
-        "https://life.tw/static/images/cover/default.png",
-        "https://funnews-tw.b-cdn.net/spi/funnews/dl/33b42224e38b44eb9ef1585d67ee4cb9/v01?tn=1280",
-        "https://funnews-tw.b-cdn.net/spi/funnews/dl/251318a0f15a4c34b1a60a5c4e0c8478/v01?tn=1280",
-        "https://static.life.tw/photo/origin/11HFMCNKTS2UGOGGOWWOW.jpeg",
-        "https://static.life.tw/photo/origin/11HFMW61H7JFSO4SOK8GS.jpeg",
-        "https://hoomedia.com.tw/wp-content/uploads/2026/12/s-56033301.jpg",
-        "https://tyenews.com/wp-content/uploads/2026/12/S__204455965_0.webp"
-      ],
-      "summary": "全台每兩顆雞蛋就有一顆來自這裡！　彰化芳苑打造雞蛋主題共融遊戲場 | LIFE生活網。'article' : 'other'), action: action }); } function set(open, by) { clearTimeout(timer); if(open === !panel.hidden) return; panel.hidden = !open; btn.setAttribute('aria-expanded', open ?'true' : 'false'); box.classList.toggle('open', open); // 打開事件每頁只記一次，滑鼠來回經過不會灌爆 GA if(open) { how = by; if(!sent) { sent = true; ga('open:' + by); } } } // 有滑鼠的裝置：移上去 120ms 就已打開，接著點按鈕只維持打開（不要反而關掉）；觸控裝置照常開關 btn.addEventListener('click', function() { set(hover && how === 'hover' && !",
-      "analysis": {
-        "overview": "全台每兩顆雞蛋就有一顆來自這裡！　彰化芳苑打造雞蛋主題共融遊戲場 | LIFE生活網。'article' : 'other'), action: action }); } function set(open, by) { clearTimeout(timer); if(open === !panel.hidden) return; panel.hidden = !open; btn.setAttribute('aria-expanded', open ?'true' : 'false'); box.classLis",
-        "pros": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-        "cons": "文章資訊可能不完整，實際適合度仍需點進原文確認。",
-        "tips": "先確認地址、營業時間、停車與是否推車友善。"
-      },
-      "source_name": "life.tw",
-      "tags": [
-        "好玩"
-      ],
-      "reason": "看起來具備親子出遊題材，建議點進原文確認地點、交通、開放時間與是否推車友善。",
-      "published_at": "2026-12-24T00:32:00+00:00",
-      "collected_at": "2026-12-27T01:30:01.628048+00:00",
-      "query": "台灣 兒童遊戲場 新景點"
     }
   ]
 }
